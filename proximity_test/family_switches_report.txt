@@ -1,0 +1,550 @@
+THE SWITCHES AND WHAT EACH ONE MOVES    (built 2026-12-15 by family_impact.py --all)
+
+Each block tries one switch the other way and leaves the rest as they are.
+'Now' is the state in family_switches.tsv; 'tried' is the other state.
+Change a switch in family_switches.tsv, not here: this file is rebuilt each time.
+
+====================================================================================================
+SWITCH  ish-isha-apart:  now OFF, tried ON
+        ON: ish 'man' and isha 'woman' are a family apart from enosh 'mortal man'.  OFF: all three are one family.
+        line: H376 -> H376   ish 'man' and isha 'woman' apart from enosh 'mortal man' (Andrew's open decision)
+
+1. WORDS THAT CHANGE FAMILY: 3 words, 2,446 uses
+
+   now with     H582 אֱנוֹשׁ (men)
+   tried with   H376 אִישׁ (man)
+        1664  H376 אִישׁ (man)
+         781  H802 אִשָּׁה (woman)
+           1  H377 אִישׁ (pluck up courage)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H582 אֱנוֹשׁ (men)                           now   6 words  3,038 uses    tried   3 words    592 uses
+   H376 אִישׁ (man)                             now   0 words      0 uses    tried   3 words  2,446 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H376 אִישׁ (man) and 2 more:  Gen 260, Jdg 224, 1Sa 195, 2Sa 156, Jer 150, Num 139, Lev 128, 2Ki 123
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H376 אִישׁ (man)  with the family of  H582 אֱנוֹשׁ (men):
+      137 of its 2446 uses; first at Gen 12:19, Gen 12:20, Gen 19:8, Gen 19:9, Gen 19:16, Gen 26:7
+
+====================================================================================================
+SWITCH  torah-with-teach:  now ON, tried OFF
+        ON: torah is counted with yarah 'teach'.  OFF: torah stands alone.
+        line: H8451 -> H3384B   yarah: B 'teach' (47) from A 'shoot, throw' (33) (extended numbers), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 219 uses
+
+   now with     H3384B יָרָה (teach)
+   tried with   H8451 תּוֹרָה (law)
+         219  H8451 תּוֹרָה (law)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H3384B יָרָה (teach)                         now   2 words    266 uses    tried   1 words     47 uses
+   H8451 תּוֹרָה (law)                          now   0 words      0 uses    tried   1 words    219 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H8451 תּוֹרָה (law):  Psa 36, Deu 22, Neh 21, 2Ch 17, Lev 16, Pro 13, Isa 12, Jer 11
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H8451 תּוֹרָה (law)  with the family of  H3384B יָרָה (teach):
+      8 of its 219 uses; first at Exo 24:12, Lev 14:57, Deu 17:11, Deu 33:10, Isa 2:3, Mic 4:2
+
+====================================================================================================
+SWITCH  qerev-apart:  now ON, tried OFF
+        ON: qerev 'midst' is apart from qarav 'draw near'.  OFF: one family.
+        line: H7130 -> H7130   qerev 'midst, inward part' (227) from qarav 'draw near' (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 227 uses
+
+   now with     H7130 קֶרֶב (midst)
+   tried with   H7126 קָרַב (he will present)
+         227  H7130 קֶרֶב (midst)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H7126 קָרַב (he will present)                now   8 words    472 uses    tried   9 words    699 uses
+   H7130 קֶרֶב (midst)                          now   1 words    227 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H7130 קֶרֶב (midst):  Deu 41, Psa 27, Lev 24, Jos 20, Isa 17, Exo 16, Num 10, Jer 10
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H7130 קֶרֶב (midst)  with the family of  H7126 קָרַב (he will present):
+      10 of its 227 uses; first at Lev 1:13, Lev 3:3, Lev 3:14, Lev 7:3, Lev 9:14, Isa 5:8
+
+====================================================================================================
+SWITCH  chodesh-apart:  now ON, tried OFF
+        ON: chodesh 'month' is apart from chadash 'new'.  OFF: one family.
+        line: H2320 -> H2320   chodesh 'month, new moon' (285) from chadash 'new' (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 285 uses
+
+   now with     H2320 חֹדֶשׁ (month)
+   tried with   H2318 חָדַשׁ (renew)
+         285  H2320 חֹדֶשׁ (month)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H2318 חָדַשׁ (renew)                         now   3 words     64 uses    tried   4 words    349 uses
+   H2320 חֹדֶשׁ (month)                         now   1 words    285 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H2320 חֹדֶשׁ (month):  Num 38, Ezk 27, Est 25, 1Ch 21, 2Ch 19, Exo 18, Jer 18, Lev 15
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H2320 חֹדֶשׁ (month)  with the family of  H2318 חָדַשׁ (renew):
+      0 of its 285 uses
+
+====================================================================================================
+SWITCH  adam-apart:  now ON, tried OFF
+        ON: adam 'man' is apart from adam 'be red'.  OFF: one family.
+        line: H120 -> H120   adam 'man' (551) from adam 'be red' (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 551 uses
+
+   now with     H120 אָדָם (humankind)
+   tried with   H119 אָדַם (dyed red)
+         551  H120 אָדָם (humankind)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H119 אָדַם (dyed red)                        now   5 words     31 uses    tried   6 words    582 uses
+   H120 אָדָם (humankind)                       now   1 words    551 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H120 אָדָם (humankind):  Ezk 132, Psa 62, Ecc 49, Gen 45, Pro 45, Jer 30, Isa 27, Job 26
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H120 אָדָם (humankind)  with the family of  H119 אָדַם (dyed red):
+      0 of its 551 uses
+
+====================================================================================================
+SWITCH  adamah-apart:  now ON, tried OFF
+        ON: adamah 'ground' is apart from adam 'be red'.  OFF: one family.
+        line: H127 -> H127   adamah 'ground' is not adam 'be red' (unsure row 12), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 225 uses
+
+   now with     H127 אֲדָמָה (ground)
+   tried with   H119 אָדַם (dyed red)
+         225  H127 אֲדָמָה (ground)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H119 אָדַם (dyed red)                        now   5 words     31 uses    tried   6 words    256 uses
+   H127 אֲדָמָה (ground)                        now   1 words    225 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H127 אֲדָמָה (ground):  Gen 43, Deu 37, Ezk 28, Jer 18, Isa 16, Amo 10, Exo 9, 1Ki 8
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H127 אֲדָמָה (ground)  with the family of  H119 אָדַם (dyed red):
+      0 of its 225 uses
+
+====================================================================================================
+SWITCH  panim-apart:  now ON, tried OFF
+        ON: panim 'face' is apart from panah 'turn'.  OFF: one family.
+        line: H6440 -> H6440   panim 'face' stands apart from panah 'turn' (section 6), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 2,127 uses
+
+   now with     H6440 פָּנִים (before)
+   tried with   H6437 פָּנָה (he turned)
+        2127  H6440 פָּנִים (before)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H6437 פָּנָה (he turned)                     now   1 words    135 uses    tried   2 words  2,262 uses
+   H6440 פָּנִים (before)                       now   1 words  2,127 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H6440 פָּנִים (before):  Ezk 155, Gen 141, Psa 133, Deu 132, Exo 128, Jer 128, Num 119, 2Ch 119
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H6440 פָּנִים (before)  with the family of  H6437 פָּנָה (he turned):
+      23 of its 2127 uses; first at Gen 18:22, Lev 20:6, Lev 26:8, Deu 31:18, Jer 2:27, Jer 32:33
+
+====================================================================================================
+SWITCH  ben-apart:  now ON, tried OFF
+        ON: ben 'son' is apart from banah 'build'.  OFF: one family.
+        line: H1121 -> H1121   ben 'son' is not banah 'build' (section 6), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 2 words, 4,962 uses
+
+   now with     H1121 בֵּן (son of)
+   tried with   H1129 בָּנָה (he built)
+        4943  H1121 בֵּן (son of)
+          19  H1247 בַּר (sons of)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H1129 בָּנָה (he built)                      now   6 words    408 uses    tried   8 words  5,370 uses
+   H1121 בֵּן (son of)                          now   2 words  4,962 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H1121 בֵּן (son of) and 1 more:  1Ch 710, Num 611, Gen 365, Neh 246, Jos 243, 2Ch 235, Exo 233, Jer 229
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H1121 בֵּן (son of)  with the family of  H1129 בָּנָה (he built):
+      73 of its 4962 uses; first at Gen 4:17, Gen 11:5, Num 32:17, Num 32:25, Num 32:34, Num 32:37
+
+====================================================================================================
+SWITCH  dor-apart:  now ON, tried OFF
+        ON: dor 'generation' is apart from dur 'dwell'.  OFF: one family.
+        line: H1755 -> H1755   dor 'generation' is not dur 'dwell' (section 6), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 2 words, 171 uses
+
+   now with     H1755 דּוֹר (a generation)
+   tried with   H1752 דּוּר (pile up)
+         167  H1755 דּוֹר (a generation)
+           4  H1859 דָּר (generation)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H1752 דּוּר (pile up)                        now   4 words     15 uses    tried   6 words    186 uses
+   H1755 דּוֹר (a generation)                   now   2 words    171 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H1755 דּוֹר (a generation) and 1 more:  Psa 59, Exo 19, Isa 18, Lev 14, Deu 11, Num 10, Gen 7, Pro 6
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H1755 דּוֹר (a generation)  with the family of  H1752 דּוּר (pile up):
+      2 of its 171 uses; first at Dan 4:34
+
+====================================================================================================
+SWITCH  evrah-apart:  now ON, tried OFF
+        ON: evrah 'wrath' is apart from avar 'pass over'.  OFF: one family.
+        line: H5678 -> H5678   evrah 'wrath' is not ever 'beyond' (under avar 'pass over') (unsure row 72), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 2 words, 41 uses
+
+   now with     H5678 עֶבְרָה (fury)
+   tried with   H5674 עָבַר (pass over)
+          34  H5678 עֶבְרָה (fury)
+           7  H5674B עָבַר (he was furious)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H5674 עָבַר (pass over)                      now   7 words    716 uses    tried   9 words    757 uses
+   H5678 עֶבְרָה (fury)                         now   2 words     41 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H5678 עֶבְרָה (fury) and 1 more:  Psa 9, Pro 7, Isa 6, Ezk 5, Jer 2, Lam 2, Hos 2, Zep 2
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H5678 עֶבְרָה (fury)  with the family of  H5674 עָבַר (pass over):
+      2 of its 41 uses; first at Deu 3:26, Pro 26:17
+
+====================================================================================================
+SWITCH  sheol-apart:  now ON, tried OFF
+        ON: sheol is apart from sha'al 'ask'.  OFF: one family.
+        line: H7585 -> H7585   sheol is not sha'al 'ask' (unsure row 37), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 66 uses
+
+   now with     H7585 שְׁאוֹל (sheol)
+   tried with   H7592 שָׁאַל (ask)
+          66  H7585 שְׁאוֹל (sheol)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H7592 שָׁאַל (ask)                           now   5 words    194 uses    tried   6 words    260 uses
+   H7585 שְׁאוֹל (sheol)                        now   1 words     66 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H7585 שְׁאוֹל (sheol):  Psa 16, Isa 10, Pro 9, Job 8, Ezk 5, Gen 4, Num 2, Hos 2
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H7585 שְׁאוֹל (sheol)  with the family of  H7592 שָׁאַל (ask):
+      1 of its 66 uses; first at Isa 7:11
+
+====================================================================================================
+SWITCH  parur-apart:  now ON, tried OFF
+        ON: parur (Joel 2:6) stands alone.  OFF: counted with pa'ar 'beautify, glory'.
+        line: H6289 -> H6289   parur 'glow, pallor' is not pe'orah 'bough' (unsure row 375), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 2 uses
+
+   now with     H6289 פָּארוּר (a glow)
+   tried with   H6286 פָּאַר (he has glorified)
+           2  H6289 פָּארוּר (a glow)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H6286 פָּאַר (he has glorified)              now   3 words     71 uses    tried   4 words     73 uses
+   H6289 פָּארוּר (a glow)                      now   1 words      2 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H6289 פָּארוּר (a glow):  Jol 1, Nam 1
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H6289 פָּארוּר (a glow)  with the family of  H6286 פָּאַר (he has glorified):
+      0 of its 2 uses
+
+====================================================================================================
+SWITCH  kesef-apart:  now ON, tried OFF
+        ON: kesef 'silver' is apart from kasaf 'long for'.  OFF: one family.
+        line: H3701 -> H3701   kesef 'silver, money' (403) from kasaf 'long for' (6) (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 2 words, 416 uses
+
+   now with     H3701 כֶּסֶף (silver)
+   tried with   H3700 כָּסַף (certainly)
+         403  H3701 כֶּסֶף (silver)
+          13  H3702 כְּסַף (silver)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H3700 כָּסַף (certainly)                     now   1 words      6 uses    tried   3 words    422 uses
+   H3701 כֶּסֶף (silver)                        now   2 words    416 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H3701 כֶּסֶף (silver) and 1 more:  Gen 41, Exo 41, 2Ki 40, Num 37, 2Ch 28, Ezr 20, 1Ch 19, Isa 18
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H3701 כֶּסֶף (silver)  with the family of  H3700 כָּסַף (certainly):
+      0 of its 416 uses
+
+====================================================================================================
+SWITCH  melakhah-apart:  now ON, tried OFF
+        ON: melakhah 'work' is apart from mal'akh 'messenger'.  OFF: one family.
+        line: H4399 -> H4399   melakhah 'work' (167) from mal'akh 'messenger, angel' (214) (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 167 uses
+
+   now with     H4399 מְלָאכָה (work)
+   tried with   H4397 מֲלְאָךְ (messengers)
+         167  H4399 מְלָאכָה (work)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H4397 מֲלְאָךְ (messengers)                  now   3 words    217 uses    tried   4 words    384 uses
+   H4399 מְלָאכָה (work)                        now   1 words    167 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H4399 מְלָאכָה (work):  Exo 33, Neh 22, 1Ch 20, Lev 16, 2Ch 16, 1Ki 10, Num 8, 2Ki 6
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H4399 מְלָאכָה (work)  with the family of  H4397 מֲלְאָךְ (messengers):
+      1 of its 167 uses; first at Neh 6:3
+
+====================================================================================================
+SWITCH  neged-nagid-apart:  now ON, tried OFF
+        ON: neged 'in front of' and nagid 'leader' are each apart from nagad 'tell'.  OFF: one family.
+        line: H5048 -> H5048   neged 'in front of' (151) and nagid 'leader' (45) from nagad 'tell' (large families), Claude 2026-12-14
+        line: H5057 -> H5057   neged 'in front of' (151) and nagid 'leader' (45) from nagad 'tell' (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 3 words, 197 uses
+
+   now with     H5048 נֶגֶד (before)
+   tried with   H5046 נָגַד (he told)
+         151  H5048 נֶגֶד (before)
+           1  H5049 נֶגֶד (facing)
+
+   now with     H5057 נָגִיד (ruler)
+   tried with   H5046 נָגַד (he told)
+          45  H5057 נָגִיד (ruler)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H5046 נָגַד (he told)                        now   2 words    372 uses    tried   5 words    569 uses
+   H5048 נֶגֶד (before)                         now   2 words    152 uses    tried   0 words      0 uses
+   H5057 נָגִיד (ruler)                         now   1 words     45 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H5048 נֶגֶד (before) and 1 more:  Psa 36, Neh 19, Isa 9, Gen 8, Ezk 7, Jos 7, 1Sa 6, 2Sa 6
+   H5057 נָגִיד (ruler):  1Ch 12, 2Ch 9, 1Sa 5, Dan 3, 2Sa 3, 1Ki 3, Job 2, Pro 2
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H5048 נֶגֶד (before)  with the family of  H5046 נָגַד (he told):
+      2 of its 152 uses; first at Psa 38:17, Rut 4:4
+   H5057 נָגִיד (ruler)  with the family of  H5046 נָגַד (he told):
+      1 of its 45 uses; first at Job 31:37
+
+====================================================================================================
+SWITCH  migrash-apart:  now ON, tried OFF
+        ON: migrash 'pasture land' is apart from garash 'drive out'.  OFF: one family.
+        line: H4054 -> H4054   migrash 'pasture land' (119) from garash 'drive out' (large families), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 119 uses
+
+   now with     H4054 מִגְרָשׁ (pasture lands)
+   tried with   H1644 גָּרַשׁ (i will drive out)
+         119  H4054 מִגְרָשׁ (pasture lands)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H1644 גָּרַשׁ (i will drive out)             now   3 words     49 uses    tried   4 words    168 uses
+   H4054 מִגְרָשׁ (pasture lands)               now   1 words    119 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H4054 מִגְרָשׁ (pasture lands):  Jos 58, 1Ch 48, Num 5, Ezk 5, 2Ch 2, Lev 1
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H4054 מִגְרָשׁ (pasture lands)  with the family of  H1644 גָּרַשׁ (i will drive out):
+      0 of its 119 uses
+
+====================================================================================================
+SWITCH  moed-edah-with-yaad:  now ON, tried OFF
+        ON: mo'ed 'appointed time' and edah 'congregation' are counted with ya'ad 'appoint'.  OFF: each stands alone.
+        line: H4150 -> H3259   mo'ed 'appointed time, meeting' joins ya'ad 'appoint, meet' (near misses), Claude 2026-12-14
+        line: H5712 -> H3259   edah 'congregation' joins ya'ad 'appoint, meet' (near misses), Claude 2026-12-14
+
+1. WORDS THAT CHANGE FAMILY: 2 words, 372 uses
+
+   now with     H3259 יָעַד (i will meet)
+   tried with   H4150 מוֹעֵד (meeting)
+         223  H4150 מוֹעֵד (meeting)
+
+   now with     H3259 יָעַד (i will meet)
+   tried with   H5712 עֵדָה (congregation)
+         149  H5712 עֵדָה (congregation)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H3259 יָעַד (i will meet)                    now   5 words    403 uses    tried   3 words     31 uses
+   H4150 מוֹעֵד (meeting)                       now   0 words      0 uses    tried   1 words    223 uses
+   H5712 עֵדָה (congregation)                   now   0 words      0 uses    tried   1 words    149 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H4150 מוֹעֵד (meeting):  Num 65, Lev 49, Exo 38, 2Ch 8, Lam 6, Dan 6, Ezk 5, Psa 5
+   H5712 עֵדָה (congregation):  Num 83, Exo 15, Jos 15, Lev 12, Psa 10, Jdg 5, Jer 2, Job 2
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H4150 מוֹעֵד (meeting)  with the family of  H3259 יָעַד (i will meet):
+      22 of its 223 uses; first at Exo 29:42, Exo 29:44, Exo 30:36, Lev 4:14, Lev 8:3, Lev 8:4
+   H5712 עֵדָה (congregation)  with the family of  H3259 יָעַד (i will meet):
+      26 of its 149 uses; first at Lev 4:15, Lev 8:3, Lev 8:4, Lev 8:5, Lev 9:5, Num 3:7
+
+====================================================================================================
+SWITCH  cut-14-aramaic-amar:  now OFF, tried ON
+        ON: Aramaic amar 'say' is apart from Hebrew amar 'say'.  OFF: one family.
+        line: H560 -> H560   two roots: אָמַר (answer, appoint, avouch, bid,) is another root, Claude 2026-12-14; undone by Andrew 2026-12-15
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 71 uses
+
+   now with     H559 אָמַר (he said)
+   tried with   H560 אֲמַר (saying)
+          71  H560 אֲמַר (saying)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H559 אָמַר (he said)                         now   7 words  5,477 uses    tried   6 words  5,406 uses
+   H560 אֲמַר (saying)                          now   0 words      0 uses    tried   1 words     71 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H560 אֲמַר (saying):  Dan 65, Ezr 5, Jer 1
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H560 אֲמַר (saying)  with the family of  H559 אָמַר (he said):
+      0 of its 71 uses
+
+====================================================================================================
+SWITCH  cut-67-afar-dust:  now OFF, tried ON
+        ON: afar 'throw dust' is cut from afar 'dust' (no visible effect).  OFF: one family.
+        line: H6080 -> H6080   two roots: עָפָר (ashes, dust, earth, ground, mo) is another root, Claude 2026-12-14; undone by Andrew 2026-12-15
+
+1. WORDS THAT CHANGE FAMILY: 2 words, 111 uses
+
+   now with     H6083 עָפָר (dust)
+   tried with   H6080 עָפַר (he dusted)
+         110  H6083 עָפָר (dust)
+           1  H6080 עָפַר (he dusted)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H6080 עָפַר (he dusted)                      now   0 words      0 uses    tried   2 words    111 uses
+   H6083 עָפָר (dust)                           now   2 words    111 uses    tried   0 words      0 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H6083 עָפָר (dust) and 1 more:  Job 26, Isa 15, Psa 13, Gen 9, 2Ki 6, Lev 4, Deu 4, Ezk 4
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+
+====================================================================================================
+SWITCH  cut-91-shever-ruin:  now OFF, tried ON
+        ON: shever 'breaking, ruin' is apart from shavar 'break'.  OFF: one family.
+        line: H7667 -> H7667   two roots: שָׁבַר (break (down, off, in pieces, u) is another root, Claude 2026-12-14; undone by Andrew 2026-12-15
+
+1. WORDS THAT CHANGE FAMILY: 1 words, 45 uses
+
+   now with     H7665 שָׁבַר (i will break)
+   tried with   H7667 שֶׁבֶר (destruction)
+          45  H7667 שֶׁבֶר (destruction)
+
+2. THE FAMILIES, BOTH WAYS (words, uses)
+
+   H7665 שָׁבַר (i will break)                  now   6 words    203 uses    tried   5 words    158 uses
+   H7667 שֶׁבֶר (destruction)                   now   0 words      0 uses    tried   1 words     45 uses
+
+3. THE BOOKS WHERE THE MOVED WORDS ARE USED MOST
+
+   H7667 שֶׁבֶר (destruction):  Jer 15, Isa 9, Lev 5, Lam 5, Pro 4, Ezk 1, Amo 1, Nam 1
+
+4. HOW OFTEN THE TWO SIDES STAND WITHIN 10 WORDS OF EACH OTHER
+   (parted, each is an intersection on the map; joined, it is one family's run)
+
+   H7667 שֶׁבֶר (destruction)  with the family of  H7665 שָׁבַר (i will break):
+      6 of its 45 uses; first at Isa 30:13, Isa 30:14, Jer 8:21, Jer 14:17, Jer 48:3, Jer 50:22
+

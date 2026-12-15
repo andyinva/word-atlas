@@ -1,0 +1,1346 @@
+FAMILY CHECK  -  family_check.py
+Hebrew numbers used in the TAHOT text: 8636
+in a family with another number: 2993
+families: 5648
+your corrections applied: 574
+
+1. JOINED OR MOVED AGAINST lxx.db root_families (1092), most used first
+   (mostly links Strong's words as 'feminine of', 'participle of', 'plural of' ...)
+
+    2603  H430 אֱלֹהִים (angels, [idiom] exceeding, God (gods) (-dess, -ly))
+          now in H410 אֵל (God (god), [idiom] goodly, [idiom] great, idol, mi)   [was H430; by 'plural of'; letters yes]
+    1664  H376 אִישׁ (also, another, any (man), a certain, [phrase] cham)
+          now in H582 אֱנוֹשׁ (another, [idiom] (blood-) thirsty, certain, chap(-)   [was H376; by 'contracted for'; letters near]
+     781  H802 אִשָּׁה ((adulter) ess, each, every, female, [idiom] many, )
+          now in H582 אֱנוֹשׁ (another, [idiom] (blood-) thirsty, certain, chap(-)   [was H802; by 'feminine of'; letters yes]
+     769  H8147 שְׁנַיִם (both, couple, double, second, twain, [phrase] twel)
+          now in H8145 שֵׁנִי (again, either (of them), (an-) other, second (time)   [was H8147; by 'dual of'; letters yes]
+     595  H3820 לֵב ([phrase] care for, comfortably, consent, [idiom] c)
+          now in H3824 לֵבָב ([phrase] bethink themselves, breast, comfortably, )   [was H3820; by 'form of'; letters yes]
+     546  H2022 הַר (hill (country), mount(-ain), [idiom] promotion.)
+          now in H2042 הָרָר (hill, mount(-ain).)   [was H2022; by 'form of'; letters yes]
+     433  H6258 עַתָּה (henceforth, now, straightway, this time, whereas.)
+          now in H6256 עֵת ([phrase] after, (al-) ways, [idiom] certain, [phra)   [was H5710; by 'from'; letters yes]
+     287  H5930 עֹלָה (ascent, burnt offering (sacrifice), go up to. See )
+          now in H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()   [was H5930; by 'participle of'; letters yes]
+     283  H341 אֹיֵב (enemy, foe.)
+          now in H340 אָיַב (be an enemy.)   [was H341; by 'participle of'; letters yes]
+     219  H8451 תּוֹרָה (law.)
+          now in H3384B יָרָה (teach)   [was H3384; by 'from'; letters yes]
+     180  H4430 מֶלֶךְ (king, royal.)
+          now in H4427 מָלַךְ (consult, [idiom] indeed, be (make, set a, set up) )   [was H4430; by 'corresponding to'; letters aramaic]
+     149  H5712 עֵדָה (assembly, company, congregation, multitude, people)
+          now in H3259 יָעַד (agree,(maxke an) appoint(-ment, a time), assemble )   [was H5712; by 'feminine of'; letters yes]
+     122  H1060 בְּכוֹר (eldest (son), firstborn(-ling).)
+          now in H1061 בִּכּוּר (first fruit (-ripe (figuratively)), hasty fruit.)   [was H1069; by 'from'; letters yes]
+     117  H8441 תּוֹעֵבַה (abominable (custom, thing), abomination.)
+          now in H8581 תַּעָב ((make to be) abhor(-red), (be, commit more, do) ab)   [was H8441; by 'participle of'; letters yes]
+     114  H269 אָחוֹת ((an-) other, sister, together.)
+          now in H251 אָח (another, brother(-ly); kindred, like, other. Compa)   [was H269; by 'feminine of'; letters yes]
+     109  H4481 מִן (according, after, [phrase] because, [phrase] befor)
+          now in H4480 מִן (above, after, among, at, because of, by (reason of)   [was H4481; by 'corresponding to'; letters aramaic]
+     104  H2708 חֻקָּה (appointed, custom, manner, ordinance, site, statut)
+          now in H2710 חָקַק (appoint, decree, governor, grave, lawgiver, note, )   [was H2708; by 'feminine of'; letters yes]
+     104  H5922 עַל (about, against, concerning, for, (there-) fore, fr)
+          now in H5921 עַל (above, according to(-ly), after, (as) against, amo)   [was H5922; by 'corresponding to'; letters aramaic]
+      95  H426 אֱלָהּ (God, god.)
+          now in H410 אֵל (God (god), [idiom] goodly, [idiom] great, idol, mi)   [was H426; by 'corresponding to'; letters aramaic]
+      83  H2491A חָלָל (those slain of)
+          now in H2490A חָלַל (it pierced)   [was H2491A; by ''; letters ]
+      82  H349 אֵיךְ (how, what.)
+          now in H335 אַי (how, what, whence, where, whether, which (way).)   [was H370; by 'prolonged from'; letters yes]
+      82  H3606 כֹּל (all, any, + (forasmuch) as, + be-(for this) cause,)
+          now in H3605 כֹּל ((in) all (manner, (ye)), altogether, any (manner),)   [was H3606; by 'corresponding to'; letters aramaic]
+      82  H3809 לָא (or even, neither, no(-ne, -r), (can-) not, as noth)
+          now in H3808 לֹא ([idiom] before, [phrase] or else, ere, [phrase] ex)   [was H3809; by 'corresponding to'; letters aramaic]
+      78  H3444 יְשׁוּעָה (deliverance, health, help(-ing), salvation, save, )
+          now in H3467 יָשַׁע ([idiom] at all, avenging, defend, deliver(-er), he)   [was H3444; by 'participle of'; letters yes]
+      78  H4931 מִשְׁמֶרֶת (charge, keep, or to be kept, office, ordinace, saf)
+          now in H8104 שָׁמַר (beward, be circumspect, take heed (to self), keep()   [was H4931; by 'feminine of'; letters yes]
+      72  H6869 צָרָה (adversary, adversity, affliction, anguish, distres)
+          now in H6887 צָרַר (adversary, (be in) afflict(-ion), beseige, bind (u)   [was H6869; by 'feminine of'; letters yes]
+      71  H1934 הָוָא (be, become, [phrase] behold, [phrase] came (to pas)
+          now in H1933 הָוָא (be, [idiom] have.)   [was H1934; by 'corresponding to'; letters aramaic]
+      69  H6862C צַר (opponents)
+          now in H6887D צָרַר (opposers)   [was H6862C; by ''; letters ]
+      65  H801 אִשָּׁה ((offering, sacrifice), (made) by fire.)
+          now in H784 אֵשׁ (burning, fiery, fire, flaming, hot.)   [was H800; by 'the same as'; letters yes]
+      63  H5291 נַעֲרָה (damsel, maid(-en), young (woman).)
+          now in H5288 נַעַר (babe, boy, child, damsel (from the margin), lad, s)   [was H5291; by 'feminine of'; letters yes]
+      61  H5715 עֵדוּת (testimony, witness.)
+          now in H5749 עוּד (admonish, charge, earnestly, lift up, protest, cal)   [was H5715; by 'feminine of'; letters yes]
+      57  H433 אֱלוֹהַּ (God, god. See H430 (אֱלֹהִים).)
+          now in H410 אֵל (God (god), [idiom] goodly, [idiom] great, idol, mi)   [was H193; by 'from'; letters yes]
+      57  H4437 מַלְכוּ (kingdom, kingly, realm, reign.)
+          now in H4427 מָלַךְ (consult, [idiom] indeed, be (make, set a, set up) )   [was H4437; by 'corresponding to'; letters aramaic]
+      57  H8077 שְׁמָמָה ((laid, [idiom] most) desolate(-ion), waste.)
+          now in H8074 שָׁמֵם (make amazed, be astonied, (be an) astonish(-ment),)   [was H8077; by 'feminine of'; letters yes]
+      56  H490 אַלְמָנָה (desolate house (palace), widow.)
+          now in H488 אַלְמָן (forsaken.)   [was H490; by 'feminine of'; letters yes]
+      55  H4060 מִדָּה (garment, measure(-ing, meteyard, piece, size, (gre)
+          now in H4058 מָדַד (measure, mete, stretch self.)   [was H4060; by 'feminine of'; letters yes]
+      51  H1945 הוֹי (ah, alas, ho, O, woe.)
+          now in H1929 הָהּ (woe worth.)   [was H1945; by 'form of'; letters yes]
+      49  H530 אֱמוּנָה (faith(-ful, -ly, -ness, (man)), set office, stabil)
+          now in H539 אָמַן (hence, assurance, believe, bring up, establish, [p)   [was H530; by 'feminine of'; letters yes]
+      49  H5668 עָבוּר (because of, for (...'s sake), (intent) that, to.)
+          now in H5674 עָבַר (alienate, alter, [idiom] at all, beyond, bring (ov)   [was H5668; by 'participle of'; letters yes]
+      49  H6453 פֶּסַח (passover (offering).)
+          now in H6452 פָּסַח (halt, become lame, leap, pass over.)   [was H6453; by 'from'; letters yes]
+      49  H7628 שְׁבִי (captive(-ity), prisoners, [idiom] take away, that )
+          now in H7617 שָׁבָה ((bring away, carry, carry away, lead, lead away, t)   [was H7618; by 'from'; letters yes]
+      47  H3046 יְדַע (certify, know, make known, teach.)
+          now in H3045 יָדַע (acknowledge, acquaintance(-ted with), advise, answ)   [was H3046; by 'corresponding to'; letters aramaic]
+      47  H4609 מַעֲלָה (things that come up, (high) degree, deal, go up, s)
+          now in H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()   [was H4609; by 'feminine of'; letters yes]
+      47  H5271 נָעוּר (childhood, youth.)
+          now in H5288 נַעַר (babe, boy, child, damsel (from the margin), lad, s)   [was H5287; by 'participle from'; letters yes]
+      45  H346 אַיֵּה (where.)
+          now in H335 אַי (how, what, whence, where, whether, which (way).)   [was H370; by 'prolonged from'; letters yes]
+      45  H3374 יִרְאָה ([idiom] dreadful, [idiom] exceedingly, fear(-fulne)
+          now in H3372 יָרֵא (affright, be (make) afraid, dread(-ful), (put in) )   [was H3374; by 'feminine of'; letters yes]
+      44  H970 בָּחוּר ((choice) young (man), chosen, [idiom] hole.)
+          now in H977 בָּחַר (acceptable, appoint, choose (choice), excellent, j)   [was H970; by 'passive of'; letters yes]
+      44  H1005 בַּיִת (house.)
+          now in H1004 בַּיִת (court, daughter, door, [phrase] dungeon, family, [)   [was H1005; by 'corresponding to'; letters aramaic]
+      44  H4818 מֶרְכָּבָה (chariot. See also H1024 (בֵּית הַמַּרְכָּבוֹת).)
+          now in H7392 רָכַב (bring (on (horse-) back), carry, get (oneself) up,)   [was H4818; by 'feminine of'; letters yes]
+      43  H1473 גּוֹלָה ((carried away), captive(-ity), removing.)
+          now in H1540 גָּלָה ([phrase] advertise, appear, bewray, bring, (carry,)   [was H1473; by 'feminine of'; letters yes]
+      42  H2723 חׇרְבָּה (decayed place, desolate (place, -tion), destructio)
+          now in H2717 חָרַב (decay, (be) desolate, destroy(-er), (be) dry (up),)   [was H2723; by 'feminine of'; letters yes]
+      42  H6925 קֳדָם (before, [idiom] from, [idiom] I (thought), [idiom])
+          now in H6923 קָדַם (come (go, (flee)) before, [phrase] disappoint, mee)   [was H6925; by 'corresponding to'; letters aramaic]
+      39  H4820 מִרְמָה (craft, deceit(-ful, -fully), false, feigned, guile)
+          now in H7411B רָמָה (have you deceived)   [was H7411; by 'from'; letters yes]
+      38  H160 אַהֲבָה (love.)
+          now in H157 אָהַב ((be-) love(-d, -ly, -r), like, friend.)   [was H160; by 'feminine of'; letters yes]
+      38  H8065 שָׁמַיִן (heaven.)
+          now in H8064 שָׁמַיִם (air, [idiom] astrologer, heaven(-s).)   [was H8065; by 'corresponding to'; letters aramaic]
+      38  H8084 שְׁמֹנִים (eighty(-ieth), fourscore.)
+          now in H8083 שְׁמֹנֶה (eight(-een, -eenth), eighth.)   [was H8080; by 'from'; letters yes]
+      37  H565 אִמְרָה (commandment, speech, word.)
+          now in H559 אָמַר (answer, appoint, avouch, bid, boast self, call, ce)   [was H565; by 'feminine of'; letters yes]
+      35  H4436 מַלְכָּה (queen.)
+          now in H4427 מָלַךְ (consult, [idiom] indeed, be (make, set a, set up) )   [was H4436; by 'feminine of'; letters yes]
+      35  H5705 עַד ([idiom] and, at, for, (hither-) to, on till, (un-))
+          now in H5704 עַד (against, and, as, at, before, by (that), even (to))   [was H5705; by 'corresponding to'; letters aramaic]
+      35  H6966 קוּם (appoint, establish, make, raise up self, (a-) rise)
+          now in H6965 קוּם (abide, accomplish, [idiom] be clearer, confirm, co)   [was H6966; by 'corresponding to'; letters aramaic]
+      35  H7098 קָצָה (coast, corner, (selv-) edge, lowest, (uttermost) p)
+          now in H7096 קָצָה (cut off, cut short, scrape (off).)   [was H7098; by 'feminine of'; letters yes]
+      34  H8668 תְּשׁוּעָה (deliverance, help, safety, salvation, victory.)
+          now in H3467 יָשַׁע ([idiom] at all, avenging, defend, deliver(-er), he)   [was H7768; by 'from'; letters yes]
+      32  H3233 יְמָנִי ((on the) right (hand).)
+          now in H3225 יָמִין ([phrase] left-handed, right (hand, side), south.)   [was H3231; by 'from'; letters yes]
+      32  H4283 מׇחֳרָת (morrow, next day.)
+          now in H4279 מָחָר (time to come, tomorrow.)   [was H309; by 'the same as'; letters yes]
+      32  H4676 מַצֵּבָה (garrison, (standing) image, pillar.)
+          now in H5324 נָצַב (appointed, deputy, erect, establish, [idiom] Huzza)   [was H4676; by 'participle of'; letters near]
+      32  H6442 פְּנִימִי ((with-) in(-ner, -ward).)
+          now in H6440 פָּנִים ([phrase] accept, a-(be-) fore(-time), against, ang)   [was H6437; by 'from'; letters yes]
+      32  H6486 פְּקֻדָּה (account, (that have the) charge, custody, that whi)
+          now in H6485 פָּקַד (appoint, [idiom] at all, avenge, bestow, (appoint )   [was H6486; by 'participle of'; letters yes]
+      31  H591 אֳנִיָּה (ship(-men).)
+          now in H590 אֳנִי (galley, navy (of ships).)   [was H591; by 'feminine of'; letters yes]
+      31  H2370 חֲזָא (behold, have (a dream), see, be wont.)
+          now in H2372 חָזָה (behold, look, prophesy, provide, see.)   [was H2370; by 'corresponding to'; letters aramaic]
+      31  H5521 סֻכָּה (booth, cottage, covert, pavilion, tabernacle, tent)
+          now in H5526 סָכַךְ (cover, defence, defend, hedge in, join together, s)   [was H5521; by 'feminine of'; letters yes]
+      31  H6099 עָצוּם ([phrase] feeble, great, mighty, must, strong.)
+          now in H6105 עָצַם (break the bones, close, be great, be increased, be)   [was H6099; by 'participle of'; letters yes]
+      31  H6591 פְּשַׁר (interpretation.)
+          now in H6622 פָּתַר (interpret(-ation, -er).)   [was H6590; by 'from'; letters aramaic]
+      30  H6032 עֲנָה (answer, speak.)
+          now in H6030 עָנָה (give account, afflict (by mistake for H6031 (עָנָה)   [was H6032; by 'corresponding to'; letters aramaic]
+      30  H7621 שְׁבוּעָה (curse, oath, [idiom] sworn.)
+          now in H7650 שָׁבַע (adjure, charge (by an oath, with an oath), feed to)   [was H7621; by 'participle of'; letters yes]
+      29  H6438 פִּנָּה (bulwark, chief, corner, stay, tower.)
+          now in H6434 פֵּן (corner.)   [was H6438; by 'feminine of'; letters yes]
+      29  H6903 קְבֵל ([phrase] according to, [phrase] as, [phrase] becau)
+          now in H6901 קָבַל (choose, (take) hold, receive, (under-) take.)   [was H6903; by 'corresponding to'; letters aramaic]
+      28  H2942 טְעֵם ([phrase] chancellor, [phrase] command, commandment)
+          now in H2938 טָעַם ([idiom] but, perceive, taste.)   [was H2939; by 'from'; letters aramaic]
+      28  H3052 יְהַב (deliver, give, lay, [phrase] prolong, pay, yield.)
+          now in H3051 יָהַב (ascribe, bring, come on, give, go, set, take.)   [was H3052; by 'corresponding to'; letters aramaic]
+      28  H3411 יְרֵכָה (border, coast, part, quarter, side.)
+          now in H3409 יָרֵךְ ([idiom] body, loins, shaft, side, thigh.)   [was H3411; by 'feminine of'; letters yes]
+      28  H5648 עֲבַד ([idiom] cut, do, execute, go on, make, move, work.)
+          now in H5647 עָבַד ([idiom] be, keep in bondage, be bondmen, bond-serv)   [was H5648; by 'corresponding to'; letters aramaic]
+      28  H6413 פְּלֵיטָה (deliverance, (that is) escape(-d), remnant.)
+          now in H6403 פָּלַט (calve, carry away safe, deliver, (cause to) escape)   [was H6413; by 'feminine of'; letters yes]
+      28  H7399 רְכוּשׁ (good, riches, substance.)
+          now in H7408 רָכַשׁ (gather, get.)   [was H7399; by 'participle of'; letters yes]
+      28  H8066 שְׁמִינִי (eight.)
+          now in H8083 שְׁמֹנֶה (eight(-een, -eenth), eighth.)   [was H8080; by 'from'; letters yes]
+      27  H5360 נְקָמָה ([phrase] avenge, revenge(-ing), vengeance.)
+          now in H5358 נָקַם (avenge(-r, self), punish, revenge (self), [idiom] )   [was H5360; by 'feminine of'; letters yes]
+      27  H8052 שְׁמוּעָה (bruit, doctrine, fame, mentioned, news, report, ru)
+          now in H8085 שָׁמַע ([idiom] attentively, call (gather) together, [idio)   [was H8052; by 'participle of'; letters yes]
+      26  H5713 עֵדָה (testimony, witness. Compare H5712 (עֵדָה).)
+          now in H5749 עוּד (admonish, charge, earnestly, lift up, protest, cal)   [was H5713; by 'feminine of'; letters yes]
+      26  H5774 עוּף (brandish, be (wax) faint, flee away, fly (away), [)
+          now in H5775 עוֹף (bird, that flieth, flying, fowl.)   [was H5774; by 'denominative from'; letters yes]
+      26  H5833 עֶזְרָה (help(-ed, -er).)
+          now in H5826 עָזַר (help, succour.)   [was H5833; by 'feminine of'; letters yes]
+      26  H6510 פָּרָה (cow, heifer, kine.)
+          now in H6499 פַּר (([phrase] young) bull(-ock), calf, ox.)   [was H6510; by 'feminine of'; letters yes]
+      26  H7761 שׂוּם ([phrase] command, give, lay, make, [phrase] name, )
+          now in H7760 שׂוּם ([idiom] any wise, appoint, bring, call (a name), c)   [was H7761; by 'corresponding to'; letters aramaic]
+      25  H606 אֱנָשׁ (man, [phrase] whosoever.)
+          now in H582 אֱנוֹשׁ (another, [idiom] (blood-) thirsty, certain, chap(-)   [was H606; by 'corresponding to'; letters aramaic]
+      25  H2435 חִיצוֹן (outer, outward, utter, without.)
+          now in H2351 חוּץ (abroad, field, forth, highway, more, out(-side, -w)   [was H2434; by 'from'; letters yes]
+      25  H7270 רָגַל (backbite, search, slander, (e-) spy (out), teach t)
+          now in H7272 רֶגֶל ([idiom] be able to endure, [idiom] according as, [)   [was H7270; by 'denominative from'; letters yes]
+      25  H7701 שֹׁד (desolation, destruction, oppression, robbery, spoi)
+          now in H7703 שָׁדַד (dead, destroy(-er), oppress, robber, spoil(-er), [)   [was H7736; by 'from'; letters yes]
+      24  H4350 מְכוֹנָה (base.)
+          now in H4349 מָכוֹן (foundation, habitation, (dwelling-, settled) place)   [was H4350; by 'feminine of'; letters yes]
+      24  H4406 מִלָּה (commandment, matter, thing. word.)
+          now in H4448 מָלַל (say, speak, utter.)   [was H4406; by 'corresponding to'; letters aramaic]
+      24  H4410 מְלוּכָה (kingsom, king's, [idiom] royal.)
+          now in H4427 מָלַךְ (consult, [idiom] indeed, be (make, set a, set up) )   [was H4410; by 'participle of'; letters yes]
+      23  H1722 דְּהַב (gold(-en).)
+          now in H2091 זָהָב (gold(-en), fair weather.)   [was H1722; by 'corresponding to'; letters aramaic]
+      23  H1832 דִּמְעָה (tears.)
+          now in H1830 דָּמַע ([idiom] sore, weep.)   [was H1832; by 'feminine of'; letters yes]
+      23  H2513 חֶלְקָה (field, flattering(-ry), ground, parcel, part, piec)
+          now in H2505 חָלַק (deal, distribute, divide, flatter, give, (have, im)   [was H2513; by 'feminine of'; letters yes]
+      23  H3547 כָּהַן (deck, be (do the office of a, execute the, ministe)
+          now in H3548 כֹּהֵן (chief ruler, [idiom] own, priest, prince, principa)   [was H3547; by 'denominative from'; letters yes]
+      23  H8486 תֵּימָן (south (side, -ward, wind).)
+          now in H3225 יָמִין ([phrase] left-handed, right (hand, side), south.)   [was H3231; by 'denominative from'; letters yes]
+      22  H1124 בְּנָא (build, make.)
+          now in H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)   [was H1124; by 'corresponding to'; letters aramaic]
+      22  H1932 הוּא ([idiom] are, it, this.)
+          now in H1931 הוּא (he, as for her, him(-self), it, the same, she (her)   [was H1932; by 'corresponding to'; letters aramaic]
+      22  H2493 חֵלֶם (dream.)
+          now in H2492 חָלַם ((cause to) dream(-er), be in good liking, recover.)   [was H2493; by 'corresponding to'; letters aramaic]
+      22  H5974 עִם (by, from, like, to(-ward), with.)
+          now in H5973 עִם (accompanying, against, and, as ([idiom] long as), )   [was H5974; by 'corresponding to'; letters aramaic]
+      21  H772 אֲרַע (earth, interior.)
+          now in H776 אֶרֶץ ([idiom] common, country, earth, field, ground, lan)   [was H772; by 'corresponding to'; letters aramaic]
+      21  H1400 גְּבַר (certain, man.)
+          now in H1396 גָּבַר (exceed, confirm, be great, be mighty, prevail, put)   [was H1400; by 'corresponding to'; letters aramaic]
+      21  H2532 חֶמְדָּה (desire, goodly, pleasant, precious.)
+          now in H2530 חָמַד (beauty, greatly beloved, covet, delectable thing, )   [was H2532; by 'feminine of'; letters yes]
+      21  H6541 פַּרְסָה (claw, (cloven-) footed, hoof.)
+          now in H6536 פָּרַס (deal, divide, have hoofs, part, tear.)   [was H6541; by 'feminine of'; letters yes]
+      21  H7666 שָׁבַר (buy, sell.)
+          now in H7668 שֶׁבֶר (corn, victuals.)   [was H7665; by 'denominative from'; letters yes]
+      21  H8133 שְׁנָא (alter, change, (be) diverse.)
+          now in H8132 שָׁנָא (change.)   [was H8133; by 'corresponding to'; letters aramaic]
+      20  H2423 חֵיוָא (beast.)
+          now in H2421 חָיָה (keep (leave, make) alive, [idiom] certainly, give )   [was H2418; by 'from'; letters aramaic]
+      20  H4120 מְהֵרָה (hastily, quickly, shortly, soon, make (with) speed)
+          now in H4116 מָהַר (be carried headlong, fearful, (cause to make, in, )   [was H4120; by 'feminine of'; letters yes]
+      20  H5957 עָלַם (for (n-)ever (lasting), old.)
+          now in H5769 עוֹלָם (alway(-s), ancient (time), any more, continuance, )   [was H5957; by 'corresponding to'; letters aramaic]
+      20  H6523 פַּרְזֶל (iron.)
+          now in H1270 בַּרְזֶל ((ax) head, iron.)   [was H6523; by 'corresponding to'; letters aramaic]
+      20  H7620 שָׁבוּעַ (seven, week.)
+          now in H7651 שֶׁבַע (([phrase] by) seven(-fold),-s, (-teen, -teenth), -)   [was H7620; by 'participle of'; letters yes]
+      19  H819 אַשְׁמָה (offend, sin, (cause of) trespass(-ing, offering).)
+          now in H816 אָשַׁם ([idiom] certainly, be(-come, made) desolate, destr)   [was H819; by 'feminine of'; letters yes]
+      19  H1247 בַּר ([idiom] old, son.)
+          now in H1121 בֵּן ([phrase] afflicted, age, (Ahoh-) (Ammon-) (Hachmon)   [was H1247; by 'corresponding to'; letters aramaic]
+      19  H3852 לֶהָבָה (flame(-ming), head (of a spear).)
+          now in H3851 לַהַב (blade, bright, flame, glittering.)   [was H3852; by 'feminine of'; letters yes]
+      19  H4634 מַעֲרָכָה (army, fight, be set in order, ordered place, rank,)
+          now in H6186 עָרַךְ (put (set) (the battle, self) in array, compare, di)   [was H4634; by 'feminine of'; letters yes]
+      19  H7872 שֵׂיבָה ((be) gray (grey hoar,-y) hairs (head,-ed), old age)
+          now in H7867 שִׂיב ((be) grayheaded.)   [was H7872; by 'feminine of'; letters yes]
+      19  H8482 תַּחְתִּי (low (parts, -er, -er parts, -est), nether (part).)
+          now in H8478 תַּחַת (as, beneath, [idiom] flat, in(-stead), (same) plac)   [was H8430; by 'from'; letters yes]
+      19  H8561 תִּמֹּר (palm tree.)
+          now in H8558 תָּמָר (palm (tree).)   [was H8561; by 'root as'; letters yes]
+      18  H8671 תְּשִׁיעִי (ninth.)
+          now in H8672 תֵּשַׁע (nine ([phrase] -teen, [phrase] -teenth, -th).)   [was H8159; by 'from'; letters yes]
+      17  H383 אִיתַי (art thou, can, do ye, have, it be, there is (are),)
+          now in H3426 יֵשׁ ((there) are, (he, it, shall, there, there may, the)   [was H383; by 'corresponding to'; letters aramaic]
+      17  H2374 חֹזֶה (agreement, prophet, see that, seer, (star-) gazer.)
+          now in H2372 חָזָה (behold, look, prophesy, provide, see.)   [was H2374; by 'participle of'; letters yes]
+      17  H3028 יַד (hand, power.)
+          now in H3027 יָד (([phrase] be) able, [idiom] about, [phrase] armhol)   [was H3028; by 'corresponding to'; letters aramaic]
+      17  H4475 מֶמְשָׁלָה (dominion, government, power, to rule.)
+          now in H4910 מָשַׁל ((have, make to have) dominion, governor, [idiom] i)   [was H4475; by 'feminine of'; letters yes]
+      17  H4979 מַתָּנָה (gift.)
+          now in H4976 מַתָּן (gift, to give, reward.)   [was H4979; by 'feminine of'; letters yes]
+      17  H6755 צֶלֶם (form, image.)
+          now in H6754 צֶלֶם (image, vain shew.)   [was H6755; by 'corresponding to'; letters aramaic]
+      16  H858 אָתָה ((be-) come, bring.)
+          now in H857 אָתָה ((be-, things to) come (upon), bring.)   [was H858; by 'corresponding to'; letters aramaic]
+      16  H2721 חֹרֶב (desolation, drought, dry, heat, [idiom] utterly, w)
+          now in H2717 חָרַב (decay, (be) desolate, destroy(-er), (be) dry (up),)   [was H2721; by 'form of'; letters yes]
+      16  H3118 יוֹם (day (by day), time.)
+          now in H3117 יוֹם (age, [phrase] always, [phrase] chronicals, continu)   [was H3118; by 'corresponding to'; letters aramaic]
+      16  H4843 מָרַר ((be, be in, deal, have, make) bitter(-ly, -ness), )
+          now in H4751 מַר ([phrase] angry, bitter(-ly, -ness), chafed, discon)   [was H4843; by 'denominative from'; letters yes]
+      16  H4911 מָשַׁל (be(-come) like, compare, use (as a) proverb, speak)
+          now in H4912 מָשָׁל (byword, like, parable, proverb.)   [was H4910; by 'denominative from'; letters yes]
+      16  H6190 עׇרְלָה (foreskin, [phrase] uncircumcised.)
+          now in H6189 עָרֵל (uncircumcised (person).)   [was H6190; by 'feminine of'; letters yes]
+      16  H7639 שְׂבָכָה (checker, lattice, network, snare, wreath(-enwork).)
+          now in H7638 שָׂבָךְ (net.)   [was H7639; by 'feminine of'; letters yes]
+      15  H607 אַנְתָּה (as for thee, thou.)
+          now in H859 אַתָּה (thee, thou, ye, you.)   [was H607; by 'corresponding to'; letters aramaic]
+      15  H1166 בָּעַל (have dominion (over), be husband, marry(-ried, [id)
+          now in H1167 בַּעַל ([phrase] archer, [phrase] babbler, [phrase] bird, )   [was H1166; by 'denominative from'; letters yes]
+      15  H1710 דָּגָה (fish.)
+          now in H1709 דָּג (fish.)   [was H1710; by 'feminine of'; letters yes]
+      15  H4736 מִקְנָה ((he that is) bought, possession, piece, purchase.)
+          now in H7069 קָנָה (attain, buy(-er), teach to keep cattle, get, provo)   [was H4736; by 'feminine of'; letters yes]
+      15  H5103 נְהַר (river, stream.)
+          now in H5102 נָהַר (flow (together), be lightened.)   [was H5103; by 'corresponding to'; letters aramaic]
+      15  H5972 עַם (people.)
+          now in H5971 עַם (folk, men, nation, people.)   [was H5972; by 'corresponding to'; letters aramaic]
+      15  H6118 עֵקֶב ([idiom] because, by, end, for, if, reward.)
+          now in H6119 עָקֵב (heel, (horse-) hoof, last, lier in wait (by mistak)   [was H6117; by 'from'; letters yes]
+      15  H7229 רַב (captain, chief, great, lord, master, stout.)
+          now in H7231 רָבַב (increase, be many(-ifold), be more, multiply, ten )   [was H7229; by 'corresponding to'; letters aramaic]
+      15  H7564 רִשְׁעָה (fault, wickedly(-ness).)
+          now in H7561 רָשַׁע (condemn, make trouble, vex, be (commit, deal, depa)   [was H7564; by 'feminine of'; letters yes]
+      14  H479 אִלֵּךְ (these, those.)
+          now in H411 אֵל (these, those. Compare H428 (אֵלֶּה).)   [was H412; by 'prolonged from'; letters aramaic]
+      14  H1353 גְּאֻלָּה (kindred, redeem, redemption, right.)
+          now in H1350 גָּאַל ([idiom] in any wise, [idiom] at all, avenger, deli)   [was H1353; by 'participle of'; letters yes]
+      14  H1882 דָּת (decree, law.)
+          now in H1881 דָּת (commandment, commission, decree, law, manner.)   [was H1882; by 'corresponding to'; letters aramaic]
+   ... and 942 more in families.tsv
+
+2. TAKEN OUT OF A FAMILY (759): the tests above now keep them apart
+
+   10946  H853 אֵת ((as such unrepresented in English).)   [was in H225 אוּת (consent.)]
+    5774  H5921 עַל (above, according to(-ly), after, (as) against, amo)   [was in H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()]
+    5415  H3605 כֹּל ((in) all (manner, (ye)), altogether, any (manner),)   [was in H3634 כָּלַל ((make) perfect.)]
+    4943  H1121 בֵּן ([phrase] afflicted, age, (Ahoh-) (Ammon-) (Hachmon)   [was in H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)]
+    2127  H6440 פָּנִים ([phrase] accept, a-(be-) fore(-time), against, ang)   [was in H6437 פָּנָה (appear, at (even-) tide, behold, cast out, come on)]
+    2049  H1004 בַּיִת (court, daughter, door, [phrase] dungeon, family, [)   [was in H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)]
+    1873  H5971 עַם (folk, men, nation, people.)   [was in H6004 עָמַם (become dim, hide.)]
+    1261  H5704 עַד (against, and, as, at, before, by (that), even (to))   [was in H5710 עָדָה (adorn, deck (self), pass by, take away.)]
+    1090  H5892 עִיר (Ai (from margin), city, court (from margin), town.)   [was in H5782 עוּר ((a-) wake(-n, up), lift up (self), [idiom] master,)]
+    1052  H5973 עִם (accompanying, against, and, as ([idiom] long as), )   [was in H6004 עָמַם (become dim, hide.)]
+     929  H854 אֵת (against, among, before, by, for, from, in(-to), (o)   [was in H579 אָנָה (befall, deliver, happen, seek a quarrel.)]
+     874  H589 אֲנִי (I, (as for) me, mine, myself, we, [idiom] which, [)   [was in H595 אָנֹכִי (I, me, [idiom] which.)]
+     771  H3651 כֵּן ([phrase] after that (this, -ward, -wards), as... a)   [was in H3559 כּוּן (certain(-ty), confirm, direct, faithfulness, fashi)]
+     588  H1323 בַּת (apple (of the eye), branch, company, daughter, [id)   [was in H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)]
+     566  H582 אֱנוֹשׁ (another, [idiom] (blood-) thirsty, certain, chap(-)   [was in H605 אָנַשׁ (desperate(-ly wicked), incurable, sick, woeful.)]
+     553  H1992 הֵם (it, like, [idiom] (how, so) many (soever, more as))   [was in H1981 הֲלַךְ (walk.)]
+     506  H505 אֶלֶף (thousand.)   [was in H502 אָלַף (learn, teach, utter.)]
+     505  H8478 תַּחַת (as, beneath, [idiom] flat, in(-stead), (same) plac)   [was in H8430 תּוֹחַ (Toah.)]
+     498  H6310 פֶּה (accord(-ing as, -ing to), after, appointment, asse)   [was in H6284 פָּאָה (scatter into corners.)]
+     490  H5750 עוֹד (again, [idiom] all life long, at all, besides, but)   [was in H5749 עוּד (admonish, charge, earnestly, lift up, protest, cal)]
+     438  H5769 עוֹלָם (alway(-s), ancient (time), any more, continuance, )   [was in H5956 עָלַם ([idiom] any ways, blind, dissembler, hide (self), )]
+     413  H2719 חֶרֶב (axe, dagger, knife, mattock, sword, tool.)   [was in H2717 חָרַב (decay, (be) desolate, destroy(-er), (be) dry (up),)]
+     407  H996 בֵּין (among, asunder, at, between (-twixt...and), [phras)   [was in H995 בִּין (attend, consider, be cunning, diligently, direct, )]
+     401  H4725 מָקוֹם (country, [idiom] home, [idiom] open, place, room, )   [was in H6965 קוּם (abide, accomplish, [idiom] be clearer, confirm, co)]
+     395  H7651 שֶׁבַע (([phrase] by) seven(-fold),-s, (-teen, -teenth), -)   [was in H7650 שָׁבַע (adjure, charge (by an oath, with an oath), feed to)]
+     378  H7307 רוּחַ (air, anger, blast, breath, [idiom] cool, courage, )   [was in H7306 רוּחַ (accept, smell, [idiom] touch, make of quick unders)]
+     374  H8179 שַׁעַר (city, door, gate, port ([idiom] -er).)   [was in H8176 שָׁעַר (think.)]
+     360  H1818 דָּם (blood(-y, -guiltiness, (-thirsty), [phrase] innoce)   [was in H1826 דָּמַם (cease, be cut down (off), forbear, hold peace, qui)]
+     345  H168 אֹהֶל (covering, (dwelling) (place), home, tabernacle, te)   [was in H166 אָהַל (shine.)]
+     330  H6086 עֵץ ([phrase] carpenter, gallows, helve, [phrase] pine,)   [was in H6095 עָצָה (shut.)]
+     325  H3627 כְּלִי (armour(-bearer), artillery, bag, carriage, [phrase)   [was in H3615 כָּלָה (accomplish, cease, consume (away), determine, dest)]
+     315  H6242 עֶשְׂרִים ((six-) score, twenty(-ieth).)   [was in H6237 עָשַׂר ([idiom] surely, give (take) the tenth, (have, take)]
+     303  H4940 מִשְׁפָּחָה (family, kind(-red).)   [was in H8192 שָׁפָה (high, stick out.)]
+     300  H3966 מְאֹד (diligently, especially, exceeding(-ly), far, fast,)   [was in H181 אוּד ((fire-) brand.)]
+     298  H3899 לֶחֶם ((shew-) bread, [idiom] eat, food, fruit, loaf, mea)   [was in H3898 לָחַם (devour, eat, [idiom] ever, fight(-ing), overcome, )]
+     296  H6256 עֵת ([phrase] after, (al-) ways, [idiom] certain, [phra)   [was in H5710 עָדָה (adorn, deck (self), pass by, take away.)]
+     284  H1285 בְּרִית (confederacy, (con-) feder(-ate), covenant, league.)   [was in H1262 בָּרָה (choose, (cause to) eat, manifest, (give) meat.)]
+     272  H4616 מַעַן (because of, to the end (intent) that, for (to,... )   [was in H6030 עָנָה (give account, afflict (by mistake for H6031 (עָנָה)]
+     271  H4057 מִדְבָּר (desert, south, speech, wilderness.)   [was in H1696 דָבַר (answer, appoint, bid, command, commune, declare, d)]
+     252  H3824 לֵבָב ([phrase] bethink themselves, breast, comfortably, )   [was in H3823 לָבַב (make cakes, ravish, be wise.)]
+     252  H4294 מַטֶּה (rod, staff, tribe.)   [was in H5186 נָטָה ([phrase] afternoon, apply, bow (down, -ing), carry)]
+     247  H7272 רֶגֶל ([idiom] be able to endure, [idiom] according as, [)   [was in H7270 רָגַל (backbite, search, slander, (e-) spy (out), teach t)]
+     246  H2428 חַיִל (able, activity, ([phrase]) army, band of men (sold)   [was in H2342 חוּל (bear, (make to) bring forth, (make to) calve, danc)]
+     241  H410 אֵל (God (god), [idiom] goodly, [idiom] great, idol, mi)   [was in H193 אוּל (mighty, strength.)]
+     240  H1366 גְּבוּל (border, bound, coast, [idiom] great, landmark, lim)   [was in H1379 גָּבַל (be border, set (bounds about).)]
+     239  H5288 נַעַר (babe, boy, child, damsel (from the margin), lad, s)   [was in H5287 נָעַר (shake (off, out, self), overthrow, toss up and dow)]
+     233  H3915 לַיִל ((mid-)night (season).)   [was in H3883 לוּל (winding stair. Compare H3924 (לֻלָאָה).)]
+     225  H127 אֲדָמָה (country, earth, ground, husband(-man) (-ry), land.)   [was in H119 אָדַם (be (dyed, made) red (ruddy).)]
+     214  H1242 בֹּקֶר (([phrase]) day, early, morning, morrow.)   [was in H1239 בָּקַר ((make) inquire (-ry), (make) search, seek out.)]
+     202  H727 אָרוֹן (ark, chest, coffin.)   [was in H717 אָרָה (gather, pluck.)]
+     193  H3709 כַּף (branch, [phrase] foot, hand((-ful), -dle, (-led)),)   [was in H3721 כָּפַף (bow down (self).)]
+     191  H2691 חָצֵר (court, tower, village.)   [was in H2690 חָצַר (blow, sound, trumpeter.)]
+     188  H7453 רֵעַ (brother, companion, fellow, friend, husband, lover)   [was in H7462 רָעָה ([idiom] break, companion, keep company with, devou)]
+     183  H1241 בָּקָר (beeve, bull ([phrase] -ock), [phrase] calf, [phras)   [was in H1239 בָּקַר ((make) inquire (-ry), (make) search, seek out.)]
+     176  H8193 שָׂפָה (band, bank, binding, border, brim, brink, edge, la)   [was in H5595 סָפָה (add, augment, consume, destroy, heap, join, perish)]
+     167  H1755 דּוֹר (age, [idiom] evermore, generation, (n-) ever, post)   [was in H1752 דּוּר (dwell.)]
+     156  H8145 שֵׁנִי (again, either (of them), (an-) other, second (time)   [was in H8138 שָׁנָה (do (speak, strike) again, alter, double, (be given)]
+     153  H6828 צָפוֹן (north(-ern, side, -ward, wind).)   [was in H6845 צָפַן (esteem, hide(-den one, self), lay up, lurk (be set)]
+     141  H5158 נַחַל (brook, flood, river, stream, valley.)   [was in H5157 נָחַל (divide, have (inheritance), take as a heritage, (c)]
+     140  H3225 יָמִין ([phrase] left-handed, right (hand, side), south.)   [was in H3231 יָמַן (go (turn) to (on, use) the right hand.)]
+     135  H3678 כִּסֵּא (seat, stool, throne.)   [was in H3680 כָּסָה (clad self, close, clothe, conceal, cover (self), ()]
+     133  H6435 פֵּן ((lest) (peradventure), that...not.)   [was in H6437 פָּנָה (appear, at (even-) tide, behold, cast out, come on)]
+     133  H6499 פַּר (([phrase] young) bull(-ock), calf, ox.)   [was in H6565 פָּרַר ([idiom] any ways, break (asunder), cast off, cause)]
+     126  H6106 עֶצֶם (body, bone, [idiom] life, (self-) same, strength, )   [was in H6105 עָצַם (break the bones, close, be great, be increased, be)]
+     125  H2534 חֵמָה (anger, bottles, hot displeasure, furious(-ly, -ry))   [was in H3179 יָחַם (get heat, be hot, conceive, be warm.)]
+     120  H587 אֲנַחְנוּ (ourselves, us, we.)   [was in H595 אָנֹכִי (I, me, [idiom] which.)]
+     117  H3956 לָשׁוֹן ([phrase] babbler, bay, [phrase] evil speaker, lang)   [was in H3960 לָשַׁן (accuse, slander.)]
+     109  H7535 רַק (but, even, except, howbeit howsoever, at the least)   [was in H7556 רָקַק (spit.)]
+     109  H8083 שְׁמֹנֶה (eight(-een, -eenth), eighth.)   [was in H8080 שָׁמַן (become (make, wax) fat.)]
+     105  H1157 בְּעַד (about, at by (means of), for, over, through, up (-)   [was in H5710 עָדָה (adorn, deck (self), pass by, take away.)]
+     101  H6996 קָטָן (least, less(-er), little (one), small(-est, one, q)   [was in H6962 קוּט (begrieved, loathe self.)]
+      96  H2543 חֲמוֹר ((he) ass.)   [was in H2560 חָמַר (daub, befoul, be red, trouble.)]
+      91  H2220 זְרוֹעַ (arm, [phrase] help, mighty, power, shoulder, stren)   [was in H2232 זָרַע (bear, conceive seed, set with sow(-er), yield.)]
+      88  H1817 דֶּלֶת (door (two-leaved), gate, leaf, lid. (Psalm 141:3).)   [was in H1802 דָּלָה (draw (out), [idiom] enough, lift up.)]
+      87  H6051 עָנָן (cloud(-y).)   [was in H6049 עָנַן ([idiom] bring, enchanter, Meonemin, observe(-r of))]
+      84  H1167 בַּעַל ([phrase] archer, [phrase] babbler, [phrase] bird, )   [was in H1166 בָּעַל (have dominion (over), be husband, marry(-ried, [id)]
+      82  H2145 זָכָר ([idiom] him, male, man(child, -kind).)   [was in H2142 זָכַר ([idiom] burn (incense), [idiom] earnestly, be male)]
+      80  H226 אוֹת (mark, miracle, (en-) sign, token.)   [was in H225 אוּת (consent.)]
+      80  H738 אֲרִי ((young) lion, [phrase] pierce (from the margin).)   [was in H717 אָרָה (gather, pluck.)]
+      80  H1964 הֵיכָל (palace, temple.)   [was in H3201 יָכֹל (be able, any at all (ways), attain, can (away with)]
+
+3. LINKS BROKEN BY THE LETTER TEST (88 used in the text): Strong's says derived, but the parent's letters are not in the word
+
+    2049  H1004 בַּיִת (court, daughter, door, [phrase] dungeon, family, [)
+          'from' H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)  (hedged)
+    1619  H3027 יָד (([phrase] be) able, [idiom] about, [phrase] armhol)
+          'from' H3709 כַּף (branch, [phrase] foot, hand((-ful), -dle, (-led)),)
+     929  H854 אֵת (against, among, before, by, for, from, in(-to), (o)
+          'from' H579 אָנָה (befall, deliver, happen, seek a quarrel.)  (hedged)
+     604  H2063 זֹאת (hereby (-in, -with), it, likewise, the one (other,)
+          'feminine of' H2089 זֶה (lamb.)
+     588  H1323 בַּת (apple (of the eye), branch, company, daughter, [id)
+          'from' H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)
+     553  H1992 הֵם (it, like, [idiom] (how, so) many (soever, more as))
+          'plural from' H1981 הֲלַךְ (walk.)
+     498  H6310 פֶּה (accord(-ing as, -ing to), after, appointment, asse)
+          'from' H6284 פָּאָה (scatter into corners.)
+     296  H6256 עֵת ([phrase] after, (al-) ways, [idiom] certain, [phra)
+          'from' H5703 עַד (eternity, ever(-lasting, -more), old, perpetually,)
+     252  H4294 מַטֶּה (rod, staff, tribe.)
+          'from' H5186 נָטָה ([phrase] afternoon, apply, bow (down, -ing), carry)
+     176  H8193 שָׂפָה (band, bank, binding, border, brim, brink, edge, la)
+          'from' H5595 סָפָה (add, augment, consume, destroy, heap, join, perish)  (hedged)
+      72  H4069 מַדּוּעַ (how, wherefore, why.)
+          'from' H4100 מָה (how (long, oft, (-soever)), (no-) thing, what (end)
+      48  H4347 מַכָּה (beaten, blow, plague, slaughter, smote, [idiom] so)
+          'from' H5221 נָכָה (beat, cast forth, clap, give (wounds), [idiom] go )
+      47  H7716 שֶׂה ((lesser, small) cattle, ewe, goat, lamb, sheep. Co)
+          'from' H7582 שָׁאָה (be desolate, (make a) rush(-ing), (lay) waste.)  (hedged)
+      39  H335 אַי (how, what, whence, where, whether, which (way).)
+          'from' H370 אַיִן (whence, where.)  (hedged)
+      30  H1406 גָּג (roof (of the house), (house) top (of the house).)
+          'reduplication from' H1342 גָּאָה (gloriously, grow up, increase, be risen, triumph.)  (hedged)
+      29  H4296 מִטָּה (bed(-chamber), bier.)
+          'from' H5186 נָטָה ([phrase] afternoon, apply, bow (down, -ing), carry)
+      25  H6372 פִּינְחָס (Phinehas.)
+          'from' H6310 פֶּה (accord(-ing as, -ing to), after, appointment, asse)  (hedged)
+      19  H4295 מַטָּה (beneath, down(-ward), less, very low, under(-neath)
+          'from' H5786 עָוַר (blind, put out. See also H5895 (עַיִר).)
+      18  H5496 סוּת (entice, move, persuade, provoke, remove, set on, s)
+          'denominative from' H7898 שַׁיִת (thorns.)  (hedged)
+      16  H1942 הַוָּה (calamity, iniquity, mischief, mischievous (thing),)
+          'from' H1933 הָוָא (be, [idiom] have.)
+      15  H645 אֵפוֹ (here, now, where?)
+          'from' H6311 פֹּה (here, hither, the one (other, this, that) side.)
+      14  H232 אֵזוֹר (girdle.)
+          'from' H246 אֲזִקִּים (chains.)
+      14  H4478 מָן (manna.)
+          'from' H4100 מָה (how (long, oft, (-soever)), (no-) thing, what (end)
+      14  H6806 צַעַד (pace, step.)
+          'from' H6804 צַנְתָּרָה (pipe.)
+      13  H2916 טִיט (clay, dirt, mire.)
+          'from' H2894 טוּא (sweep.)
+      12  H994 בִּי (alas, O, oh.)
+          'from' H1158 בָּעָה (cause, inquire, seek up, swell out.)  (hedged)
+       8  H3189 יַחַת (Jahath.)
+          'from' H3161 יָחַד (join, unite.)
+       7  H1460 גֵּו ([phrase] among, back, body.)
+          'from' H1342 גָּאָה (gloriously, grow up, increase, be risen, triumph.)
+       7  H5297 נֹף (Noph.)
+          'variation of' H4644 מֹף (Memphis. Compare H5297 (נֹף).)
+       5  H1660 גַּת ((wine-) press (fat).)
+          'from' H5059 נָגַן (player on instruments, sing to the stringed instru)  (hedged)
+       5  H2929 טַלְמוֹן (Talmon.)
+          'the same as' H2728 חָרְגֹּל (beetle.)
+       5  H4976 מַתָּן (gift, to give, reward.)
+          'from' H5414 נָתַן (add, apply, appoint, ascribe, assign, [idiom] aven)
+       4  H3446 יִשְׂחָק (Isaac. Compare H3327 (יִצְחָק).)
+          'from' H7831 שַׁחֲצוֹם (Shahazimah (from the margin).)
+       4  H4165 מוּצָק (casting, hardness.)
+          'from' H5694 עָגִיל (earring.)
+       4  H4326 מִיָּמִן (Miamin, Mijamin.)
+          'form for' H4509 מִנְיָמִין (Miniamin. Compare H4326 (מִיָּמִן).)
+       4  H4531 מַסָּה (temptation, trial.)
+          'from' H5254 נָסָה (adventure, assay, prove, tempt, try.)
+       4  H4542 מִסְכֵּן (poor (man).)
+          'from' H5531 סִכְלוּת (folly, foolishness.)
+       4  H6304 פְּדוּת (division, redeem, redemption.)
+          'from' H6929 קֵדְמָה (Kedemah.)
+       4  H7803 שׁוּתֶלַח (Shuthelah.)
+          'from' H7582 שָׁאָה (be desolate, (make a) rush(-ing), (lay) waste.)  (hedged)
+       3  H101 אַגָּן (basin, cup, goblet.)
+          'from' H5059 נָגַן (player on instruments, sing to the stringed instru)  (hedged)
+       3  H250 אֶזְרָחִי (Ezrahite.)
+          'patronymic from' H2246 חֹבָב (Hobab.)
+       3  H253 אָח (ah, alas.)
+          'variation for' H162 אֲהָהּ (ah, alas.)
+       3  H1209 בֵּצַי (Bezai.)
+          'the same as' H1153 בְּסַי (Besai.)  (hedged)
+       3  H2649 חִפָּזוֹן (haste.)
+          'from' H2468 חֻלְדָּה (Huldah.)
+       3  H3194 יֻטָּה (Juttah.)
+          'from' H5186 נָטָה ([phrase] afternoon, apply, bow (down, -ing), carry)
+       3  H4683 מַצָּה (contention, debate, strife.)
+          'from' H5327 נָצָה (be laid waste, runinous, strive (together).)
+       3  H4712 מֵצַר (distress, pain, strait.)
+          'from' H6896 קֵבָה (maw.)
+       3  H4855 מַשָּׁא (exaction, usury.)
+          'from' H5383 נָשָׁה (creditor, exact, extortioner, lend, usurer, lend o)
+       3  H7083 קֶסֶת (inkhorn.)
+          'the same as' H3563 כּוֹס (cup, (small) owl. Compare H3599 (כִּיס).)
+       2  H78 אִבְצָן (Ibzan.)
+          'the same as' H76 אֲבַעְבֻּעָה (blains.)
+       2  H1772 דַּיָּה (vulture.)
+          'intensive from' H1675 דָּאָה (fly.)
+       2  H1963 הֵיךְ (how.)
+          'form for' H349 אֵיךְ (how, what.)
+       2  H2125 זִיזָה (Zizah.)
+          'form for' H2124 זִיזָא (Ziza.)
+       2  H2842 חָשַׁשׁ (chaff.)
+          'variation for' H7179 קַשׁ (stubble.)
+       2  H3109 יוֹחָא (Joha.)
+          'from' H3068 יְהֹוָה (Jehovah, the Lord. Compare H3050 (יָהּ), H3069 (יְ)  (hedged)
+       2  H3115 יוֹכֶבֶד (Jochebed.)
+          'from' H3068 יְהֹוָה (Jehovah, the Lord. Compare H3050 (יָהּ), H3069 (יְ)
+       2  H4183 מוֹרַשְׁתִּי (Morashthite.)
+          'patrial from' H4182 מוֹרֶשֶׁת גַּת (Moresheth-gath.)
+       2  H4259 מְחֹלָתִי (Mecholathite.)
+          'patrial from' H65 אָבֵל מְחוֹלָה (Abel-meholah.)
+       2  H5479 סוֹטַי (Sotai.)
+          'from' H7750 שׂוּט (turn aside to.)
+       2  H6161 עֲרֻבָּה (pledge, surety.)
+          'participle of' H6048 עֲנַמֶּלֶךְ (Anammelech.)
+       2  H6164 עַרְבָתִי (Arbahite.)
+          'patrial from' H1026 בֵּית הָעֲרָבָה (Beth-arabah.)
+       1  H111 אֲדַד (Hadad.)
+          'variation for' H2301 חֲדַד (Hadad.)  (hedged)
+       1  H159 אֹהַב (love.)
+          'from' H156 אָדַשׁ (thresh.)
+       1  H1454 גֵּה (this.)
+          'error for' H2088 זֶה (he, [idiom] hence, [idiom] here, it(-self), [idiom)  (hedged)
+       1  H1615 גִּר (chalk(-stone).)
+          'from' H3564 כּוּר (furnace. Compare H3600 (כִּיר).)  (hedged)
+       1  H1929 הָהּ (woe worth.)
+          'form of' H162 אֲהָהּ (ah, alas.)
+       1  H2058 וׇפְסִי (Vophsi.)
+          'from' H3254 יָסַף (add, [idiom] again, [idiom] any more, [idiom] ceas)  (hedged)
+       1  H2059 וַשְׁנִי (Vashni.)
+          'from' H3461 יִשְׁמְרַי (Ishmerai.)  (hedged)
+       1  H2079 זַבַּי (Zabbai.)
+          'error for' H2140 זַכַּי (Zaccai.)  (hedged)
+       1  H3770 כְּרֵשׂ (belly.)
+          'variation from' H7164 קָרַס (stoop.)
+       1  H4297 מֻטֶּה (perverseness.)
+          'from' H5186 נָטָה ([phrase] afternoon, apply, bow (down, -ing), carry)
+       1  H4298 מֻטָּה (stretching out.)
+          'from' H5186 נָטָה ([phrase] afternoon, apply, bow (down, -ing), carry)
+       1  H4558 מִסְפָּר (Mizpar. Compare H4559 (מִסְפֶּרֶת).)
+          'the same as' H4457 מֶלְקָח (snuffers, tongs.)
+       1  H4559 מִסְפֶּרֶת (Mispereth. Compare H4458 (מֶלְתָּחָה).)
+          'feminine of' H4437 מַלְכוּ (kingdom, kingly, realm, reign.)
+       1  H4649 מֻפִּים (Muppim. Compare H8206 (שֻׁפִּים).)
+          'from' H5130 נוּף (lift up, move, offer, perfume, send, shake, sift, )  (hedged)
+       1  H4695 מַצּוּת (that contended.)
+          'from' H5327 נָצָה (be laid waste, runinous, strive (together).)
+       1  H4860 מַשָּׁאוֹן (deceit.)
+          'from' H5377 נָשָׁא (beguile, deceive, [idiom] greatly, [idiom] utterly)
+       1  H4874 מַשֶּׁה ([phrase] creditor.)
+          'from' H5383 נָשָׁה (creditor, exact, extortioner, lend, usurer, lend o)
+       1  H4890 מִשְׂחַק (scorn.)
+          'from' H7831 שַׁחֲצוֹם (Shahazimah (from the margin).)
+       1  H5204 נִי (wailing.)
+          'from' H5091 נָהָה (lament, wail.)  (hedged)
+
+4. CHAINS STOPPED (717): Strong's goes on, but the next word has
+   other root letters and a meaning score under 0.15.  Near misses first
+   (the higher scores are the ones most worth a look); any that should join,
+   put in family_overrides.tsv.
+
+      41  H575 אָן ([phrase] any (no) whither, now, where, whither(-so)
+          stopped before H370 אַיִן (whence, where.)   score 0.15
+      17  H370 אַיִן (whence, where.)
+          stopped before H369 אַיִן (else, except, fail, (father-) less, be gone, in(-c)   score 0.15
+       8  H4291 מְטָא (come, reach.)
+          stopped before H4672 מָצָא ([phrase] be able, befall, being, catch, [idiom] ce)   score 0.15
+       2  H6196 עַרְמוֹן (chestnut tree.)
+          stopped before H6191 עָרַם ([idiom] very, beware, take crafty (counsel), be pr)   score 0.15
+      79  H7794 שׁוֹר (bull(-ock), cow, ox, wall (by mistake for H7791 (ש)
+          stopped before H7788 שׁוּר (go, singular See also H7891 (שִׁיר).)   score 0.15
+      10  H2213 זֵר (crown.)
+          stopped before H2237 זָרַר (sneeze.)   score 0.15
+       8  H4694 מְצוּרָה (fenced (city, fort, munition, strong hold.)
+          stopped before H6696 צוּר (adversary, assault, beset, besiege, bind (up), cas)   score 0.15
+      23  H4522 מַס (discomfited, levy, task(-master), tribute(-tary).)
+          stopped before H4549 מָסַס (discourage, faint, be loosed, melt (away), refuse,)   score 0.15
+       2  H1128 בֶּן־דֶּקֶר (the son of Dekar.)
+          stopped before H1121 בֵּן ([phrase] afflicted, age, (Ahoh-) (Ammon-) (Hachmon)   score 0.14
+       2  H3704 כֶּסֶת (pillow.)
+          stopped before H3680 כָּסָה (clad self, close, clothe, conceal, cover (self), ()   score 0.14
+      87  H6051 עָנָן (cloud(-y).)
+          stopped before H6049 עָנַן ([idiom] bring, enchanter, Meonemin, observe(-r of))   score 0.14
+      10  H6049 עָנַן ([idiom] bring, enchanter, Meonemin, observe(-r of))
+          stopped before H6051 עָנָן (cloud(-y).)   score 0.14
+       1  H6050 עֲנַן (cloud.)
+          stopped before H6049 עָנַן ([idiom] bring, enchanter, Meonemin, observe(-r of))   score 0.14
+       1  H4626 מַעַר (nakedness, proportion.)
+          stopped before H6168 עָרָה (leave destitute, discover, empty, make naked, pour)   score 0.14
+     135  H3678 כִּסֵּא (seat, stool, throne.)
+          stopped before H3680 כָּסָה (clad self, close, clothe, conceal, cover (self), ()   score 0.14
+     378  H7307 רוּחַ (air, anger, blast, breath, [idiom] cool, courage, )
+          stopped before H7306 רוּחַ (accept, smell, [idiom] touch, make of quick unders)   score 0.14
+      11  H7308 רוּחַ (mind, spirit, wind.)
+          stopped before H7306 רוּחַ (accept, smell, [idiom] touch, make of quick unders)   score 0.14
+       3  H165 אֱהִי (I will be (Hosea 13:10,14) (which is often the ren)
+          stopped before H335 אַי (how, what, whence, where, whether, which (way).)   score 0.13
+      52  H4279 מָחָר (time to come, tomorrow.)
+          stopped before H309 אָחַר (continue, defer, delay, hinder, be late (slack), s)   score 0.13
+     272  H4616 מַעַן (because of, to the end (intent) that, for (to,... )
+          stopped before H6030 עָנָה (give account, afflict (by mistake for H6031 (עָנָה)   score 0.13
+      36  H339 אִי (country, isle, island.)
+          stopped before H183 אָוָה (covet, (greatly) desire, be desirous, long, lust ()   score 0.13
+     133  H6499 פַּר (([phrase] young) bull(-ock), calf, ox.)
+          stopped before H6565 פָּרַר ([idiom] any ways, break (asunder), cast off, cause)   score 0.13
+      10  H7054 קָמָה ((standing) corn, grown up, stalk.)
+          stopped before H6965 קוּם (abide, accomplish, [idiom] be clearer, confirm, co)   score 0.12
+      55  H8127 שֵׁן (crag, [idiom] forefront, ivory, [idiom] sharp, too)
+          stopped before H8150 שָׁנַן (prick, sharp(-en), teach diligently, whet.)   score 0.12
+      18  H403 אָכֵן (but, certainly, nevertheless, surely, truly, veril)
+          stopped before H3559 כּוּן (certain(-ty), confirm, direct, faithfulness, fashi)   score 0.12
+      74  H5795 עֵז ((she) goat, kid.)
+          stopped before H5810 עָזַז (harden, impudent, prevail, strengthen (self), be s)   score 0.12
+       1  H5796 עֵז (goat.)
+          stopped before H5810 עָזַז (harden, impudent, prevail, strengthen (self), be s)   score 0.12
+      14  H2298 חַד (a, first, one, together.)
+          stopped before H258 אָחַד (go one way or other.)   score 0.12
+       1  H6736 צִיר (beauty, idol.)
+          stopped before H6735 צִיר (ambassador, hinge, messenger, pain, pang, sorrow. )   score 0.12
+    5774  H5921 עַל (above, according to(-ly), after, (as) against, amo)
+          stopped before H5920 עַל (above, high, most High.)   score 0.12
+     104  H5922 עַל (about, against, concerning, for, (there-) fore, fr)
+          stopped before H5920 עַל (above, high, most High.)   score 0.12
+       3  H7304 רָוַח (be refreshed, large.)
+          stopped before H7306 רוּחַ (accept, smell, [idiom] touch, make of quick unders)   score 0.11
+       1  H377 אִישׁ (show (one) self a man.)
+          stopped before H582 אֱנוֹשׁ (another, [idiom] (blood-) thirsty, certain, chap(-)   score 0.11
+       1  H3975 מְאוּרָה (den.)
+          stopped before H215 אוֹר ([idiom] break of day, glorious, kindle, (be, en-, )   score 0.11
+       4  H6734 צִיצִת (fringe, lock.)
+          stopped before H6731 צִיץ (blossom, flower, plate, wing.)   score 0.11
+       8  H3284 יַעֲנָה ([phrase] owl.)
+          stopped before H3282 יַעַן (because (that), forasmuch ([phrase] as), seeing th)   score 0.10
+      53  H7723 שָׁוְא (false(-ly), lie, lying, vain, vanity.)
+          stopped before H7722 שׁוֹא (desolate(-ion), destroy, destruction, storm, waste)   score 0.10
+      20  H457 אֱלִיל (idol, no value, thing of nought.)
+          stopped before H408 אַל (nay, neither, [phrase] never, no, nor, not, nothin)   score 0.10
+      11  H6936 קׇדְקֹד (crown (of the head), pate, scalp, top of the head.)
+          stopped before H6915 קָדַד (bow (down) (the) head, stoop.)   score 0.10
+       3  H7771 שׁוֹעַ (bountiful, crying, rich.)
+          stopped before H7768 שָׁוַע (cry (aloud, out), shout.)   score 0.10
+       4  H7880 שִׂיחַ (bush, plant, shrub.)
+          stopped before H7878 שִׂיחַ (commune, complain, declare, meditate, muse, pray, )   score 0.10
+       1  H5751 עוֹד (while.)
+          stopped before H5749 עוּד (admonish, charge, earnestly, lift up, protest, cal)   score 0.10
+       8  H865 אֶתְמוֹל ([phrase] before (that) time, [phrase] heretofore, )
+          stopped before H853 אֵת ((as such unrepresented in English).)   score 0.10
+      86  H6285 פֵּאָה (corner, end, quarter, side.)
+          stopped before H6311 פֹּה (here, hither, the one (other, this, that) side.)   score 0.10
+      17  H3653 כֵּן (base, estate, foot, office, place, well.)
+          stopped before H3651 כֵּן ([phrase] after that (this, -ward, -wards), as... a)   score 0.10
+      45  H194 אוּלַי (if so be, may be, peradventure, unless.)
+          stopped before H176 אוֹ (also, and, either, if, at the least, [idiom] nor, )   score 0.10
+       6  H6767 צְלָצַל (cymbal, locust, shadowing, spear.)
+          stopped before H6750 צָלַל (quiver, tingle.)   score 0.10
+      17  H4526 מִסְגֶּרֶת (border, close place, hole.)
+          stopped before H5462 סָגַר (close up, deliver (up), give over (up), inclose, [)   score 0.10
+     401  H4725 מָקוֹם (country, [idiom] home, [idiom] open, place, room, )
+          stopped before H6965 קוּם (abide, accomplish, [idiom] be clearer, confirm, co)   score 0.10
+       4  H5920 עַל (above, high, most High.)
+          stopped before H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()   score 0.09
+     105  H1157 בְּעַד (about, at by (means of), for, over, through, up (-)
+          stopped before H5704 עַד (against, and, as, at, before, by (that), even (to))   score 0.09
+       1  H3821 לֵב (heart.)
+          stopped before H3824 לֵבָב ([phrase] bethink themselves, breast, comfortably, )   score 0.08
+      49  H5703 עַד (eternity, ever(-lasting, -more), old, perpetually,)
+          stopped before H5710 עָדָה (adorn, deck (self), pass by, take away.)   score 0.08
+      28  H5945 עֶלְיוֹן ((Most, on) high(-er, -est), upper(-most).)
+          stopped before H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()   score 0.08
+       2  H1253 בֹּר ([idiom] never so, purely.)
+          stopped before H1305 בָּרַר (make bright, choice, chosen, cleanse (be clean), c)   score 0.08
+     771  H3651 כֵּן ([phrase] after that (this, -ward, -wards), as... a)
+          stopped before H3559 כּוּן (certain(-ty), confirm, direct, faithfulness, fashi)   score 0.08
+      58  H1097 בְּלִי (corruption, ig(norantly), for lack of, where no...)
+          stopped before H1086 בָּלָה (consume, enjoy long, become (make, wax) old, spend)   score 0.07
+       7  H7898 שַׁיִת (thorns.)
+          stopped before H7896 שִׁית (apply, appoint, array, bring, consider, lay (up), )   score 0.07
+      22  H4962 מַת ([phrase] few, [idiom] friends, men, persons, [idio)
+          stopped before H4970 מָתַי (long, when.)   score 0.06
+       5  H380 אִישׁוֹן (apple (of the eye), black, obscure.)
+          stopped before H376 אִישׁ (also, another, any (man), a certain, [phrase] cham)   score 0.06
+      32  H8426 תּוֹדָה (confession, (sacrifice of) praise, thanks(-giving,)
+          stopped before H3027 יָד (([phrase] be) able, [idiom] about, [phrase] armhol)   score 0.06
+      49  H8242 שַׂק (sack(-cloth, -clothes).)
+          stopped before H8264 שָׁקַק (have appetite, justle one against another, long, r)   score 0.06
+       9  H8585 תְּעָלָה (conduit, cured, healing, little river, trench, wat)
+          stopped before H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()   score 0.06
+      49  H2008 הֵנָּה (here, hither(-to), now, on this (that) side, [phra)
+          stopped before H2004 הֵן ([idiom] in, such like, (with) them, thereby, there)   score 0.05
+      38  H8492 תִּירוֹשׁ ((new, sweet) wine.)
+          stopped before H3423 יָרַשׁ (cast out, consume, destroy, disinherit, dispossess)   score 0.05
+     114  H3034 יָדָה (cast (out), (make) confess(-ion), praise, shoot, ()
+          stopped before H3027 יָד (([phrase] be) able, [idiom] about, [phrase] armhol)   score 0.05
+     490  H5750 עוֹד (again, [idiom] all life long, at all, besides, but)
+          stopped before H5749 עוּד (admonish, charge, earnestly, lift up, protest, cal)   score 0.04
+     325  H3627 כְּלִי (armour(-bearer), artillery, bag, carriage, [phrase)
+          stopped before H3615 כָּלָה (accomplish, cease, consume (away), determine, dest)   score 0.03
+    1261  H5704 עַד (against, and, as, at, before, by (that), even (to))
+          stopped before H5703 עַד (eternity, ever(-lasting, -more), old, perpetually,)   score 0.03
+     246  H2428 חַיִל (able, activity, ([phrase]) army, band of men (sold)
+          stopped before H2342 חוּל (bear, (make to) bring forth, (make to) calve, danc)   score 0.02
+   10946  H853 אֵת ((as such unrepresented in English).)
+          stopped before H226 אוֹת (mark, miracle, (en-) sign, token.)   score 0.00
+    5415  H3605 כֹּל ((in) all (manner, (ye)), altogether, any (manner),)
+          stopped before H3634 כָּלַל ((make) perfect.)   score 0.00
+    1873  H5971 עַם (folk, men, nation, people.)
+          stopped before H6004 עָמַם (become dim, hide.)   score 0.00
+    1090  H5892 עִיר (Ai (from margin), city, court (from margin), town.)
+          stopped before H5782 עוּר ((a-) wake(-n, up), lift up (self), [idiom] master,)   score 0.00
+    1052  H5973 עִם (accompanying, against, and, as ([idiom] long as), )
+          stopped before H6004 עָמַם (become dim, hide.)   score 0.00
+     874  H589 אֲנִי (I, (as for) me, mine, myself, we, [idiom] which, [)
+          stopped before H595 אָנֹכִי (I, me, [idiom] which.)   score 0.00
+     595  H3820 לֵב ([phrase] care for, comfortably, consent, [idiom] c)
+          stopped before H3823 לָבַב (make cakes, ravish, be wise.)   score 0.00
+     561  H1471 גּוֹי (Gentile, heathen, nation, people.)
+          stopped before H1465 גֵּוָה (body.)   score 0.00
+     407  H996 בֵּין (among, asunder, at, between (-twixt...and), [phras)
+          stopped before H995 בִּין (attend, consider, be cunning, diligently, direct, )   score 0.00
+     360  H1818 דָּם (blood(-y, -guiltiness, (-thirsty), [phrase] innoce)
+          stopped before H1826 דָּמַם (cease, be cut down (off), forbear, hold peace, qui)   score 0.00
+     330  H6086 עֵץ ([phrase] carpenter, gallows, helve, [phrase] pine,)
+          stopped before H6095 עָצָה (shut.)   score 0.00
+     315  H6242 עֶשְׂרִים ((six-) score, twenty(-ieth).)
+          stopped before H6235 עֶשֶׂר (ten, (fif-, seven-) teen.)   score 0.00
+     303  H4940 מִשְׁפָּחָה (family, kind(-red).)
+          stopped before H8192 שָׁפָה (high, stick out.)   score 0.00
+     300  H3966 מְאֹד (diligently, especially, exceeding(-ly), far, fast,)
+          stopped before H181 אוּד ((fire-) brand.)   score 0.00
+     284  H1285 בְּרִית (confederacy, (con-) feder(-ate), covenant, league.)
+          stopped before H1262 בָּרָה (choose, (cause to) eat, manifest, (give) meat.)   score 0.00
+     273  H68 אֶבֶן ([phrase] carbuncle, [phrase] mason, [phrase] plumm)
+          stopped before H1129 בָּנָה ((begin to) build(-er), obtain children, make, repa)   score 0.00
+     252  H3824 לֵבָב ([phrase] bethink themselves, breast, comfortably, )
+          stopped before H3823 לָבַב (make cakes, ravish, be wise.)   score 0.00
+     233  H3915 לַיִל ((mid-)night (season).)
+          stopped before H3883 לוּל (winding stair. Compare H3924 (לֻלָאָה).)   score 0.00
+     202  H727 אָרוֹן (ark, chest, coffin.)
+          stopped before H717 אָרָה (gather, pluck.)   score 0.00
+     193  H3709 כַּף (branch, [phrase] foot, hand((-ful), -dle, (-led)),)
+          stopped before H3721 כָּפַף (bow down (self).)   score 0.00
+     133  H6435 פֵּן ((lest) (peradventure), that...not.)
+          stopped before H6437 פָּנָה (appear, at (even-) tide, behold, cast out, come on)   score 0.00
+     120  H587 אֲנַחְנוּ (ourselves, us, we.)
+          stopped before H595 אָנֹכִי (I, me, [idiom] which.)   score 0.00
+     112  H1115 בִּלְתִּי (because un(satiable), beside, but, [phrase] contin)
+          stopped before H1086 בָּלָה (consume, enjoy long, become (make, wax) old, spend)   score 0.00
+     109  H7535 רַק (but, even, except, howbeit howsoever, at the least)
+          stopped before H7534 רַק (lean(-fleshed), thin.)   score 0.00
+     101  H6996 קָטָן (least, less(-er), little (one), small(-est, one, q)
+          stopped before H6962 קוּט (begrieved, loathe self.)   score 0.00
+      90  H7892 שִׁיר (musical(-ick), [idiom] sing(-er, -ing), song.)
+          stopped before H7788 שׁוּר (go, singular See also H7891 (שִׁיר).)   score 0.00
+      88  H1817 דֶּלֶת (door (two-leaved), gate, leaf, lid. (Psalm 141:3).)
+          stopped before H1802 דָּלָה (draw (out), [idiom] enough, lift up.)   score 0.00
+      87  H7891 שִׁיר (behold (by mistake for H7789 (שׁוּר)), sing(-er, -)
+          stopped before H7788 שׁוּר (go, singular See also H7891 (שִׁיר).)   score 0.00
+      82  H3606 כֹּל (all, any, + (forasmuch) as, + be-(for this) cause,)
+          stopped before H3634 כָּלַל ((make) perfect.)   score 0.00
+      80  H226 אוֹת (mark, miracle, (en-) sign, token.)
+          stopped before H225 אוּת (consent.)   score 0.00
+      80  H738 אֲרִי ((young) lion, [phrase] pierce (from the margin).)
+          stopped before H717 אָרָה (gather, pluck.)   score 0.00
+      80  H1964 הֵיכָל (palace, temple.)
+          stopped before H3201 יָכֹל (be able, any at all (ways), attain, can (away with)   score 0.00
+      78  H6697 צוּר (edge, [idiom] (mighty) God (one), rock, [idiom] sh)
+          stopped before H6696 צוּר (adversary, assault, beset, besiege, bind (up), cas)   score 0.00
+      76  H7198 קֶשֶׁת ([idiom] arch(-er), [phrase] arrow, bow(-man, -shot)
+          stopped before H7185 קָשָׁה (be cruel, be fiercer, make grievous, be ((ask a), )   score 0.00
+      73  H1077 בַּל (lest, neither, no, none (that...), not (any), noth)
+          stopped before H1086 בָּלָה (consume, enjoy long, become (make, wax) old, spend)   score 0.00
+      71  H5775 עוֹף (bird, that flieth, flying, fowl.)
+          stopped before H5774 עוּף (brandish, be (wax) faint, flee away, fly (away), [)   score 0.00
+      68  H3603 כִּכָּר (loaf, morsel, piece, plain, talent.)
+          stopped before H3769 כָּרַר (dance(-ing).)   score 0.00
+      66  H953 בּוֹר (cistern, dungeon, fountain, pit, well.)
+          stopped before H952 בּוּר (declare.)   score 0.00
+      62  H3335 יָצַר ([idiom] earthen, fashion, form, frame, make(-r), p)
+          stopped before H3334 יָצַר (be distressed, be narrow, be straitened (in strait)   score 0.00
+      61  H34 אֶבְיוֹן (beggar, needy, poor (man).)
+          stopped before H14 אָבָה (consent, rest content will, be willing.)   score 0.00
+      60  H1516 גַּיְא (valley.)
+          stopped before H1466 גֵּוָה (lifting up, pride.)   score 0.00
+      58  H8672 תֵּשַׁע (nine ([phrase] -teen, [phrase] -teenth, -th).)
+          stopped before H8159 שָׁעָה (depart, be dim, be dismayed, look (away), regard, )   score 0.00
+      58  H1836 דֵּן ((afore-) time, [phrase] after this manner, here (-)
+          stopped before H1791 דֵּךְ (the same, this.)   score 0.00
+      56  H490 אַלְמָנָה (desolate house (palace), widow.)
+          stopped before H481 אָלַם (bind, be dumb, put to silence.)   score 0.00
+      54  H8040 שְׂמֹאול (left (hand, side).)
+          stopped before H8071 שִׂמְלָה (apparel, cloth(-es, -ing), garment, raiment. Compa)   score 0.00
+      54  H3407 יְרִיעָה (curtain.)
+          stopped before H3415 יָרַע (be grevious (only Isaiah 15:4; the rest belong to )   score 0.00
+      53  H4682 מַצָּה (unleaved (bread, cake), without leaven.)
+          stopped before H4711 מָצַץ (milk.)   score 0.00
+      53  H4082 מְדִינָה (([idiom] every) province.)
+          stopped before H1777 דִּין ((come) with a straight course.)   score 0.00
+      49  H2885 טַבַּעַת (ring.)
+          stopped before H2883 טָבַע (drown, fasten, settle, sink.)   score 0.00
+      48  H1544 גִּלּוּל (idol.)
+          stopped before H1556 גָּלַל (commit, remove, roll (away, down, together), run d)   score 0.00
+      45  H6967 קוֹמָה ([idiom] along, height, high, stature, tall.)
+          stopped before H6965 קוּם (abide, accomplish, [idiom] be clearer, confirm, co)   score 0.00
+      43  H5207 נִיחוֹחַ (sweet (odour).)
+          stopped before H5117 נוּחַ (cease, be confederate, lay, let down, (be) quiet, )   score 0.00
+      43  H8438 תּוֹלָע (crimson, scarlet, worm.)
+          stopped before H3216 יָלַע (devour.)   score 0.00
+      42  H1588 גַּן (garden.)
+          stopped before H1598 גָּנַן (defend.)   score 0.00
+      42  H6677 צַוָּאר (neck.)
+          stopped before H6696 צוּר (adversary, assault, beset, besiege, bind (up), cas)   score 0.00
+      42  H2945 טַף ((little) children (ones), families.)
+          stopped before H2952 טָפַף (mince.)   score 0.00
+      42  H8393 תְּבוּאָה (fruit, gain, increase, revenue.)
+          stopped before H935 בּוֹא (abide, apply, attain, [idiom] be, befall, [phrase])   score 0.00
+      40  H1715 דָּגָן (corn (floor), wheat.)
+          stopped before H1711 דָּגָה (grow.)   score 0.00
+      39  H4631 מְעָרָה (cave, den, hole.)
+          stopped before H5783 עוּר (be made naked.)   score 0.00
+      36  H8415 תְּהוֹם (deep (place), depth.)
+          stopped before H1949 הוּם (destroy, move, make a noise, put, ring again.)   score 0.00
+      36  H4159 מוֹפֵת (miracle, sign, wonder(-ed at).)
+          stopped before H3302 יָפָה (be beautiful, be (make self) fair(-r), deck.)   score 0.00
+      36  H4136 מוּל ((over) against, before, (fore-) front, from, (God-)
+          stopped before H4135 מוּל (circumcise(-ing), selves), cut down (in pieces), d)   score 0.00
+      36  H8398 תֵּבֵל (habitable part, world.)
+          stopped before H2986 יָבַל (bring (forth), carry, lead (forth).)   score 0.00
+      35  H5705 עַד ([idiom] and, at, for, (hither-) to, on till, (un-))
+          stopped before H5703 עַד (eternity, ever(-lasting, -more), old, perpetually,)   score 0.00
+      34  H1530 גַּל (billow, heap, spring, wave.)
+          stopped before H1556 גָּלַל (commit, remove, roll (away, down, together), run d)   score 0.00
+      33  H6241 עִשָּׂרוֹן (tenth deal.)
+          stopped before H6235 עֶשֶׂר (ten, (fif-, seven-) teen.)   score 0.00
+      32  H4283 מׇחֳרָת (morrow, next day.)
+          stopped before H309 אָחַר (continue, defer, delay, hinder, be late (slack), s)   score 0.00
+      32  H2600 חִנָּם (without a cause (cost, wages), causeless, to cost )
+          stopped before H2580 חֵן (favour, grace(-ious), pleasant, precious, (well-) )   score 0.00
+      32  H5980 עֻמָּה ((over) against, at, beside, hard by, in points.)
+          stopped before H6004 עָמַם (become dim, hide.)   score 0.00
+      32  H7416 רִמּוֹן (pomegranate.)
+          stopped before H7426 רָמַם (exalt, get (oneself) up, lift up (self), mount up.)   score 0.00
+      31  H3123 יוֹנָה (dove, pigeon.)
+          stopped before H3196 יַיִן (banqueting, wine, wine(-bibber).)   score 0.00
+      31  H676 אֶצְבַּע (finger, toe.)
+          stopped before H6648 צֶבַע (divers, colours.)   score 0.00
+      31  H3629 כִּלְיָה (kidneys, reins.)
+          stopped before H3627 כְּלִי (armour(-bearer), artillery, bag, carriage, [phrase)   score 0.00
+      29  H8071 שִׂמְלָה (apparel, cloth(-es, -ing), garment, raiment. Compa)
+          stopped before H5566 סֶמֶל (figure, idol, image.)   score 0.00
+      29  H5079 נִדָּה ([idiom] far, filthiness, [idiom] flowers, menstruo)
+          stopped before H5074 נָדַד (chase (away), [idiom] could not, depart, flee ([id)   score 0.00
+      27  H3104 יוֹבֵל (jubile, ram's horn, trumpet.)
+          stopped before H2986 יָבַל (bring (forth), carry, lead (forth).)   score 0.00
+      26  H5787 עִוֵּר (blind (men, people).)
+          stopped before H5785 עוֹר (hide, leather, skin.)   score 0.00
+      26  H1952 הוֹן (enough, [phrase] for nought, riches, substance, we)
+          stopped before H1951 הוּן (be ready.)   score 0.00
+      25  H6532 פֹּרֶכֶת (vail.)
+          stopped before H6531 פֶּרֶךְ (cruelty, rigour.)   score 0.00
+      24  H7699 שַׁד (breast, pap, teat.)
+          stopped before H7736 שׁוּד (waste.)   score 0.00
+
+5. JOINED ON THE LETTERS ALONE, NO MEANING IN COMMON (459), most used first.
+   The same letters can be two roots (na'ar youth, na'ar yell).  Any that should
+   stand alone, put in family_overrides.tsv as  root<TAB>root.
+
+     708  H1870 דֶּרֶךְ (along, away, because of, [phrase] by, conversation)
+          joined to H1869 דָּרַךְ (archer, bend, come, draw, go (over), guide, lead ()
+     401  H4196 מִזְבֵּחַ (altar.)
+          joined to H2076 זָבַח (kill, offer, (do) sacrifice, slay.)
+     376  H5002 נְאֻם ((hath) said, saith.)
+          joined to H5001 נָאַם (say.)
+     227  H7130 קֶרֶב ([idiom] among, [idiom] before, bowels, [idiom] unt)
+          joined to H7126 קָרַב ((cause to) approach, (cause to) bring (forth, near)
+     186  H5612 סֵפֶר (bill, book, evidence, [idiom] learn(-ed) (-ing), l)
+          joined to H5608 סָפַר (commune, (ac-) count; declare, number, [phrase] pe)
+     176  H6235 עֶשֶׂר (ten, (fif-, seven-) teen.)
+          joined to H6237 עָשַׂר ([idiom] surely, give (take) the tenth, (have, take)
+     167  H4399 מְלָאכָה (business, [phrase] cattle, [phrase] industrious, o)
+          joined to H4397 מֲלְאָךְ (ambassador, angel, king, messenger.)
+     164  H6607 פֶּתַח (door, entering (in), entrance (-ry), gate, opening)
+          joined to H6605 פָּתַח (appear, break forth, draw (out), let go free, (en-)
+     134  H6153 עֶרֶב ([phrase] day, even(-ing, tide), night.)
+          joined to H6150 עָרַב (be darkened, (toward) evening.)
+     118  H6471 פַּעַם (anvil, corner, foot(-step), going, (hundred-) fold)
+          joined to H6470 פָּעַם (move, trouble.)
+     109  H3671 כָּנָף ([phrase] bird, border, corner, end, feather(-ed), )
+          joined to H3670 כָּנַף (be removed.)
+      97  H7097 קָצֶה ([idiom] after, border, brim, brink, edge, end, (in)
+          joined to H7096 קָצָה (cut off, cut short, scrape (off).)
+      69  H6010 עֵמֶק (dale, vale, valley (often used as a part of proper)
+          joined to H6009 עָמַק ((be, have, make, seek) deep(-ly), depth, be profou)
+      67  H6913 קֶבֶר (burying place, grave, sepulchre.)
+          joined to H6912 קָבַר ([idiom] in any wise, bury(-ier).)
+      57  H7243 רְבִיעִי (foursquare, fourth (part).)
+          joined to H7251 רָבַע ((four-) square(-d).)
+      56  H490 אַלְמָנָה (desolate house (palace), widow.)
+          joined to H488 אַלְמָן (forsaken.)
+      48  H5038 נְבֵלָה ((dead) body, (dead) carcase, dead of itself, which)
+          joined to H5034 נָבֵל (disgrace, dishounour, lightly esteem, fade (away, )
+      37  H6239 עֹשֶׁר ([idiom] far (richer), riches.)
+          joined to H6238 עָשַׁר (be(-come, en-, make, make self, wax) rich, make (1)
+      35  H4436 מַלְכָּה (queen.)
+          joined to H4428 מֶלֶךְ (king, royal.)
+      32  H4643 מַעֲשֵׂר (tenth (part), tithe(-ing).)
+          joined to H6240 עָשָׂר ((eigh-, fif-, four-, nine-, seven-, six-, thir-) t)
+      29  H6224 עֲשִׂירִי (tenth (part).)
+          joined to H6235 עֶשֶׂר (ten, (fif-, seven-) teen.)
+      29  H6903 קְבֵל ([phrase] according to, [phrase] as, [phrase] becau)
+          joined to H6901 קָבַל (choose, (take) hold, receive, (under-) take.)
+      26  H7358 רֶחֶם (matrix, womb.)
+          joined to H7355 רָחַם (have compassion (on, upon), love, (find, have, obt)
+      25  H7270 רָגַל (backbite, search, slander, (e-) spy (out), teach t)
+          joined to H7272 רֶגֶל ([idiom] be able to endure, [idiom] according as, [)
+      25  H1290 בֶּרֶךְ (knee.)
+          joined to H1288 בָרַךְ ([idiom] abundantly, [idiom] altogether, [idiom] at)
+      25  H5699 עֲגָלָה (cart, chariot, wagon)
+          joined to H5696 עָגֹל (round.)
+      24  H5397 נְשָׁמָה (blast, (that) breath(-eth), inspiration, soul, spi)
+          joined to H5395 נָשַׁם (destroy.)
+      24  H4350 מְכוֹנָה (base.)
+          joined to H4349 מָכוֹן (foundation, habitation, (dwelling-, settled) place)
+      24  H5688 עֲבֹת (band, cord, rope, thick bough (branch), wreathen ()
+          joined to H5686 עָבַת (wrap up.)
+      23  H1832 דִּמְעָה (tears.)
+          joined to H1830 דָּמַע ([idiom] sore, weep.)
+      23  H1832 דִּמְעָה (tears.)
+          joined to H1831 דֶּמַע (liquor.)
+      22  H6297 פֶּגֶר (carcase, corpse, dead body.)
+          joined to H6296 פָּגַר (be faint.)
+      22  H5347 נְקֵבָה (female.)
+          joined to H5344 נָקַב (appoint, blaspheme, bore, curse, express, with hol)
+      21  H1400 גְּבַר (certain, man.)
+          joined to H1396 גָּבַר (exceed, confirm, be great, be mighty, prevail, put)
+      21  H7834 שַׁחַק (cloud, small dust, heaven, sky.)
+          joined to H7833 שָׁחַק (beat, wear.)
+      20  H1237 בִּקְעָה (plain, valley.)
+          joined to H1234 בָּקַע (make a breach, break forth (into, out, in pieces, )
+      19  H8482 תַּחְתִּי (low (parts, -er, -er parts, -est), nether (part).)
+          joined to H8478 תַּחַת (as, beneath, [idiom] flat, in(-stead), (same) plac)
+      19  H2206 זָקָן (beard.)
+          joined to H2204 זָקֵן (aged man, be (wax) old (man).)
+      18  H5929 עָלֶה (branch, leaf.)
+          joined to H5927 עָלָה (arise (up), (cause to) ascend up, at once, break ()
+      17  H5411 נָתִין (Nethinims.)
+          joined to H5414 נָתַן (add, apply, appoint, ascribe, assign, [idiom] aven)
+      16  H6218 עָשׂוֹר ((instrument of) ten (strings, -th).)
+          joined to H6237 עָשַׂר ([idiom] surely, give (take) the tenth, (have, take)
+      15  H8389 תֹּאַר ([phrase] beautiful, [idiom] comely, countenance, [)
+          joined to H8388 תָּאַר (be drawn, mark out, (Rimmon-) methoar (by union wi)
+      14  H5424 נֶתֶק ((dry) scall.)
+          joined to H5423 נָתַק (break (off), burst, draw (away), lift up, pluck (a)
+      14  H6900 קְבוּרָה (burial, burying place, grave, sepulchre.)
+          joined to H6912 קָבַר ([idiom] in any wise, bury(-ier).)
+      14  H3516 כָּבֵד (liver.)
+          joined to H3515 כָּבֵד ((so) great, grievous, hard(-ened), (too) heavy(-ie)
+      13  H2611 חָנֵף (hypocrite(-ical).)
+          joined to H2610 חָנֵף (corrupt, defile, [idiom] greatly, pollute, profane)
+      13  H8316 שְׂרֵפָה (burning.)
+          joined to H8313 שָׂרַף ((cause to, make a) burn((-ing), up) kindle, [idiom)
+      13  H7690 שַׂגִּיא (exceeding, great(-ly); many, much, sore, very.)
+          joined to H7679 שָׂגָא (increase, magnify.)
+      12  H6135 עָקָר (([idiom] male or female) barren (woman).)
+          joined to H6131 עָקַר (dig down, hough, pluck up, root up.)
+      12  H6363 פֶּטֶר (firstling, openeth, such as open.)
+          joined to H6362 פָּטַר (dismiss, free, let (shoot) out, slip away.)
+      11  H632 אֱסָר (binding, bond.)
+          joined to H631 אָסַר (bind, fast, gird, harness, hold, keep, make ready,)
+      11  H6194 עָרֵם (heap (of corn), sheaf.)
+          joined to H6192 עָרַם (gather together.)
+      10  H6388 פֶּלֶג (river, stream.)
+          joined to H6385 פָּלַג (divide.)
+      10  H3608 כֶּלֶא (prison. Compare H3610 (כִּלְאַיִם), H3628 (כְּלִיא)
+          joined to H3607 כָּלָא (finish, forbid, keep (back), refrain, restrain, re)
+       9  H3528 כְּבָר (already, (seeing that which), now.)
+          joined to H3527 כָּבַר (in abundance, multiply.)
+       9  H652 אֹפֶל (darkness, obscurity, privily.)
+          joined to H651 אָפֵל (very dark.)
+       9  H838 אָשֻׁר (going, step.)
+          joined to H833 אָשַׁר ((call, be) bless(-ed, happy), go, guide, lead, rel)
+       9  H4385 מִכְתָּב (writing.)
+          joined to H3789 כָּתַב (describe, record, prescribe, subscribe, write(-ing)
+       9  H699 אֲרֻבָּה (chimney, window.)
+          joined to H693 אָרַב ((lie in) ambush(-ment), lay (lie in) wait.)
+       9  H6157 עָרֹב (divers sorts of flies, swarm.)
+          joined to H6148 עָרַב (engage, (inter-) meddle (with), mingle (self), mor)
+       9  H1343 גֵּאֶה (proud.)
+          joined to H1342 גָּאָה (gloriously, grow up, increase, be risen, triumph.)
+       9  H7128 קְרָב (battle, war.)
+          joined to H7126 קָרַב ((cause to) approach, (cause to) bring (forth, near)
+       8  H4456 מַלְקוֹשׁ (latter rain.)
+          joined to H3953 לָקַשׁ (gather.)
+       8  H4303 מַטְעַם (dainty (meat), savoury meat.)
+          joined to H2938 טָעַם ([idiom] but, perceive, taste.)
+       8  H5470 סֹהַר (prison.)
+          joined to H5469 סַהַר (round.)
+       8  H5613 סָפֵר (scribe.)
+          joined to H5609 סְפַר (book, roll.)
+       8  H4455 מַלְקוֹחַ (booty, jaws, prey.)
+          joined to H3947 לָקַח (accept, bring, buy, carry away, drawn, fetch, get,)
+       7  H5649 עֲבַד (servant.)
+          joined to H5648 עֲבַד ([idiom] cut, do, execute, go on, make, move, work.)
+       7  H1975 הַלָּז (side, that, this.)
+          joined to H1976 הַלָּזֶה (this.)
+       7  H8322 שְׁרֵקָה (hissing.)
+          joined to H8319 שָׁרַק (hiss.)
+       7  H236 אֲזַל (go (up).)
+          joined to H235 אָזַל (fail, gad about, go to and fro (but in Ezekiel 27:)
+       7  H5959 עַלְמָה (damsel, maid, virgin.)
+          joined to H5958 עֶלֶם (young man, stripling.)
+       7  H6124 עָקֹד (ring straked.)
+          joined to H6123 עָקַד (bind.)
+       7  H633 אֱסָר (decree.)
+          joined to H632 אֱסָר (binding, bond.)
+       7  H6781 צָמִיד (bracelet, covering.)
+          joined to H6775 צָמַד (fasten, frame, join (self).)
+       7  H5531 סִכְלוּת (folly, foolishness.)
+          joined to H5528 סָכַל (do (make, play the, turn into) fool(-ish, -ishly, )
+       7  H4525 מַסְגֵּר (prison, smith.)
+          joined to H5462 סָגַר (close up, deliver (up), give over (up), inclose, [)
+       7  H8314 שָׂרָף (fiery (serpent), seraph.)
+          joined to H8313 שָׂרַף ((cause to, make a) burn((-ing), up) kindle, [idiom)
+       7  H633 אֱסָר (decree.)
+          joined to H631 אָסַר (bind, fast, gird, harness, hold, keep, make ready,)
+       6  H6236 עֲשַׂר (ten, [phrase] twelve.)
+          joined to H6237 עָשַׂר ([idiom] surely, give (take) the tenth, (have, take)
+       6  H8246 שָׁקַד (make like (unto, after the fashion of) almonds.)
+          joined to H8245 שָׁקַד (hasten, remain, wake, watch (for).)
+       6  H4457 מֶלְקָח (snuffers, tongs.)
+          joined to H3947 לָקַח (accept, bring, buy, carry away, drawn, fetch, get,)
+       6  H8458 תַּחְבֻּלָה (good advice, (wise) counsels.)
+          joined to H2254 חָבַל ([idiom] at all, band, bring forth, (deal) corrupt()
+       6  H913 בְּדִיל ([phrase] plummet, tin.)
+          joined to H914 בָּדַל ((make, put) difference, divide (asunder), (make) s)
+       6  H2197 זַעַף (indignation, rage(-ing), wrath.)
+          joined to H2196 זָעַף (fret, sad, worse liking, be wroth.)
+       6  H317 אׇחֳרִי ((an-) other.)
+          joined to H309 אָחַר (continue, defer, delay, hinder, be late (slack), s)
+       6  H317 אׇחֳרִי ((an-) other.)
+          joined to H310 אַחַר (after (that, -ward), again, at, away from, back (f)
+       6  H1377 גְּבִירָה (queen.)
+          joined to H1396 גָּבַר (exceed, confirm, be great, be mighty, prevail, put)
+       6  H6945 קָדֵשׁ (sodomite, unclean.)
+          joined to H6942 קָדַשׁ (appoint, bid, consecrate, dedicate, defile, hallow)
+       6  H2558 חֹמֶץ (vinegar.)
+          joined to H2556 חָמֵץ (cruel (man), dyed, be grieved, leavened.)
+       6  H7476 רַעְיוֹן (cogitation, thought.)
+          joined to H7475 רַעְיוֹן (vexation.)
+       6  H6530 פְּרִיץ (destroyer, ravenous, robber.)
+          joined to H6555 פָּרַץ ([idiom] abroad, (make a) breach, break (away, down)
+       6  H737 אֲרֻחָה (allowance, diet, dinner, victuals.)
+          joined to H732 אָרַח (go, wayfaring (man).)
+       6  H2625 חָסִיל (caterpillar.)
+          joined to H2628 חָסַל (consume.)
+       6  H1377 גְּבִירָה (queen.)
+          joined to H1376 גְּבִיר (lord.)
+       6  H4903 מִשְׁכַּב (bed.)
+          joined to H7901 שָׁכַב ([idiom] at all, cast down, (lover-)lay (self) (dow)
+       6  H724 אֲרוּכָה (health, made up, perfected.)
+          joined to H748 אָרַךְ (defer, draw out, lengthen, (be, become, make, pro-)
+       6  H317 אׇחֳרִי ((an-) other.)
+          joined to H311 אַחַר ((here-) after.)
+       6  H7244 רְבִיעַי (fourth.)
+          joined to H7251 רָבַע ((four-) square(-d).)
+       6  H7858 שֶׁטֶף (flood, outrageous, overflowing.)
+          joined to H7857 שָׁטַף (drown, (over-) flow(-whelm, rinse, run, rush, (thr)
+       6  H4407 מִלּוֹא (Millo. See also H1037 (בֵּית מִלּוֹא).)
+          joined to H4390 מָלֵא (accomplish, confirm, [phrase] consecrate, be at an)
+       5  H5609 סְפַר (book, roll.)
+          joined to H5608 סָפַר (commune, (ac-) count; declare, number, [phrase] pe)
+       5  H2259 חֹבֵל (pilot, shipmaster.)
+          joined to H2254 חָבַל ([idiom] at all, band, bring forth, (deal) corrupt()
+       5  H8631 תְּקֵף (make firm, harden, be(-come) strong.)
+          joined to H8630 תָּקַף (prevail (against).)
+       5  H6948 קְדֵשָׁה (harlot, whore.)
+          joined to H6942 קָדַשׁ (appoint, bid, consecrate, dedicate, defile, hallow)
+       5  H5599 סָפִיחַ ((such) things as (which) grow (of themselves), whi)
+          joined to H5596 סָפַח (abiding, gather together, cleave, smite with the s)
+       5  H8624 תַּקִּיף (mighty, strong.)
+          joined to H8630 תָּקַף (prevail (against).)
+       5  H485 אֲלֻמָּה (sheaf.)
+          joined to H481 אָלַם (bind, be dumb, put to silence.)
+       5  H1700 דִּבְרָה (cause, end, estate, order, regard.)
+          joined to H1696 דָבַר (answer, appoint, bid, command, commune, declare, d)
+       5  H6195 עׇרְמָה (guile, prudence, subtilty, wilily, wisdom.)
+          joined to H6193 עֹרֶם (craftiness.)
+       5  H3755 כֹּרֵם (vine dresser (as one or two words).)
+          joined to H3754 כֶּרֶם (vines, (increase of the) vineyard(-s), vintage. Se)
+       5  H2394 חׇזְקָה (force, mightily, repair, sharply.)
+          joined to H2392 חֹזֶק (strength.)
+       5  H4212 מְזַמְּרָה (snuffers.)
+          joined to H2168 זָמַר (prune.)
+       5  H2633 חֹסֶן (riches, strength, treasure.)
+          joined to H2630 חָסַן (lay up.)
+       4  H5687 עָבֹת (thick.)
+          joined to H5686 עָבַת (wrap up.)
+       4  H5218 נָכֵא (broken, stricken, wounded.)
+          joined to H5217 נָכָא (be viler.)
+       4  H7256 רִבֵּעַ (fourth.)
+          joined to H7251 רָבַע ((four-) square(-d).)
+       4  H6778 צַמּוּק (bunch (cluster) of raisins.)
+          joined to H6784 צָמַק (dry.)
+       4  H4213 מִזְעָר (few, [idiom] very.)
+          joined to H2191 זְעֵיר (little.)
+       4  H6926 קִדְמָה (east(-ward).)
+          joined to H6923 קָדַם (come (go, (flee)) before, [phrase] disappoint, mee)
+       4  H1057 בָּכָא (mulberry tree.)
+          joined to H1056 בָּכָא (Baca.)
+       4  H5442 סְבָךְ (thick(-et).)
+          joined to H5440 סָבַךְ (fold together, wrap.)
+       4  H7160 קָרַן (have horns, shine.)
+          joined to H7161 קֶרֶן ([idiom] hill, horn.)
+       4  H1281 בָּרִיחַ (crooked, noble, piercing.)
+          joined to H1272 בָּרַח (chase (away); drive away, fain, flee (away), put t)
+       4  H5229 נְכֹחָה (equity, right (thing), uprightness.)
+          joined to H5226 נֵכַח (before, over against.)
+       4  H4021 מִגְבָּעָה (bonnet.)
+          joined to H1389 גִּבְעָה (hill, little hill.)
+       4  H6277 עָתָק (arrogancy, grievous (hard) things, stiff.)
+          joined to H6275 עָתַק (copy out, leave off, become (wax) old, remove.)
+       4  H491 אַלְמָנוּת (widow, widowhood.)
+          joined to H488 אַלְמָן (forsaken.)
+       4  H4211 מַזְמֵרָה (pruning-hook.)
+          joined to H2168 זָמַר (prune.)
+       4  H8247 שָׁקֵד (almond (tree).)
+          joined to H8245 שָׁקַד (hasten, remain, wake, watch (for).)
+       4  H84 אֶבְרָה (feather, wing.)
+          joined to H82 אָבַר (fly.)
+       4  H5228 נָכֹחַ (plain, right, uprightness.)
+          joined to H5226 נֵכַח (before, over against.)
+       4  H7168 קֶרַע (piece, rag.)
+          joined to H7167 קָרַע (cut out, rend, [idiom] surely, tear.)
+       3  H1294 בְּרָכָה (Berachah.)
+          joined to H1293 בְּרָכָה (blessing, liberal, pool, present.)
+       3  H979 בְּחֻרוֹת (young men, youth.)
+          joined to H977 בָּחַר (acceptable, appoint, choose (choice), excellent, j)
+       3  H1983 הֲלָךְ (custom.)
+          joined to H1981 הֲלַךְ (walk.)
+       3  H7001 קְטַר (doubt, joint.)
+          joined to H7000 קָטַר (join.)
+       3  H8232 שְׁפַר (be acceptable, please, [phrase] think good.)
+          joined to H8231 שָׁפַר ([idiom] goodly.)
+       3  H6391 פְּלֻגָּה (division.)
+          joined to H6385 פָּלַג (divide.)
+       3  H4281 מַחֲרֵשָׁה (mattock.)
+          joined to H2790 חָרַשׁ ([idiom] altogether, cease, conceal, be deaf, devis)
+       3  H624 אָסֻף (threshold, Asuppim.)
+          joined to H622 אָסַף (assemble, bring, consume, destroy, felch, gather ()
+       3  H4947 מַשְׁקוֹף (lintel.)
+          joined to H8259 שָׁקַף (appear, look (down, forth, out).)
+       3  H1294 בְּרָכָה (Berachah.)
+          joined to H1288 בָרַךְ ([idiom] abundantly, [idiom] altogether, [idiom] at)
+       3  H6136 עִקַּר (stump.)
+          joined to H6132 עֲקַר (pluck up by the roots.)
+       3  H6933 קַדְמַי (first.)
+          joined to H6923 קָדַם (come (go, (flee)) before, [phrase] disappoint, mee)
+       3  H311 אַחַר ((here-) after.)
+          joined to H309 אָחַר (continue, defer, delay, hinder, be late (slack), s)
+       3  H1694 דֶּבֶק (joint, solder.)
+          joined to H1692 דָּבַק (abide fast, cleave (fast together), follow close ()
+       3  H1983 הֲלָךְ (custom.)
+          joined to H1980 הָלַךְ ((all) along, apace, behave (self), come, (on) cont)
+       3  H7047 קֶלֶס (derision.)
+          joined to H7046 קָלַס (mock, scoff, scorn.)
+       3  H6115 עֹצֶר ([idiom] barren, oppression, [idiom] prison.)
+          joined to H6113 עָצָר ([idiom] be able, close up, detain, fast, keep (sel)
+   ... and 309 more in family_letters_only.tsv
+
+6. ONE FAMILY, ONE HEAD (81 settled).
+   Before this step these families were counted under two names.
+
+   6a. PAIRS THAT NAME EACH OTHER, now one family (39).  If the two are
+       really two roots spelled alike, part them with a line for each:
+       word<TAB>word.
+
+     795  H3548 כֹּהֵן (chief ruler, [idiom] own, priest, prince, principa)  [750 uses]
+          with H3547 כָּהַן (deck, be (do the office of a, execute the, ministe)  [23 uses]
+     297  H7272 רֶגֶל ([idiom] be able to endure, [idiom] according as, [)  [247 uses]
+          with H7270 רָגַל (backbite, search, slander, (e-) spy (out), teach t)  [25 uses]
+     258  H1366 גְּבוּל (border, bound, coast, [idiom] great, landmark, lim)  [240 uses]
+          with H1379 גָּבַל (be border, set (bounds about).)  [5 uses]
+     200  H3225 יָמִין ([phrase] left-handed, right (hand, side), south.)  [140 uses]
+          with H3231 יָמַן (go (turn) to (on, use) the right hand.)  [4 uses]
+     163  H1061 בִּכּוּר (first fruit (-ripe (figuratively)), hasty fruit.)  [17 uses]
+          with H1069 בָּכַר (make firstborn, be firstling, bring forth first ch)  [4 uses]
+     126  H3956 לָשׁוֹן ([phrase] babbler, bay, [phrase] evil speaker, lang)  [117 uses]
+          with H3960 לָשַׁן (accuse, slander.)  [2 uses]
+     106  H1167 בַּעַל ([phrase] archer, [phrase] babbler, [phrase] bird, )  [84 uses]
+          with H1166 בָּעַל (have dominion (over), be husband, marry(-ried, [id)  [15 uses]
+      94  H7161 קֶרֶן ([idiom] hill, horn.)  [76 uses]
+          with H7160 קָרַן (have horns, shine.)  [4 uses]
+      88  H1219 בָּצַר (cut off, (de-) fenced, fortify, (grape) gather(-er)  [37 uses]
+          with H1210 בָּצִיר (vintage.)  [8 uses]
+      81  H4751 מַר ([phrase] angry, bitter(-ly, -ness), chafed, discon)  [37 uses]
+          with H4843 מָרַר ((be, be in, deal, have, make) bitter(-ly, -ness), )  [16 uses]
+      75  H730 אֶרֶז (cedar (tree).)  [73 uses]
+          with H729 אָרַז (made of cedar.)  [1 uses]
+      53  H6189 עָרֵל (uncircumcised (person).)  [35 uses]
+          with H6188 עָרֵל (count uncircumcised, foreskin to be uncovered.)  [2 uses]
+      48  H1101 בָּלַל (anoint, confound, [idiom] fade, mingle, mix (self))  [43 uses]
+          with H1098 בְּלִיל (corn, fodder, provender.)  [3 uses]
+      39  H6203 עֹרֶף (back ((stiff-) neck((-ed).)  [33 uses]
+          with H6202 עָרַף (that is beheaded, break down, break (cut off, stri)  [6 uses]
+      38  H6119 עָקֵב (heel, (horse-) hoof, last, lier in wait (by mistak)  [14 uses]
+          with H6117 עָקַב (take by the heel, stay, supplant, [idiom] utterly.)  [5 uses]
+      38  H6679 צוּד (chase, hunt, sore, take (provision).)  [18 uses]
+          with H6718 צַיִד ([idiom] catcheth, food, [idiom] hunter, (that whic)  [14 uses]
+      29  H1880 דֶּשֶׁן (ashes, fatness.)  [15 uses]
+          with H1878 דָּשֵׁן (accept, anoint, take away the (receive) ashes (fro)  [11 uses]
+      29  H2560 חָמַר (daub, befoul, be red, trouble.)  [6 uses]
+          with H2564 חֵמָר (slime(-pit).)  [3 uses]
+      28  H6341 פַּח (gin, (thin) plate, snare.)  [27 uses]
+          with H6351 פָּחַח (be snared.)  [1 uses]
+      26  H5592 סַף (bason, bowl, cup, door (post), gate, post, thresho)  [25 uses]
+          with H5605 סָפַף (be a doorkeeper.)  [1 uses]
+      24  H3323 יִצְהָר ([phrase] anointed oil.)  [23 uses]
+          with H6671 צָהַר (make oil.)  [1 uses]
+      24  H7179 קַשׁ (stubble.)  [16 uses]
+          with H7197 קָשַׁשׁ (gather (selves) (together).)  [8 uses]
+      22  H7019 קַיִץ (summer (fruit, house).)  [20 uses]
+          with H6972 קוּץ (summer.)  [1 uses]
+      22  H7950 שֶׁלֶג (snow(-y).)  [20 uses]
+          with H7949 שָׁלַג (be as snow.)  [1 uses]
+      21  H3187 יָחַשׂ ((number after, number throughout the) genealogy (t)  [18 uses]
+          with H3188 יַחַשׂ (genealogy.)  [3 uses]
+      18  H7064 קֵן (nest, room.)  [13 uses]
+          with H7077 קָנַן (make...nest.)  [5 uses]
+      13  H2180 זָנָב (tail.)  [11 uses]
+          with H2179 זָנַב (smite the hindmost.)  [2 uses]
+      13  H5585 סָעִיף ((outmost) branch, clift, top.)  [6 uses]
+          with H5586 סָעַף (top.)  [1 uses]
+      13  H6016 עֹמֶר (omer, sheaf.)  [8 uses]
+          with H6014 עָמַר (bind sheaves, make merchandise of.)  [1 uses]
+      12  H2947 טֵפַח (coping, hand-breadth.)  [4 uses]
+          with H2946 טָפַח (span, swaddle.)  [2 uses]
+      12  H7165 קֶרֶס (tache.)  [10 uses]
+          with H7164 קָרַס (stoop.)  [2 uses]
+      11  H919 בֶּדֶק (breach, [phrase] calker.)  [10 uses]
+          with H918 בָּדַק (repair.)  [1 uses]
+      10  H5692 עֻגָּה (cake (upon the hearth).)  [7 uses]
+          with H5746 עוּג (bake.)  [1 uses]
+       9  H80 אָבָק ((small) dust, powder.)  [6 uses]
+          with H79 אָבַק (wrestle.)  [2 uses]
+       9  H1634 גֶּרֶם (bone, strong, top.)  [5 uses]
+          with H1633 גָּרַם (gnaw the bones, break.)  [3 uses]
+       8  H8380 תָּאוֹם (twins.)  [6 uses]
+          with H8382 תָּאַם (coupled (together), bear twins.)  [2 uses]
+       6  H6059 עָנַק (compass about as a chain, furnish, liberally.)  [3 uses]
+          with H6060 עָנָק (chain.)  [3 uses]
+       3  H5914 עֶכֶס (stocks, tinkling ornament.)  [2 uses]
+          with H5913 עָכַס (make a tinkling ornament.)  [1 uses]
+       2  H5430 סְאוֹן (battle.)  [1 uses]
+          with H5431 סָאַן (warrior.)  [1 uses]
+
+   6b. HEADS KEPT WITH THEIR MEMBERS, cut from their own parent (4).
+       To send a head and its members up after all:  head<TAB>parent.
+
+    2996  H410 אֵל (God (god), [idiom] goodly, [idiom] great, idol, mi)  [241 uses, 2755 more stop here]
+          cut from H352 אַיִל (mighty (man), lintel, oak, post, ram, tree.)
+     934  H8145 שֵׁנִי (again, either (of them), (an-) other, second (time)  [156 uses, 778 more stop here]
+          cut from H8138 שָׁנָה (do (speak, strike) again, alter, double, (be given)
+      18  H4132 מוֹט (bar, be moved, staff, yoke.)  [6 uses, 12 more stop here]
+          cut from H4131 מוֹט (be carried, cast, be out of course, be fallen in d)
+       7  H2177 זַן (divers kinds, [idiom] all manner of store.)  [3 uses, 4 more stop here]
+          cut from H2109 זוּן (feed.)
+
+   6c. MEMBERS THAT FOLLOW THEIR HEAD UP (38).
+       To keep a head where it is, apart from its parent:  head<TAB>head.
+
+      31  uses follow H352 אַיִל (mighty (man), lintel, oak, post, ram, tree.)  [187 uses]
+          up into H193 אוּל (mighty, strength.)
+      25  uses follow H7227 רַב ((in) abound(-undance, -ant, -antly), captain, elde)  [454 uses]
+          up into H7231 רָבַב (increase, be many(-ifold), be more, multiply, ten )
+      24  uses follow H4405 מִלָּה ([phrase] answer, by-word, matter, any thing (what))  [38 uses]
+          up into H4448 מָלַל (say, speak, utter.)
+      14  uses follow H259 אֶחָד (a, alike, alone, altogether, and, any(-thing), api)  [971 uses]
+          up into H258 אָחַד (go one way or other.)
+      12  uses follow H117 אַדִּיר (excellent, famous, gallant, glorious, goodly, lord)  [27 uses]
+          up into H142 אָדַר ((become) glorious, honourable.)
+       8  uses follow H4692 מָצוֹר (besieged, bulwark, defence, fenced, fortress, sieg)  [25 uses]
+          up into H6696 צוּר (adversary, assault, beset, besiege, bind (up), cas)
+       6  uses follow H6718 צַיִד ([idiom] catcheth, food, [idiom] hunter, (that whic)  [14 uses]
+          up into H6679 צוּד (chase, hunt, sore, take (provision).)
+       5  uses follow H1300 בָּרָק (bright, glitter(-ing sword), lightning.)  [21 uses]
+          up into H1299 בָּרַק (cast forth.)
+       5  uses follow H8537 תֹּם (full, integrity, perfect(-ion), simplicity, uprigh)  [23 uses]
+          up into H8552 תָּמַם (accomplish, cease, be clean (pass-) ed, consume, h)
+       4  uses follow H4043 מָגֵן ([idiom] armed, buckler, defence, ruler, [phrase] s)  [63 uses]
+          up into H1598 גָּנַן (defend.)
+       4  uses follow H4060 מִדָּה (garment, measure(-ing, meteyard, piece, size, (gre)  [55 uses]
+          up into H4058 מָדַד (measure, mete, stretch self.)
+       3  uses follow H346 אַיֵּה (where.)  [45 uses]
+          up into H335 אַי (how, what, whence, where, whether, which (way).)
+       2  uses follow H436 אֵלוֹן (plain. See also H356 (אֵילוֹן).)  [9 uses]
+          up into H193 אוּל (mighty, strength.)
+       2  uses follow H1156 בְּעָא (ask, desire, make (petition), pray, request, seek.)  [12 uses]
+          up into H1158 בָּעָה (cause, inquire, seek up, swell out.)
+       2  uses follow H1252 בֹּר (cleanness, pureness.)  [5 uses]
+          up into H1305 בָּרַר (make bright, choice, chosen, cleanse (be clean), c)
+       2  uses follow H1253 בֹּר ([idiom] never so, purely.)  [2 uses]
+          up into H1305 בָּרַר (make bright, choice, chosen, cleanse (be clean), c)
+       2  uses follow H1739 דָּוֶה (faint, menstruous cloth, she that is sick, having )  [5 uses]
+          up into H1738 דָּוָה (infirmity.)
+       2  uses follow H4436 מַלְכָּה (queen.)  [35 uses]
+          up into H4427 מָלַךְ (consult, [idiom] indeed, be (make, set a, set up) )
+       2  uses follow H4673 מַצָּב (garrison, station, place where...stood.)  [10 uses]
+          up into H5324 נָצַב (appointed, deputy, erect, establish, [idiom] Huzza)
+       2  uses follow H4916 מִשְׁלוֹחַ (to lay, to put, sending (forth), to set.)  [10 uses]
+          up into H7971 שָׁלַח ([idiom] any wise, appoint, bring (on the way), cas)
+       2  uses follow H7983 שִׁלְטוֹן (power.)  [2 uses]
+          up into H7980 שָׁלַט ((bear, have) rule, have dominion, give (have) powe)
+       1  uses follow H262 אַחְוָה (declaration.)  [1 uses]
+          up into H2331 חָוָה (show.)
+       1  uses follow H376 אִישׁ (also, another, any (man), a certain, [phrase] cham)  [1664 uses]
+          up into H582 אֱנוֹשׁ (another, [idiom] (blood-) thirsty, certain, chap(-)
+       1  uses follow H772 אֲרַע (earth, interior.)  [21 uses]
+          up into H776 אֶרֶץ ([idiom] common, country, earth, field, ground, lan)
+       1  uses follow H1237 בִּקְעָה (plain, valley.)  [20 uses]
+          up into H1234 בָּקַע (make a breach, break forth (into, out, in pieces, )
+       1  uses follow H2420 חִידָה (dark saying (sentence, speech), hard question, pro)  [17 uses]
+          up into H2330 חוּד (put forth.)
+       1  uses follow H2580 חֵן (favour, grace(-ious), pleasant, precious, (well-) )  [69 uses]
+          up into H2603 חָנַן (beseech, [idiom] fair, (be, find, shew) favour(-ab)
+       1  uses follow H2796 חָרָשׁ (artificer, ([phrase]) carpenter, craftsman, engrav)  [37 uses]
+          up into H2790 חָרַשׁ ([idiom] altogether, cease, conceal, be deaf, devis)
+       1  uses follow H3345 יְקַד (burning.)  [8 uses]
+          up into H3344 יָקַד ((be) burn(-ing), [idiom] from the hearth, kindle.)
+       1  uses follow H3820 לֵב ([phrase] care for, comfortably, consent, [idiom] c)  [595 uses]
+          up into H3824 לֵבָב ([phrase] bethink themselves, breast, comfortably, )
+       1  uses follow H4168 מוֹקֵד (burning, hearth.)  [2 uses]
+          up into H3344 יָקַד ((be) burn(-ing), [idiom] from the hearth, kindle.)
+       1  uses follow H4465 מִמְכָּר ([idiom] ought, (that which cometh of) sale, that w)  [10 uses]
+          up into H4376 מָכַר ([idiom] at all, sell (away, -er, self).)
+       1  uses follow H5397 נְשָׁמָה (blast, (that) breath(-eth), inspiration, soul, spi)  [24 uses]
+          up into H5395 נָשַׁם (destroy.)
+       1  uses follow H6416 פְּלִילִי (judge.)  [1 uses]
+          up into H6419 פָּלַל (intreat, judge(-ment), (make) pray(-er, -ing), mak)
+       1  uses follow H6496 פָּקִיד (which had the charge, governor, office, overseer, )  [13 uses]
+          up into H6485 פָּקַד (appoint, [idiom] at all, avenge, bestow, (appoint )
+       1  uses follow H7223 רִאשׁוֹן (ancestor, (that were) before(-time), beginning, el)  [182 uses]
+          up into H7218 רֹאשׁ (band, beginning, captain, chapiter, chief(-est pla)
+       1  uses follow H8448 תּוֹר (estate.)  [1 uses]
+          up into H8447 תּוֹר (border, row, turn.)
+       1  uses follow H8651 תְּרַע (gate mouth.)  [2 uses]
+          up into H8179 שַׁעַר (city, door, gate, port ([idiom] -er).)

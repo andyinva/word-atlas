@@ -7,7 +7,7 @@ with the version that carried them. Add to it whenever a review or a
 conversation raises something; the manual's version history records
 what shipped, this records what has not.
 
-Last updated 2026-10-27, at version 0.10.117.
+Last updated 2026-10-27, at version 0.10.118.
 
 ## Standing work
 
@@ -2268,6 +2268,171 @@ a number (vohu), which the brief's labels now print. The form of a word
 as it stands in a verse (vavohu) still comes from TAHOT's own pointing
 through atlas_translit.py.
 
+## The evidence file (2026-10-27)
+
+**Done (0.10.118, 2026-10-27).** `atlas_evidence.py DATASET evidence.db`
+writes the whole of the verse brief and the root brief, for every verse
+(31,102) and every root (14,320) of the Bible, as rows in one SQLite file
+the translation workbench opens read only. It reads the dataset's
+results.db (the disagreement strip, renderings, word sets, forms,
+sources) and, from the program's folder, what the brief reads besides
+(atlas.db, lxx.db, renderings_cache.db, atlas_source.db, the Hebrew to
+Greek map, the quotation readings), through atlas_brief.py's own methods:
+each verse's brief is made by the brief and shredded into rows, so the
+two cannot disagree. Tables: manifest, books, translations, verses,
+verse_words, word_renderings_here, roots, root_renderings, root_kjv,
+root_septuagint, verse_septuagint, root_senses, root_company, sets,
+set_members, set_windows (with the view verse_sets, which holds no five
+million rows), root_counts, root_verses, verse_echoes, verse_quotations,
+verse_formulas, sources and schema_notes (232 rows: every table and
+column, written into the file). `word_renderings_here` is one row per
+content word with the thirty-two renderings in one JSON array, in the
+order of manifest.translation_order; no priority rank. `EvidenceBrief`
+(in the same module) puts the briefs back together from the file alone,
+and `atlas_brief.py ... --evidence PATH` prints them; the test
+(`test_atlas.py evidence`) writes a file for Genesis 1:2 and Romans 3:25
+and checks those verses and the root briefs of H922 and G2435 against the
+dataset's, dict and text; the full file was checked on 503 verses and 405
+roots across the Bible with no difference. Two small changes to the
+brief beside it: each echo carries `words` (the phrase's length, the
+grade in verse_echoes), and the sets of a word are ordered by keyness and
+then set number, so a tie cannot change a brief; and translation_verses
+keeps its setup (the source database, the maps) between verses, which
+makes a brief faster. The first file, from word_atlas_0.10.117_2026-10-27.wadb
+(canon run 7): 466.8 MB, written in 2,073 s (34.5 minutes, two
+processes); 7.7 million rendering rows would have made it 499.7 MB, and
+without word_renderings_here it is 291.0 MB. By table: word_renderings_here
+155.7 MB, verse_words 113.9, verse_echoes 47.5, verse_formulas 19.0,
+verses 17.8, root_renderings 14.8, verse_septuagint 14.7, root_verses
+13.5, root_company 10.9, the sets tables about 22 with their indexes.
+
+**Waiting (for the reviewer).** (1) The file is 466.8 MB, over the 300 MB
+mark. What could be thinned, with the text it holds (raw bytes, before
+the database's own overhead): verse_words.elements (41 MB: the parts of
+each word as JSON, with each part's root and gloss; half of it, 20.8 MB, is
+words of one part, which the brief prints no line for and which the form
+already gives); verse_echoes
+here and there (32.7 MB: the King James text of both verses with the
+shared words marked, which can be marked again when the verse is read);
+the unpaired words in word_renderings_here (about 4.9 MB in 25 MB of
+JSON, 20 per cent: the brief prints only the first eight, the file keeps
+all); verse_words.parsing (14 MB, a few thousand different phrases
+repeated) and label (7.3 MB, which roots.label already holds);
+verse_formulas.others (10.4 MB, up to twelve other verses of each phrase,
+which could go and leave the count); and
+verse_septuagint's Greek (3.7 MB). Together about 115 MB, which brings
+the file near 350 MB; to go below 300 MB something larger has to go, for
+example the other occurrences of formulas or the echoes' texts as a
+whole. The reviewer chooses. (2) Per testament, the company of a root is
+not in the file: the atlas keeps neighbours per book and for the Bible,
+and the sets by scope (Old, New or a book) are all there. The request
+asked for neighbours per testament; computing them is a new measure, not
+a copy. (3) The echoes table has one kind (a shared phrase) and its grade
+is the phrase's length in words; the request spoke of a kind and a grade
+as if the brief held more. (4) The file is made from the program's folder
+and a dataset together, and the dataset's version is recorded; if the two
+are of different versions the manifest shows it and nothing else
+checks it. (5) A line for TRANSLATION_WORKFLOW.md's last section, which is
+in no folder this session reaches: "The atlas's whole contribution is one
+file, evidence.db (python3 atlas_evidence.py DATASET evidence.db, about
+35 minutes, 467 MB at first); the workbench opens it read only, records
+its manifest with every decision, and never asks Word Atlas for a brief."
+
+## The meter: a reading of one number against its kind (idea, 2026-10-28)
+
+Andrew's idea, written up by the reviewer. Not yet a request: it waits
+until the manual is finished.
+
+The tables give numbers, the manual gives the ranges a reader should
+expect for each, and the heat strips picture whole books, but nothing in
+either window answers the question a reader has at the moment of looking
+at one cell: is this a lot? The meter answers it at a glance. It is a
+narrow strip the width of the window, docked below the grid in both
+programs, drawn like the face of an analogue voltmeter laid on its side:
+a scale running left to right, needles standing on it, and one line of
+text beneath.
+
+What it shows. When the pointer rests on a number in a grid, the cell
+takes a thin red outline and the meter wakes. Its scale is the spread
+of that column across the table on show, lowest at the left and highest
+at the right, with a tick at the median, so that the needle for the cell
+under the pointer shows where this value falls among its own kind. A
+second needle, in a paler red, stands at the same root's value for the
+same measure one scale up: a word on a chapter page against its value in
+the book, a word on a book page against its value in the testament. A
+third, paler still, stands at the scale above that, Bible or testament.
+Where a row has no root (a formula, a section, a pair) the meter shows
+the first needle alone. For a percentage or share column the scale is
+0 to 100 and does not move. For the measures that run on a long tail,
+keyness, pull, lift and weight above all, the scale is logarithmic,
+or every needle would crowd the left end; the manual's bands for each
+measure (typical, high, very high) are shaded faintly behind the
+needles, read from the same help notes the columns carry, so that the
+meter and the book say the same thing about the same number.
+
+The line of text beneath reads the needles aloud, one line only:
+"keyness 48, high for a word in a book; this root in the Old Testament
+31, in the Bible 12", or "share 61%, the highest in this table". When
+the pointer leaves the grid the meter keeps its last reading rather
+than going blank, so that a reader can look down at leisure.
+
+Why a meter and not another column. The information exists already:
+the same measure at the enclosing scales is on the enclosing pages, and
+the ranges are in the manual. What is missing is the comparison at the
+moment of looking, without turning a page, and a picture does that where
+a fourth and fifth column would not.
+
+Where to build it first. The Reader, because its grids are plainer and
+its hover already knows the row and the root; then the main program,
+whose Table tab shows the same grids. The needle values for the
+enclosing scales are a read of the pages table for the root's Word page
+at that scale, which the dataset holds; no counting is needed. The
+logarithmic scale and the bands are the only design work, and the
+first build can carry one needle and the text line, with the paler
+needles following once the reading of the enclosing pages is quick.
+
+## Placement corrections: a table for the cases the placing rules get wrong (request, waits for the manual; 2026-10-30)
+
+From an outside reviewer's reading of the data preparation notes, 2026-10-30.
+The lexicon has `lemma_corrections`, which is how H1419 was set to gadol
+and which survives every rebuild. The placing rules of the first
+normalization, absorption by gloss, absorption by company and inference
+by spelling, have nothing like it. When a bare English word is folded
+into the wrong neighbor in one verse, or a supplied word is inferred as
+a number it should not carry, the only remedy today is to change the
+rule for every verse.
+
+Add `placement_corrections` to atlas_source.db: book, chapter, verse,
+the word's position in the verse, the number to place (or NULL to leave
+the word bare), who set it and why, and the date. The build reads it
+after the three rules have run, so a row overrides the rules for that
+one token and nothing else, and the token is marked with its own sign
+on the pages (a plus, say) so that a reader can tell a hand-placed word
+from a placed, inferred or absorbed one. Print the table's rows in the
+build's log. A test with one row that moves a known absorption. The
+rows are the audit trail: a reader who finds a wrong fold reports the
+verse, the row is added, and the rules stay as they are. Schema notes,
+the chapter 6 help note, a line in the manual's chapter 6.
+
+## Sense-roots: measuring by meaning as well as by number (idea; 2026-10-30)
+
+From the same reading. Every measure counts at the level of the Strong's
+number, so ruach is one root whether a verse means wind, breath or
+spirit by it. The program knows the senses: TAHOT and TAGNT give a gloss
+for every occurrence, the verse brief counts them per root, and the
+evidence file has `root_senses`. A later layer could split a root into
+sense-roots where its glosses divide cleanly (ruach: wind / breath /
+spirit; qetseph: wrath / twig) and run keyness, pull and the heat strips
+on the sense-roots as well, so that a book's preference for spirit over
+wind becomes measurable. Two cautions before it is built. The glosses are
+a translator's choices, so a sense layer puts back a little of the
+English judgment the tags were chosen to remove, and the pages would
+have to say so. And most roots do not divide cleanly; the layer should
+run only on a list of roots whose senses a reader has approved, kept as
+an editable table like the sections, never on every root. The manual
+now says in chapter 3 that nothing is measured by sense; that sentence
+would change when this is built.
+
 ## The USB drive (0.10.88)
 
 **The window's fresh pack (fixed 0.10.108; Reader 0.3.19).** The first
@@ -2326,6 +2491,904 @@ from there.
 Intel and AMD computers. A Windows-on-ARM or Raspberry Pi install
 falls back to pip; `WHEEL_SYSTEMS` in `atlas_usb.py` is where another
 system would be added.
+
+## The passage grid and the Passage Browser (trial, 2026-11-13)
+
+**What it is (trial; built and running, kept apart from the atlas).**
+A one-day experiment that began from one question: can every part of
+the Old Testament be compared with every other part once, ahead of
+time, so that looking up what a passage is like is instant? It can.
+All of it lives in `grid_eval_test/` and reads `atlas.db` without
+changing it. Nothing here is in `atlas.db`, the results file or the
+Reader yet.
+
+**The files.**
+
+| File | What it does |
+|---|---|
+| `grid_eval.py` | the first step: 929 chapters against each other (431,056 pairs, 3.5 seconds), `grid.db` and the picture `grid.html` |
+| `passage_eval.py` | the build and the command line for passages: `build`, `show`, `chapter`, `pair`, `common`, `groups`, `pack` |
+| `passage_reader.py` | everything that reads `passages.db`; loaded by the other two, not run by itself |
+| `passage_browser.py` | the PyQt6 window |
+| `aramaic_overrides.tsv` | hand-made Aramaic to Hebrew pairs (12) |
+| `set_aside.tsv` | the hand-made groups of roots that get in the way |
+| `passages.db` | the data, about 75 MB, rebuilt in 15 seconds |
+| `dist/PassageBrowser.zip` | the copy to hand out, about 26 MB: one program, one data file, a README |
+
+**How it works.** The text is cut into passages of ten verses, a new
+one every five verses and one more at the first verse of every
+chapter: 5,308 passages. Each gets a fingerprint, its Strong's roots
+weighted so that a rare root counts for more than a common one and a
+root hammered in one place counts only a little more than one used
+once. Every passage is compared with every other (14 million pairs,
+ten seconds) and each keeps its 150 closest. The window and the
+command line only read the result, so a lookup takes a few
+milliseconds. This keeps the Reader's rule: the user's program
+queries and never computes.
+
+**The settings chosen, and why.**
+
+- *The Aramaic bridge.* Ezra 4-7 and Daniel 2-7 linked to nothing,
+  because Strong gave each Aramaic word its own number. Strong's own
+  notes ("corresponding to H4428") pair 443 of the 636 Aramaic roots
+  in the text with a Hebrew cousin. Only the direct grade is used; the
+  looser "from a root corresponding to" grade gave poor pairs ('den'
+  with 'husbandmen'). Twelve pairs are set by hand, the chief one
+  Aramaic 'God' H426 to H430 where the dictionary gives H433.
+- *The order bonus needs five shared rare roots.* At four, chance
+  runs rewarded topic matches (Joshua 6 for Joel 2:1-10). At six, the
+  Jonah parallel to Joel 2:13 lost its bonus. Five keeps Jonah first.
+- *Light is the lightest third of shadows, counted as the roots are
+  met in the text* (a cutoff of 421 on the present build). The
+  lightest quarter (263) shut out 'gracious', 'merciful' and 'slow'.
+- *Small themes are capped.* A theme in 14 passages acted as an
+  extremely rare root and took over every list it touched, so a theme
+  marker's rarity is capped at that of a root in 1 passage in 20, and
+  then doubled (theme weight 2).
+- *Windows also start at chapter starts,* so what opens a chapter is
+  not only seen joined to the end of the chapter before.
+
+**What was learned.**
+
+- *Shadow measures bonding, not commonness.* 'gracious' [382],
+  'merciful' [384] and 'slow' [397] have large and nearly equal
+  shadows though they occur in only 27 passages, because they nearly
+  always travel together. Nearly equal shadows on roots that share a
+  passage may be a cheap sign of a set phrase.
+- *The light count says what kind of link it is, not how good it is.*
+  Real links resting on common words in an uncommon mix score low on
+  light: Isaiah 66:13-22 with Ezekiel 36:21-30, Isaiah 66:1 with
+  1 Chronicles 17, Genesis 1 with Leviticus 11 and with the sabbath
+  command. Light was therefore kept as a column and left out of the
+  score.
+- *Shadow as the weight would be wrong here.* The grid works because
+  rare roots count most; shadow is largest for words of wide reach.
+  Shadow is shown beside each shared root and not scored.
+- *A very rare root has a shadow of 0* ('damsel' H3207, 'fears'
+  H4035), because Bible-scale pairs below the count floor are not
+  stored. By design, not a fault.
+- *Finds worth a second look:* Isaiah 6:11-7:7 with 2 Kings 18:15-24
+  on 'conduit', 'pool', 'highway', six of six in order, hidden until
+  the names were set aside; Joel 2:1-10 with Habakkuk 3:4-13, six of
+  seven in order; Genesis 1 with Ezekiel 38:20-39:6 (the creation
+  list in a judgment setting); Joel 2:13 with Jonah 4:2 and Psalm 86.
+
+**What gets in the way: three kinds.**
+
+1. *Whole classes of exact words.* Proper names above all (Isaiah 7
+   with 2 Kings 15-16 scores 0.49 on Pekah, Remaliah, Ahaz and Rezin
+   and hides everything else), then numbers and measures, the divine
+   names, speech words and calendar words. Answered by the set-aside
+   groups: names found from the dictionary (2,581 roots), the rest
+   listed by hand in `set_aside.tsv`. A group is left out per lookup;
+   nothing is removed from the data.
+2. *Topic without echo.* Joel 2:1-10 with Joshua 6 and Nehemiah 4 on
+   'trumpet', 'wall', 'blow': the same subject, not one text drawing
+   on another. The order column and the light column help a reader
+   tell these apart; no setting removes them.
+3. *Two rare words by chance.* Isaiah 6:13 with 2 Samuel 18 on
+   'pillar' H4678 and 'oak' H424. No group can filter this. The tool
+   should show it and leave the judgment to the reader.
+
+**Limits found.**
+
+- *It finds wording, not scenes.* For the throne vision of Isaiah
+  6:1-10 the list never showed Ezekiel 1 and 10, 1 Kings 22, Exodus 40
+  or 1 Kings 8, because those share a scene told in ordinary words.
+  Setting groups aside removes noise; it cannot add a signal the
+  wording does not carry.
+- *Each passage keeps 150 links.* Setting a group aside re-ranks
+  those 150 and does not search again.
+- *Fixed windows straddle natural breaks.* Isaiah 5:26-6:5 joins the
+  lion verses to the vision.
+- *Old Testament only.* Theme verses outside it are left out (31 of
+  the 43 in "Judgment, flight").
+- *The settings were tuned on Joel 2 and checked on Isaiah 6, Isaiah
+  66 and Genesis 1.* Four chapters is a thin base.
+
+**Open items.**
+
+- **Test the zip on Windows 11 (next).** It has run from an empty
+  folder on Linux only.
+- **A "throne visions" theme (idea).** A few dozen verses, to test
+  whether a theme can supply the links that wording misses.
+- **Windows cut at the section layer (idea).** The atlas already has
+  named divisions and sections; cutting passages at them would end
+  the straddling. Chapter starts were the quick first step.
+- **Search again when a group is set aside (idea).** Either keep more
+  than 150 links, or store a second ranking with the names left out,
+  since names are the group most often set aside.
+- **More chapters read before any more tuning (next).** Ezekiel 7 was
+  named and not yet read; Daniel 7 would test the Aramaic bridge.
+- **The next groups (idea).** The "What gets in the way?" list for
+  Genesis 1 pointed at 'land' H776 (in 80 of 100 links), 'do' H6213,
+  'before' H6440, 'see' H7200 and 'give' H5414.
+- **Place names apart from persons (decided against, 2026-11-13).**
+  Names stay as one group.
+- **The Hebrew word and transliteration beside each number (waiting).**
+  Left off these lists to keep the lines short; the `pair` report and
+  the browser's shared-roots column are where they would go.
+- **A typed shorthand for a search (decided against for now).** The
+  shorthand is written by the program and read by people; past
+  searches are brought back from the drop-down.
+- **Python and PyQt6 still needed by the user (idea).** A PyInstaller
+  build, as planned for the Reader, would remove that.
+- **Whether this joins the atlas (decided 2026-11-13: both).** The
+  passage data goes into the results file so the Reader gains a
+  passage page, and the Passage Browser stays a separate program that
+  can open the same file. One data file, two programs. The plan is
+  the next entry.
+
+**Into the results file: the plan (doing, 2026-11-13).**
+
+What reading `atlas_pack.py` showed. The packed file already has
+tables called `passages` and `passage_ranges` (the named passages), so
+the grid's tables carry the prefix `grid_`. It already has the King
+James text with its tags (`kjv_books`, `kjv_verses`, `kjv_tags`) and
+`lexicon_forms`, so the grid's own copy of the verses and their words
+is left out and the text is read from the tables that are there. The
+results file does not carry the cross-reference pairs, only the listed
+counts in the echo tables' footers, so a "listed" column needs a count
+worked out per link at build time from `cross_references.db`.
+
+| Step | What | Standing |
+|---|---|---|
+| 1 | `passage_reader.py` reads both layouts: `passages.db`, or the `grid_` tables of a results file (temporary views give them the plain names) | done, on stand-in data |
+| 2 | The browser's "Open data file" takes a `passages.db`, a results `.db` or a `.wadb` (unpacked once into `datasets/`), and remembers the choice | done, on stand-in data |
+| 3 | `GridResultsWriter` in `passage_eval.py` writes the nine `grid_` tables, their indexes and their `schema_notes` rows into an open results file; `python3 passage_eval.py to-results FILE` runs it on a copy | done, on stand-in data |
+| 4 | One call in `atlas_pack.py`, beside the themes call, on the packed copy only; the manifest lists the tables by itself | next; `test_atlas.py` before the commit |
+| 5 | A passage page in the Reader | next; needs the Reader's repository |
+| 6 | The "listed" count per link from `cross_references.db`; the Hebrew and transliteration beside each root from `lexicon_forms` | idea |
+| 7 | The New Testament side, once Greek and Hebrew roots are joined (the join lives in `lxx.db`, which is not in the pack) | idea; the largest gain and the largest job |
+
+Choices made. The indexes go in at pack time for a `.wadb`, so a
+program reading it never writes to it; the standalone zip still makes
+its own on first start. Both ways of handing it out stay: the small
+`PassageBrowser.zip`, and the `.wadb` for someone who has the Reader.
+The verses are matched between the two files by book, chapter and
+verse, never by verse number, and the write is refused if any verse
+has no match.
+
+Measured on stand-in data only: the nine tables with their indexes
+add about 46 MB to the results file before compression, and the same
+finds, texts and marked words come back from both layouts for Joel 2,
+Isaiah 6, Daniel 7, Genesis 1 and Psalm 119. Not yet run on a real
+results file or a real `.wadb`.
+
+## Revelation's allusions to the Old Testament: a trial (trial, 2026-11-14)
+
+**What it is (trial; one script, kept apart from the atlas).** A test
+of one question: can the atlas's own data find the Old Testament
+passages a chapter of Revelation alludes to, and say whether each
+follows the Septuagint or the Hebrew? This is the numbered Revelation
+list wanted since 27 September, approached from the data. Everything
+is in `grid_eval_test/` and reads `lxx.db` without changing it.
+
+| File | What it is |
+|---|---|
+| `revelation_trial.py` | the trial: `python3 revelation_trial.py 18`, `all`, `--equivalents G906` |
+| `revelation_allusions.tsv` | 231 allusions to check against, a copy of the Claude sheet "Revelation's allusions to the Old Testament". A working list from general knowledge of the commentaries, not verified row by row, with no LXX or HEB marks |
+| `greek_hebrew_equivalents.tsv` | written by each run: which Hebrew roots each Greek root stands for |
+| `revelation_18_trial.txt`, `revelation_all_trial.txt` | the reports |
+| `revelation_why_5.txt`, `revelation_why_all.txt` | the working of the misses (`--why 5`, `--why "5:11 = Dan 7:10"`, `--why all`) |
+| `revelation_versions_trial.txt` | the English route by every translation in turn (`versions`) |
+| `revelation_vote_all.txt`, `revelation_vote_5.txt` | the vote of the translations (`vote all`, `vote 5`) |
+| `revelation_reading_list.txt`, `revelation_reading_list.tsv` | the reading list (`vote list`): to read, and to mark with verdicts |
+| `names_kept.tsv` | every name in Revelation with an empty keep column: yes (always counted) or no (never) overrules the rule for `--names kept` |
+| `revelation_votes_cache_<names>_<numbers>.json`, formerly `revelation_votes_cache.json` | every translation's ten best passages for every verse, kept so the vote is quick (not in git; `--rebuild` makes it afresh) |
+
+**How it works.** Each verse of Revelation (the Textus Receptus
+words) is searched for twice, against windows of three verses moved a
+verse at a time.
+
+- *The Greek route* sets it against the Septuagint by shared Strong's
+  numbers. The Apocrypha are kept in (decided 2026-11-14); the Odes
+  and the second copies of books are left out, as on the Septuagint
+  pages.
+- *The Hebrew route* first reads each Greek root as the Hebrew roots
+  it usually translates, then sets the verse against the Hebrew text.
+- *The mark* is "both", LXX or HEB: which route found the passage
+  within ten places. The routes score on different scales, so they
+  are compared by place. A HEB find also says when the Greek lacks
+  those verses.
+- *The score* adds the squared rarities of the shared roots and
+  divides by the window's own weight. A root Revelation uses in many
+  verses (angel, seven) is turned down. A find needs two uncommon
+  roots (in no more than 1 window in 20); names are left in, since
+  Babylon and Gog are the allusion.
+
+**The equivalents (worth keeping whatever becomes of the trial).**
+No Greek to Hebrew table existed; the catalogue's equivalents table
+joins two Greek numbers for one word, a different job. This one is
+worked out from `lxx.db` alone. Every Septuagint verse and every
+Hebrew verse is already tied to its King James verse, which pairs
+22,644 verses. Pass one gives every Greek and Hebrew root sharing
+verses a Dice score. Pass two links the roots one to one inside each
+verse, best score first. An equivalent is a Hebrew root a Greek root
+was linked to in at least one in ten of its verses: 2,115 Greek roots
+have them. The second pass is what makes it sound. Without it "cast"
+(G906) was read as "lot", because the two keep company in "cast
+lots", and bronze was read as iron; with it G906 reads as H5307 and
+H7993.
+
+**Three runs on Revelation 18, against the 17 allusions listed for it.**
+
+| | Greek route only | two routes | equivalents linked |
+|---|---|---|---|
+| came first | 3 | 4 | 4 |
+| in the first five | 5 | 7 | 7 |
+| in the first thirty | 7 | 10 | 11 |
+| not found | 10 | 7 | 6 |
+
+In the last run, within ten places: 7 by the Greek route, 7 by the
+Hebrew route, 3 by each alone.
+
+**Every chapter, against all 231 listed (run 2026-11-14, 9 seconds).**
+
+| | all 22 chapters | chapter 18 | the other 21 |
+|---|---|---|---|
+| listed | 231 | 17 | 214 |
+| came first | 51 (22 in 100) | 4 (24) | 47 (22) |
+| in the first five | 93 (40) | 7 (41) | 86 (40) |
+| in the first thirty | 144 (62) | 11 (65) | 133 (62) |
+| not found | 87 (38) | 6 (35) | 81 (38) |
+
+Within ten places: 116 of 231 by one route or the other. 63 by both,
+24 by the Greek route alone, 29 by the Hebrew route alone. The Greek
+route by itself reaches 87; the Hebrew route adds a third again.
+
+- *The settings were not fitted to chapter 18.* The 21 chapters the
+  settings never saw score the same as the one they were tuned on.
+- *The Hebrew route earns its place.* 29 listed allusions come within
+  ten places by it and not by the Greek. That is a count of where the
+  routes differ, not yet a count of where John follows the Hebrew:
+  each of the 29 has to be read.
+- *Best chapters:* 15 (6 of 6 found), 4 (6 of 7, five of them first),
+  6 and 9 (6 of 7 each). *Worst:* 5 (2 of 9), 8 (3 of 7), 19 (6 of
+  13), 20 (4 of 9). Chapter 5 has not been read yet to see why.
+- *A row counts as found if any one of its passages is found,* and
+  most rows name two to four passages. The count is generous to that
+  degree.
+- *No count of chance yet.* Nothing here says how often a passage
+  picked blind would land within ten places, so 116 of 231 has
+  nothing to stand against.
+
+Read in full so far: chapters 15, 16 and 18. From 15 and 16:
+
+- *Firm by both routes:* 15:4 with Psalm 86:8-10 (first by both, five
+  of eight in order); 16:21 with Exodus 9:22-24 (first by both);
+  16:19 with Jeremiah 25:15-17 (Hebrew 1, Greek 3).
+- *Hebrew route alone:* 15:8 with Isaiah 6:3-5 (Hebrew 3, Greek 16);
+  16:1 with Jeremiah 10:25 (Hebrew 2, Greek 11); 16:21 with Joshua
+  10:9-11 (Hebrew 3, no Greek find).
+- *Found and not on the list, known to the commentaries:* 16:13 with
+  Zechariah 12:14-13:2 ('false prophet', 'unclean', 'spirit': Greek
+  1, three of three in order) and with 1 Kings 22:21-23; 16:18 with
+  Isaiah 29:4-6; 16:5 with Psalm 145:17. The list is short of true
+  allusions, so a find off the list is not thereby a false one.
+- *One rare word is not enough, by the rule, and that costs finds.*
+  The frogs of 16:13 did not find Exodus 8: 'frogs' is the only
+  uncommon root shared, and the rule wants two.
+- *A name given in Hebrew letters is invisible.* Armageddon (16:16)
+  is not the Greek word for Megiddo, so nothing joins them.
+- *An equivalent can carry a rare sense.* 15:1 found Numbers 25:1-3
+  because 'completed' (G5055) was read as H6775, 'joined' to Baal
+  Peor. The Septuagint does render it so there, once.
+
+**Finds to read against the texts.**
+
+- *Leaning Hebrew.* Revelation 18:6 with Jeremiah 25:13-15: Hebrew
+  place 1, three of three in order ('give back', 'works', 'cup'), no
+  Greek find, and the Greek lacks one of the three verses (believed to
+  be 25:14; to be confirmed). The list had other passages for this
+  verse. Revelation 18:3 with Jeremiah 25:15-17: Hebrew place 2, Greek
+  place 26 ('wrath', 'wine', 'drink', 'nations'). Revelation 18:21
+  with Jeremiah 51:61-64: Hebrew place 10, Greek place 23.
+- *Leaning Septuagint.* Revelation 18:22 with Ezekiel 26:13: Greek
+  place 2, no Hebrew find; the shared word is 'musicians'.
+- *Firm by both routes.* Isaiah 47:6-9 for 18:7, Ezekiel 27:29-32 for
+  18:19, Jeremiah 25:10-12 for 18:23, each first by both.
+- *Not on the list.* The cargo of 18:12-13 and 18:16 finds the
+  tabernacle and temple by both routes (Exodus 25, 26 and 30,
+  1 Chronicles 9:28-30, 2 Chronicles 2:13-15 and 3:5-7), with Ezekiel
+  27 lower. Revelation 18:3, 18:9 and 18:24 find Ezekiel 16 and 23 and
+  Hosea 4 on the fornication words: single words, not phrases.
+
+**What was learned.**
+
+- *Greek Jeremiah lacks most of 51:44-49,* and the data shows it: a
+  three-verse Greek window runs 51:44 to 51:50. Revelation 18:4, 18:20
+  and 18:24 are listed against verses in that gap.
+- *The Hebrew route did not find those three all the same.* "Come out
+  of her, my people" is two very common roots; "slain" in 18:24 is a
+  different word from Jeremiah's. The prediction that the gap would
+  show as three HEB finds was wrong.
+- *Some allusions are beyond counting shared words in either
+  language:* a short phrase of common words, or the same thing said
+  with another word. Six of the 17 are of this kind (18:4, 18:5, 18:8,
+  18:18, 18:20, 18:24). This is the passage grid's lesson again: a
+  real link can be common words in an uncommon combination.
+- *Common words made finds by themselves* until two uncommon roots
+  were required ('all', 'saying', 'great', 'voice').
+- *The "Greek lacks" note is a prompt, not proof.* It is right for
+  Jeremiah. For Exodus 36-39 the Greek has the verses in another
+  order, and the note misleads.
+
+**Why chapter 5 fails (the `--why` report, 2026-11-14).** `--why`
+shows the working of a miss: the best window on the listed verses by
+each route, the roots shared, which are uncommon, its place as the
+rule stands and if one uncommon root were enough, and what was not
+shared on either side. Run on chapter 5 it gave five causes, not one.
+
+- *One uncommon root is seldom the cure.* The guess had been that
+  chapter 5's allusions are titles of a word or two, shut out by the
+  rule of two. Tested on every miss, letting one root count brings in
+  only Exodus 19:6 (5:10, kings and priests: Hebrew place 2). The Lion
+  of Judah and the Root of David stay out of the first 200 either way.
+- *A word family is split across Strong's numbers.* Seal the noun
+  (G4973) and 'sealed' (G2696) in 5:1 against seal the verb (G4972)
+  in Isaiah 29:11 and Daniel 12:4. Kingdom and priests (G932, G2409)
+  against royal and priesthood (G934, G2406) in Greek Exodus 19:6.
+  Slain (G4969) against slaughter (G4967) in Isaiah 53:7.
+- *The two Greek texts do not agree on what a stop word is.*
+  `build_gnt.py` decides by the grammar code, `build_lxx.py` by its
+  own list. 'On the backside' (G3693) in 5:1 is a stop word in
+  Revelation and a counted word in Ezekiel 2:10, so the one word that
+  marks the allusion is never set against itself. The other way
+  round, the Septuagint counts pronouns ('of me', 'to you') that
+  Revelation drops.
+- *The Hebrew route could not see Aramaic.* Daniel 7:10 shared no
+  root at all with 5:11. Mended: see below.
+- *A true match can come far down.* 5:8 and Psalm 141:2 share
+  'incense' and 'prayers', both uncommon: Hebrew place 15, Greek 54.
+  5:1 and Ezekiel 2:9-10 share 'book' and 'written': places 64 and
+  111. The verse is long and joins several sources, and windows that
+  share more of its other words come first.
+
+**The Aramaic read as Hebrew (2026-11-14).** The Hebrew route now
+reads each Aramaic root as its Hebrew counterpart, from the passage
+grid's `aramaic_pairs.tsv` (443 roots). It works: Daniel 7:9-11 now
+shares 'throne', 'book' and 'sitting' with 5:1. It is worth almost
+nothing on the count:
+
+| | before | Aramaic read as Hebrew |
+|---|---|---|
+| came first | 51 | 50 |
+| in the first five | 93 | 92 |
+| in the first thirty | 144 | 142 |
+| within ten, Greek route | 87 | 87 |
+| within ten, Hebrew route | 92 | 94 |
+| within ten, either route | 116 | 115 |
+
+The prediction that the Daniel chapters (1, 13, 17, 20) would rise
+was wrong: two rows gained by the Hebrew route, and a few elsewhere
+slipped a place or two as the rarities shifted. The lesson: each
+mend of this size moves a row or two. Before the next one, count
+what kind of miss each miss is (`--why all`).
+
+**The misses counted by kind (`--why all`, 2026-11-14).** Of the 116
+listed allusions that neither route brought within ten places: 59
+share two or more uncommon roots with a window on the listed verses
+and still came lower (the words are there; the score put other
+windows first, and about half of these sit between places 11 and
+30); 43 share one uncommon root; 14 share none. Letting one uncommon
+root count would bring in 7 of the 116. That settles it: the rule of
+two stays.
+
+**The English route (Andrew's idea, 2026-11-14).** His question: have
+past translators bridged in English some of the gaps we keep meeting?
+They have. A third route sets one translation's Revelation against
+its own Old Testament, with the same score and the same rule of two.
+Words are brought to their stems by the table already in
+`translations_index.db` (81,407 words), and the atlas's English stop
+list is used. The King James comes from `atlas.db`, any other
+translation from `atlas_source.db` (`--english YLT`; `--english off`
+for the two routes alone). A find gains "+E" on its mark when the
+English route found it too, and is marked ENG when it alone did. The
+English route cannot say Septuagint or Hebrew: it sees neither.
+
+What it bridges, each seen in the reports: a word family split
+across Strong's numbers (seal, sealed, to seal); two Greek words for
+one thing; Greek against Hebrew against Aramaic; the stop lists that
+disagree; and words missing from the Greek edition in `lxx.db`.
+Revelation 5:1 finds Ezekiel 2:9-3:1 first by the English ('book',
+'written', 'within'), where the Greek route had it 111th. Revelation
+5:11 finds Daniel 7:9-11 first ('ten', 'thousand', 'throne'), where
+the Greek had it 56th: the words for 'ten thousand times ten
+thousand' are marked as not in the Textus Receptus in `lxx.db`,
+though the King James has them.
+
+With the King James as the third route, of 231 listed:
+
+| | Greek and Hebrew | with the King James |
+|---|---|---|
+| within ten places | 114 | 129 |
+| found by the English route alone | | 15 |
+| came first | 50 | 63 |
+| in the first five | 92 | 104 |
+| in the first thirty | 142 | 168 |
+
+(A fault was mended on the way: a route used to be credited when a
+find of another route, joined to its own, lay on the listed verses.
+Each route is now credited only for its own window. The two routes
+alone read 114 within ten by the corrected count, 115 or 116 before.)
+
+**Every translation in turn (`versions`, 1 minute 32 seconds).** 21
+translations have both Revelation and an Old Testament. The two other
+editions of the New Heart English Bible score as it does and are left
+out of the table.
+
+| translation | English within ten | by English alone | any route within ten |
+|---|---|---|---|
+| Berean Standard (2016) | 117 | 28 | 142 |
+| World English (2000) | 105 | 26 | 140 |
+| New Heart English (2010) | 102 | 23 | 137 |
+| English Revised (1885) | 105 | 21 | 135 |
+| Young's Literal (1898) | 91 | 21 | 135 |
+| American Standard (1901) | 102 | 20 | 134 |
+| Coverdale (1535) | 73 | 20 | 134 |
+| Wycliffe (1395) | 72 | 19 | 133 |
+| Rotherham (1902) | 90 | 19 | 133 |
+| Darby (1890) | 96 | 18 | 132 |
+| Catholic Public Domain (2009) | 91 | 18 | 132 |
+| Douay-Rheims (1750) | 101 | 17 | 131 |
+| Smith's Literal (1876) | 93 | 17 | 131 |
+| Bishops (1568) | 72 | 16 | 130 |
+| Douay-Rheims Challoner | 93 | 16 | 130 |
+| King James (1611) | 91 | 15 | 129 |
+| A Conservative Version (1999) | 93 | 15 | 129 |
+| Geneva (1599) | 91 | 13 | 127 |
+| Geneva | 88 | 12 | 126 |
+
+- *The King James is near the bottom as a bridge.* The revisions made
+  to be consistent (the Revised, the American Standard) do better,
+  and the modern ones best. The guess that Young's would beat the
+  King James held only for the finds by English alone (21 against
+  15).
+- *Between them the translations reach 173 of the 231* within ten
+  places by English, 62 of them found by neither the Greek nor the
+  Hebrew route. With the two routes' 114 that is 176 of 231.
+- *That 173 is too generous to quote.* Twenty-one translations are
+  twenty-one tries at each row, and a row counts if any one succeeds.
+  Chance has not been taken out. The honest use is a vote: how many
+  translations, and how many families of them, find the same passage.
+- *Not renumbered.* A translation numbered another way than the King
+  James (the Douay, Wycliffe) loses a little in the Psalms.
+  `atlas_translations.py` knows how to renumber; it is not wired in.
+- *An English Septuagint is in the data:* Brenton's (BST), Old
+  Testament only, so it has no Revelation to set against. It answers
+  the open question below, and could serve as the Old Testament side
+  of a fourth route.
+
+**The vote of the translations (2026-11-14).** Each of the 21
+translations names its ten best passages for a verse by its own
+English. A passage is counted by how many translations name it and by
+how many families, the families being those `atlas_translations.py`
+measured (11 here: the King James with its eight revisions is one;
+the two Douays one; the two Genevas one; Bishops, Berean, Coverdale,
+Catholic Public Domain, Rotherham, Smith, Wycliffe and Young each
+alone). Passages are joined by their peak: the Old Testament verse
+most families' finds cover, with every find overlapping those.
+
+The test it had to pass: every passage any translation named for any
+verse, sorted by how many families named it. If agreement means
+anything, the share on the list and the share the Greek or Hebrew
+route also found (routes that never see the English, so a check that
+does not lean on the list) should both climb.
+
+| families | passages | on the list, in 100 | also by Greek or Hebrew, in 100 |
+|---|---|---|---|
+| 1 | 17,815 | 0.4 | 5.0 |
+| 2 | 4,265 | 0.8 | 11.7 |
+| 3 | 1,926 | 2.2 | 20.5 |
+| 4 | 1,028 | 3.7 | 29.6 |
+| 5 | 659 | 3.6 | 38.1 |
+| 6 | 428 | 6.5 | 44.4 |
+| 7 | 308 | 9.7 | 55.5 |
+| 8 | 182 | 14.3 | 65.4 |
+| 9 | 110 | 19.1 | 71.8 |
+| 10 | 87 | 25.3 | 80.5 |
+| 11 | 31 | 29.0 | 87.1 |
+
+Both climb at every step but one. A passage one family names is
+noise (1 in 20 confirmed by the other routes); one all eleven name is
+confirmed 87 times in 100. This is the count of chance that was
+wanted, and it is why "some translation or other finds 173" could
+not be quoted: 17,815 of the passages behind it had one family.
+
+The listed allusions: 149 of 231 are named by two families or more,
+44 of them found by neither the Greek nor the Hebrew route. 90 are
+named by six or more, 14 of them found by neither route. 58 are named
+by no family at all.
+
+What the vote does and does not do, from reading chapter 5:
+
+- *It takes out the translator's luck, not a shared subject.*
+  Revelation 5:7 with 1 Kings 2:17-20 has nine families ('throne',
+  'sit', 'right', 'hand': Bathsheba at Solomon's right hand). The
+  words truly stand in both; nobody alludes. Only reading settles
+  that.
+- *It finds true ones off the list.* Revelation 5:12 with
+  1 Chronicles 29:10-14: ten families, nineteen translations,
+  thirteen placing it first ('riches', 'honour', 'power', 'glory',
+  'strength'). David's blessing behind the doxology, and missing from
+  the 231. So "29 in 100 on the list" at eleven families understates
+  what is true: the list is short.
+- *It recovers what the Greek and Hebrew routes could not.* 5:1 with
+  Isaiah 29:10-12 (7 families) and Ezekiel 2:8-3:2 (6 families, 15
+  translations); 5:2 with Daniel 12:4-6 (6); 5:11 with Daniel 7:9-14
+  (6). None was within thirty places by either route.
+- *The old-spelling translations vote weakly.* Bishops, Coverdale,
+  the Genevas and Wycliffe are not in the stemming table as they
+  spell ('boke', 'seale', 'seuen'), so 'seale' and 'sealed' are two
+  words to them. They still match themselves, so their votes are
+  sound, only fewer. Four of the eleven families are of this kind.
+- *A repeated passage is counted over and over.* The twelve princes'
+  offerings of Numbers 7 fill a verse's whole list (5:8).
+
+**The reading list (`vote list`, 2026-11-14).** Every passage eight
+or more of the eleven families name, in Revelation's order, numbered:
+its vote, its place by the Greek and Hebrew routes, the mark they
+give it (both, LXX, HEB, or ENG when neither found it), whether it is
+on the list of 231, and the King James of both passages with the
+shared words in capitals. Eight was chosen to miss little. A repeated
+passage is listed once with the others named beside it. The `.tsv`
+has empty Verdict and Note columns; verdicts are carried over when
+the list is made again, and a verdict on a row that drops off is kept
+at the foot.
+
+First making: 391 passages, 75 on the list and 316 not. By families:
+30 at eleven, 83 at ten, 107 at nine, 171 at eight. Marks: 144 both,
+37 LXX, 102 HEB, 108 ENG.
+
+- *HEB outnumbers LXX nearly three to one, and that is the list's
+  doing, not John's.* The passages were chosen by English, and the
+  English Old Testaments were made from the Hebrew. So a passage the
+  Hebrew wording carries is favoured to be on the list at all. The
+  marks are fair row by row; the totals are not evidence.
+- *True ones off the 231, at ten families or more, on a first look:*
+  12:16 with Numbers 16:32-34 (the earth opened her mouth and
+  swallowed); 16:13 with 1 Kings 22:21-23 (a spirit in the mouth of
+  the prophets); 21:19 with Exodus 39:11-13 (the stones); 21:15 and
+  21:17 with Ezekiel 41-42 (the reed and the measuring); 22:13 with
+  Isaiah 41:4 (first and last); 5:12 with 1 Chronicles 29:10-12;
+  18:12 and 18:16 with Exodus 25:2-4 and 1 Chronicles 29:1-3 (the
+  cargo and the materials of the tabernacle and temple).
+- *What gets in the way, at ten families or more:* lists of tribe
+  names (chapter 7 has 37 rows: any list of the tribes matches);
+  number words ('eleventh, twelfth, tenth' against the priestly
+  courses of 1 Chronicles 24-25; 'fourth, third, second, first');
+  and one all-purpose psalm (Psalm 148:2-4 for any verse with stars
+  and angels, five times). Chapter 21 has 56 rows for these reasons.
+
+**Three states for a word (Andrew's design, 2026-11-14).** Names and
+number words crowded the first reading list, yet a name is often the
+allusion. Andrew's ruling: turning names off must be a switch in the
+user's hand, tried both ways; and there should be a middle ground
+where a word is included without a value, shown in a colour and not
+affecting the result. So a word of the English route is in one of
+three states: *counted*; *shown* (printed among the shared words in
+[brackets], adds nothing to the score, cannot help make a find); *left
+out*. Words are in groups and a switch puts a group in a state:
+`--names on | kept | shown | off` and `--numbers on | shown | off`.
+One new state and one colour; a group is a label, not a category.
+
+- *Names* are the words the King James always prints with a capital
+  inside a sentence and never without one (3,250; the divine names
+  kept out). *Numbers* are the counting words and ordinals; 'first'
+  is left out of the group, since "the first and the last" is more
+  than a count.
+- *Kept*, the default for names, is the middle ground: a name counts
+  unless it stands in a list of names. A list is a verse of
+  Revelation with five names or more, or three or more beside a verse
+  with three or more: 7:5-8 and 1:11, and nothing else. (A plain "no
+  more than two names" failed at once: 2:14 has Balaam, Balac and
+  Israel.) `names_kept.tsv` overrules the rule name by name.
+- *Result.* The reading list fell from 391 passages to 326; chapter 7
+  from 37 to 8, chapter 21 from 56 to 45. Listed allusions on it: 75
+  to 72. On the King James alone the score against the list barely
+  moved (78 within ten against 79 with everything counted).
+- *Only the English route and the vote obey the switches.* The Greek
+  and Hebrew routes still count every root.
+
+**Limits.** Every setting was tuned on Revelation 18, one chapter; the
+run of every chapter shows the others score the same. The list it is
+checked against is unverified and is the same hand's work as the
+tuning. The equivalents are worked out by verse, so a Greek
+root with several senses still has only its commonest Hebrew roots.
+The reports print no Hebrew word or transliteration beside the
+numbers, and no English of the Septuagint.
+
+**Open items.**
+
+- **Run every chapter (done 2026-11-14).** Counts above. Chapter 13
+  (8 of 10 found) has still to be read for Theodotion against the
+  older Greek.
+- **Read chapter 5 (done 2026-11-14).** Above.
+- **Let one very rare root count alone (tested, mostly no).** One
+  row of chapter 5 gains. `--why all` gives the count for the book.
+- **Count the misses by kind (done 2026-11-14).** Above.
+- **A vote of the translations (done 2026-11-14).** Above. It
+  passed its test.
+- **The reading list (done 2026-11-14; the reading is Andrew's).**
+  Above. The first draft of the numbered Revelation list wanted since
+  27 September, to be read and judged row by row.
+- **The three states in the trial (done 2026-11-14).** Above.
+- **The three states in the Passage Browser, then in Word Atlas
+  (next, when the trial has been lived with).** A three-way control
+  beside each set-aside group; the shown words in one new colour in
+  the two text panes; in Word Atlas a new category between counted
+  and stop word.
+- **Fold Revelation's own refrains (idea).** "He that hath an ear"
+  brings Ezekiel 3:10-12 and Zechariah 7:11-13 four times each; Psalm
+  148:2-4 comes ten times for stars and angels. List each once with
+  the other verses named.
+- **Show an old-spelling voter's words in modern spelling (idea).**
+  When the King James did not vote, the shared words are printed as
+  Wycliffe or Coverdale spell them ('sikil, repe, corn, thi').
+- **Fold the old spellings (idea).** So that Bishops, Coverdale,
+  Geneva and Wycliffe vote at full strength.
+- **Count a repeated passage once (idea).** Numbers 7 and the like.
+- **Renumber the translations that need it (idea).** With the maps
+  `atlas_translations.py` already has.
+- **Brenton as a fourth route (idea).** The King James Revelation
+  against Brenton's English of the Septuagint.
+- **Join word families (idea).** Seal, sealed and to seal as one
+  root, from the dictionary's "from G..." notes, the way the Aramaic
+  pairs were made. Hebrew likewise (H2368 and H2856).
+- **One stop list for both Greek texts (idea).** Belongs in the
+  build scripts, not the trial.
+- **Score by the phrase, not the verse (idea).** Shared roots that
+  stand side by side in Revelation ('incense' and 'prayers') should
+  count for more than the same number scattered through a long verse.
+- **A count of chance (idea).** Shuffle the list against the verses
+  and count again, to give 116 of 231 something to stand against.
+- **Read the 29 found by the Hebrew route alone (idea).** A switch to
+  print just those rows, with both texts, would make the list of
+  candidates for "John follows the Hebrew here".
+- **Verify the list (waiting).** 231 rows from memory of the
+  commentaries. An outside list is still wanted (the Blue Letter
+  Bible request of 7 October has had no reply).
+- **Confirm the Hebrew-leaning finds against the texts (next):**
+  Jeremiah 25:14 absent from the Greek, and whether Greek Jeremiah
+  25:15 has the word for wrath.
+- **The equivalents table into the atlas (idea).** It would give the
+  Septuagint layer a Greek to Hebrew join, and it is what the Passage
+  Browser needs before it can take a New Testament chapter (step 7 of
+  the passage grid plan).
+- **Phrases of common words (idea).** Needs more than shared roots:
+  the form of the words (an imperative with "my people"), or short
+  runs in order. The atlas's echo table already finds runs of four or
+  more between the two Greek texts; nothing yet does it across the
+  languages.
+- **The numbered Revelation list with LXX and HEB marks (waiting on
+  the above).** The trial shows the marks can come from the data for
+  part of the list.
+- **The Hebrew and transliteration beside each number, and an English
+  Septuagint beside the King James (waiting).** The English Septuagint
+  is in the data: Brenton's, as BST in `atlas_source.db`.
+
+## The proximity phase: repeated words and words near words, in Hebrew (trial, 2026-12-14)
+
+Asked for 2026-12-14: verifiable statistics on how Hebrew words repeat
+within each Old Testament book (ga'al "redeem" across Ruth) and how
+words stand in relation to other words, by distance in words, verse,
+chapter and book, so that patterns can be studied.  The example that
+set the direction: Ruth's two great words, redeem and death, meet in
+one verse elsewhere, Hosea 13:14, "from death I will redeem them".
+Hebrew first; English (the King James, then the other translations)
+later.  The work sits in proximity_test/, apart from the atlas, in the
+way grid_eval_test was.
+
+**The design.**  Store one thing: a table with a row for every Hebrew
+word of the Old Testament in Hebrew word order, with its running number
+(proximity_test.db, table words, built from the TAHOT text in lxx.db).
+Every other figure is worked out from it, so every figure can be traced
+to the words that made it.  Distances between any two words come from
+each word family's sorted list of places, in a fraction of a second, so
+nothing has to be stored for every pair.  Only pairs that pass a test
+against chance would be stored, when there is a proximity.db.
+
+**Done.**
+
+- word_repeat_experiment.py: for each book asked for, A. guiding words
+  (count, expected, lift, G2, a bunching figure, use by chapter);
+  B. close pairs among them, with what chance would give; C. the book
+  in miniature (places elsewhere where several of its guiding words
+  meet); and --pair, every place two families meet across the Old
+  Testament, closest first.  Run on Ruth and Joel with --pair
+  H1350:H4191: ga'al and mut meet 20 times within 10 words against 7.7
+  by chance; Hosea 13:14 is the closest (1 word apart), the rest mostly
+  the avenger of blood (Numbers 35, Deuteronomy 19, Joshua 20) and
+  Ruth 2:20 and 4:5-6.  Report: proximity_test/word_repeat_report.txt.
+- family_check.py: the word families rebuilt automatically from Strong's
+  dictionary and checked link by link (the letters of the parent must
+  be in the word; a chain goes on only while the next word has the same
+  three root letters or shares meaning with the word it started from,
+  by a rarity-weighted score of Strong's English, gate 0.15).  Fixes
+  the two faults the trial found in lxx.db's root_families: ge'ullah
+  (H1353, "participle of" H1350) now joins ga'al, which gives Ruth 23
+  uses of the redeem family, not 21; long chains such as Elohim to ul
+  "strength" and ish to anash "sick" now stop.  Writes families.tsv and
+  family_review.txt; family_overrides.tsv holds hand corrections, which
+  always win.  word_repeat_experiment.py reads families.tsv when it is
+  there.
+
+**To do in this phase.**
+
+1. **Read the family joins (doing; most of it done 2026-12-14).**
+   family_check.py writes every join made on the letters alone to
+   family_letters_only.tsv (773 at first). Claude sorted them against
+   the lexicons (BDB and the rest) into family_sorted.tsv: 478 the same
+   root, 160 two roots spelled alike, 135 unsure. The 160 "two roots"
+   became 107 cuts in family_overrides.tsv, marked as Claude's, each
+   keeping the good links below it (na'arah stays with na'ar "lad";
+   na'ar "lad" no longer joins na'ar "yell").
+   *The goal that sets the test (Andrew, 2026-12-14).* The aim is a map
+   of runs (a family repeated through a book, as ga'al in Ruth), echoes
+   and intersections (two families standing together, as redeem and
+   death in Ruth and Hosea 13:14), across the whole Hebrew Old
+   Testament, and then an easy tool to study it. So the families go to
+   the finer grain: two words kept apart still show as an intersection
+   where they stand together, while a false join makes a hub that links
+   to everything. Rare words matter as much as common ones, since a word
+   used twice is a strong echo.
+   *The 135 unsure rows: done.* Claude read each one and Andrew agreed
+   the readings: 82 split, 11 joined to a better family, 20 kept, 20
+   that follow another row, 2 already cut. That made 96 lines in
+   family_overrides.tsv (enosh from anash "be sick", elef "thousand"
+   from elef "cattle", adamah from adam "be red", sheol from sha'al
+   "ask", tsafon from tsafan "hide", devir from davar, olam from alam
+   "hide" ...).
+   *One family, one head: done.* The review showed a fault in the rules:
+   156 family heads were themselves filed under another family, so one
+   family was counted under two names (El apart from Elohim, kohen apart
+   from kahan). family_check.py now has a step 6 that settles every head
+   (a pair that name each other becomes one family; a head keeps its
+   members where they outweigh it; otherwise they follow it up), listed
+   in a new section 6 of family_review.txt. It settled 101 cases; Claude
+   read them and Andrew agreed: 80 stand, and 38 more lines part 9 pairs
+   (seven from swear, remember from male, rise early from shoulder, bone
+   from mighty ...), keep 7 heads apart (ben from banah "build", dor
+   from dur "dwell", kallah from kalal, panim from panah) and send 5 up
+   (ma'aleh to alah, mitspeh to tsafah). family_overrides.tsv now holds
+   241 lines, and the run gives 5,656 families with no head filed under
+   another. The readings are in a Claude sheet, "Word families: the 135
+   unsure rows" (two tabs).
+   *The 110 dropped words: fixed.* Both scripts left out every number
+   that starts with "H9", meant for the prefix and suffix codes (H9001
+   and up), which also dropped the real words H9 to H999: 110 numbers,
+   4,766 uses, among them bo "come" (2,573), bachar "choose", batach
+   "trust", bin "understand" and bosh "be ashamed". They had no family
+   and no rows in the word table. family_check.py and
+   word_repeat_experiment.py now leave out only numbers above H8674, the
+   last of Strong's Hebrew. A line in family_overrides.tsv may now also
+   name a family that has a line of its own, and is followed through.
+   *The near misses: done.* Claude read all 907 stopped chains and
+   Andrew agreed the readings (third tab of the sheet, "Near misses"):
+   738 rightly stopped, 169 joined, because the letter test cannot match
+   weak roots (ma'aseh to asah, mo'ed and edah to ya'ad, chazon to
+   chazah, kapporet to kafar, tiqvah to qavah, shod to shadad, the word
+   of Joel 1:15). Seven were slips in Strong's data that pointed a word
+   at the wrong number (shevi "captivity", shemu'ah "report", be'osh
+   "stench", teshu'ah "salvation" ...). Six more cases were found on the
+   way (nashah "lend" from nashah "forget", betsah "egg" from buts
+   "linen", bo'r "cistern" moved to bor now that bor is back). That made
+   175 more lines; family_overrides.tsv now holds 416, and the run gives
+   5,553 families and 720 stopped chains. Torah was left apart from
+   yarah, which holds throw, rain and teach in one number: Andrew's
+   call.
+   *Extended numbers: done.* Strong gave one number to some words the
+   lexicons keep apart (yarah "shoot" and "teach", ba'ar "burn" and "be
+   brutish"). STEPBible's extended numbers tell them apart, and
+   build_tahot.py had kept them all along, in the tokens.strongs column
+   of lxx.db (11,458 extended against 8,557 plain); the proximity
+   scripts read only the plain number. Both scripts now take an extended
+   number (H3384B) in family_overrides.tsv: naming a form makes its uses
+   a word of their own, and nothing is split without a line.
+   family_check.py writes family_extended.tsv, every number with two or
+   more forms A to F. Claude read the 411 that are not names and Andrew
+   agreed (fourth tab of the sheet, "Extended numbers"): 311 left whole,
+   100 parted, in 161 lines. Torah now joins yarah "teach" alone; lun
+   "grumble" leaves "lodge"; tsarar "be an adversary" leaves "be in
+   distress"; pesach joins pasach "pass over" and not "limp". Four large
+   false joins of plain numbers were found with them and cut: lechem
+   "bread" (298) from lacham "fight" and milchamah "war", cherev "sword"
+   (413) from charav "be dry", rea "friend" (188) from ra'ah "shepherd",
+   boker "morning" (214) from baqar "inquire". family_overrides.tsv now
+   holds 574 lines; the run gives 5,648 families.
+   *The large families: done.* Claude read, member by member, every
+   family with two or more members of three or more uses (821 families),
+   and Andrew agreed the readings (fifth tab of the sheet, "Large
+   families"). 66 needed a change, 84 lines, moving words of about 4,700
+   uses: shanah "year" (877) from shanah "change", adam "man" (551) from
+   adam "be red", kesef "silver" (403) from kasaf "long for", basar
+   "flesh" (270) from basar "bring news", ammah "cubit" (247) from em
+   "mother", beged "garment" (215) from bagad "deal treacherously",
+   melakhah "work" from mal'akh "messenger", shulchan "table" from
+   shalach "send". For the books in view: arbeh "locust" (Joel) from
+   rabah "multiply", qaneh "reed" from qanah "buy" (Ruth), nachash
+   "serpent" from nachash "divine". Qerev "midst" from qarav "draw near"
+   and chodesh "month" from chadash "new" were parted too, though both
+   are true derivations: a # before either line undoes it.
+   family_overrides.tsv now holds 657 lines; the run gives 5,713
+   families.
+   *Switches (2026-12-15).* Andrew asked for a list of choices that can
+   be switched on or off to see the impact, with the statistics kept
+   beside each one. family_switches.tsv (hand-kept) lists them: name, on
+   or off, what it does. A line of family_overrides.tsv with a fourth
+   column belongs to the switch named there and counts only while that
+   switch is on. family_impact.py NAME tries a switch the other way in a
+   scratch folder and reports what moves (family_impact.txt);
+   family_impact.py --all tries every one and writes the record,
+   family_switches_report.txt and family_switches_stats.tsv (words and
+   uses moved, family sizes both ways, top books, how often the two
+   sides stand within 10 words). 20 switches so far: the open decisions
+   (ish and isha apart from enosh, torah with teach, qerev, chodesh), 13
+   true derivations parted for the map, and the three of the first 107
+   cuts that Andrew undid (14, 67, 91). Andrew has marked 14 of the 107
+   cuts (11 kept, 3 undone); the list is in
+   Review_of_the_first_107_cuts.odt.
+   *Still to do here.* Andrew to skim the first 107 cuts and put a #
+   before any he disagrees with. Ish, isha and enosh are one family for
+   now (anash "be sick" is cut away): keep or split? Families whose
+   second member has only one or two uses have not been read member by
+   member. The 110 restored words brought a few new letters-only joins
+   and families that have had only a quick look. Numbers with no
+   extended forms that still hold two senses (batsar "gather grapes" and
+   "fortify", shava "swear") cannot be split. Halal: "shine" and "be
+   mad" are parted from "praise"; "boast" was left with "praise".
+   family_sorted.tsv is out of date; family_letters_only.tsv shows the
+   letters-only joins that remain. The report names a family by its
+   most-used member (kallah "daughter-in-law", not kalal "to complete").
+2. **Families for the whole atlas (waiting on 1).**  Whether families.tsv,
+   once reviewed, should replace root_families in lxx.db (atlas_morph.py),
+   since every page that counts by family would change.
+3. **More books (next after 1).**  Hosea, Micah and Isaiah, to follow the
+   "redeem from death" thread through the prophets; the pair padah
+   "ransom" with mut (H6299:H4191), and ga'al with padah.
+4. **Pairs found automatically.**  For every book, its strongest close
+   pairs and where else they meet, as Ruth's ga'al and mut led to
+   Hosea 13:14, without a pair having to be named.
+5. **A proper test for pairs.**  Replace the plain "chance" figure with a
+   test (Poisson or G2) and try several windows: 5 and 10 words, the
+   verse, the chapter.
+6. **Common words.**  Section B leaves out words under a lift of 3 (amar
+   "said" stood near everything).  Check whether a stop list or a
+   weighting does better.
+7. **Names.**  Use the three-state switch agreed 2026-11-14 (counted,
+   shown but not counted, left out) in place of the present on/off.
+8. **The Aramaic chapters** (Daniel 2-7, Ezra 4-7): count apart, or bridge
+   to the Hebrew by the "corresponding to" links family_check.py reads.
+9. **proximity.db.**  The word table, the family table and the pairs that
+   pass the test, laid out so the Reader can show them without computing
+   (the rule of 2026-10-20).
+10. **English (later).**  The same measures on the King James and then the
+    other translations, once the Hebrew is settled.
+11. **Ties to earlier work.**  Constellations (sets of words that travel
+    together), the structure trial (inclusio and chiasm), the Sense-roots
+    idea, and Scripture Motifs: see what each can take from or give to
+    this phase before building anything twice.
 
 ## DONE
 

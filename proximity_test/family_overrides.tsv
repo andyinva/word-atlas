@@ -1,0 +1,695 @@
+# Your corrections to the word families.  One line each:
+#   root<TAB>family<TAB>note
+# A line here always wins over the rules in family_check.py.
+# Example (remove the # to use it): give dor 'generation' a family of its own
+# H1755	H1755	dor generation is not dur dwell
+
+# ---- Proposed by Claude, 2026-12-14, from family_sorted.tsv ('two roots') ----
+# Each line cuts a chain where Strong's joins two different roots spelled alike
+# (na'ar 'youth' and na'ar 'yell').  The word keeps the good links below the cut.
+# Put a # before any line you disagree with, and run family_check.py again.
+H46	H46	two roots: אָבַר (fly.) is another root, Claude 2026-12-14
+H61	H61	two roots: אָבַל (lament, mourn.) is another root, Claude 2026-12-14
+H134	H134	two roots: אָדוֹן (lord, master, owner. Compare a) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H168	H168	two roots: אָהַל (shine.) is another root, Claude 2026-12-14
+H197	H197	two roots: אָלַם (bind, be dumb, put to silence.) is another root, Claude 2026-12-14
+H238	H238	two roots: אֹזֶן ([phrase] advertise, audience,) is another root, Claude 2026-12-14
+H239	H239	two roots: אָזַן (give (perceive by the) ear, he) is another root, Claude 2026-12-14
+H401	H401	two roots: אָכַל ([idiom] at all, burn up, consu) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H402	H402	two roots: אֻכָל (Ucal.) is another root, Claude 2026-12-14
+H421	H421	two roots: אָלָה (adjure, curse, swear.) is another root, Claude 2026-12-14
+H451	H451	two roots: אָלָה (adjure, curse, swear.) is another root, Claude 2026-12-14
+H492	H492	two roots: אַלְמֹן (widowhood.) is another root, Claude 2026-12-14
+H534	H534	two roots: אָמַר (answer, appoint, avouch, bid,) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H560	H560	two roots: אָמַר (answer, appoint, avouch, bid,) is another root, Claude 2026-12-14; undone by Andrew 2026-12-15	cut-14-aramaic-amar
+H563	H563	two roots: אֲמַר (command, declare, say, speak,) is another root, Claude 2026-12-14
+H579	H579	two roots: אָנָה (lament, mourn.) is another root, Claude 2026-12-14
+H590	H590	two roots: אָנָה (befall, deliver, happen, seek) is another root, Claude 2026-12-14
+H601	H601	two roots: אָנַף (be angry (displeased).) is another root, Claude 2026-12-14
+H660	H660	two roots: אֵפַע (of nought.) is another root, Claude 2026-12-14
+H827	H827	two roots: אַשָּׁף (astrologer.) is another root, Claude 2026-12-14
+H1423	H1423	two roots: גָּדָה (bank.) is another root, Claude 2026-12-14
+H1698	H1698	two roots: דָבַר (answer, appoint, bid, command,) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H2167	H2167	two roots: זָמַר (prune.) is another root, Claude 2026-12-14
+H2169	H2169	two roots: זָמַר (give praise, sing forth praise) is another root, Claude 2026-12-14
+H2220	H2220	two roots: זָרַע (bear, conceive seed, set with) is another root, Claude 2026-12-14
+H2373	H2373	two roots: חָזָה (behold, look, prophesy, provid) is another root, Claude 2026-12-14
+H2467	H2467	two roots: חֶלֶד (age, short time, world.) is another root, Claude 2026-12-14
+H2481	H2481	two roots: חָלָה (beseech, (be) diseased, (put t) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H2515	H2515	two roots: חַלֻּק (smooth.) is another root, Claude 2026-12-14
+H2659	H2659	two roots: חָפַר (dig, paw, search out, seek.) is another root, Claude 2026-12-14
+H2681	H2681	two roots: חָצֵר (court, tower, village.) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H2682	H2682	two roots: חָצִיר (court.) is another root, Claude 2026-12-14
+H2690	H2690	two roots: חֲצֹצְרָה (trumpet(-er).) is another root, Claude 2026-12-14
+H2691	H2691	two roots: חָצַר (blow, sound, trumpeter.) is another root, Claude 2026-12-14
+H2778	H2778	two roots: חֹרֶף (cold, winter (-house), youth.) is another root, Claude 2026-12-14
+H2783	H2783	two roots: חָרַץ (bestir self, decide, decree, d) is another root, Claude 2026-12-14
+H3530	H3530	two roots: כְּבָר (already, (seeing that which),) is another root, Claude 2026-12-14
+H3723	H3723	two roots: כָּפַר (appease, make (an atonement, c) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H3976	H3976	two roots: אָזַן (give good heed.) is another root, Claude 2026-12-14
+H4057	H4057	two roots: דָבַר (answer, appoint, bid, command,) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H4117	H4117	two roots: מָהַר (be carried headlong, fearful,) is another root, Claude 2026-12-14
+H4289	H4289	two roots: מְחִתָּה (destruction, dismaying, ruin,) is another root, Claude 2026-12-14
+H4414	H4414	two roots: מֶלַח (salt(-pit).) is another root, Claude 2026-12-14
+H4418	H4418	two roots: מָלַח ([idiom] at all, salt, season,) is another root, Claude 2026-12-14
+H4501	H4501	two roots: מָנוֹר (beam.) is another root, Claude 2026-12-14
+H4598	H4598	two roots: מָעַל (transgress, (commit, do a) tre) is another root, Claude 2026-12-14
+H4670	H4670	two roots: פֶּתֶן (adder.) is another root, Claude 2026-12-14
+H4733	H4733	two roots: קָלַט (lacking in his parts.) is another root, Claude 2026-12-14
+H4756	H4756	two roots: מָרָא (be filthy, lift up self.) is another root, Claude 2026-12-14
+H4839	H4839	two roots: מָרַק (bright, furbish, scour.) is another root, Claude 2026-12-14
+H4912	H4912	two roots: מָשַׁל ((have, make to have) dominion,) is another root, Claude 2026-12-14
+H5035	H5035	two roots: נָבֵל (disgrace, dishounour, lightly) is another root, Claude 2026-12-14
+H5153	H5153	two roots: נָחַשׁ ([idiom] certainly, divine, enc) is another root, Claude 2026-12-14
+H5158	H5158	two roots: נָחַל (divide, have (inheritance), ta) is another root, Claude 2026-12-14
+H5287	H5287	two roots: נָעַר (yell.) is another root, Claude 2026-12-14
+H5288	H5288	two roots: נָעַר (shake (off, out, self), overth) is another root, Claude 2026-12-14
+H5289	H5289	two roots: נָעַר (shake (off, out, self), overth) is another root, Claude 2026-12-14
+H5290	H5290	two roots: נָעַר (shake (off, out, self), overth) is another root, Claude 2026-12-14
+H5342	H5342	two roots: נָצַר (besieged, hidden thing, keep(-) is another root, Claude 2026-12-14
+H5384	H5384	two roots: נָשָׁה (forget, deprive, exact.) is another root, Claude 2026-12-14
+H5401	H5401	two roots: נָשַׂק (burn, kindle.) is another root, Claude 2026-12-14
+H5601	H5601	two roots: סָפַר (commune, (ac-) count; declare,) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H5835	H5835	two roots: עָזַר (help, succour.) is another root, Claude 2026-12-14
+H5903	H5903	two roots: עָרַם ([idiom] very, beware, take cra) is another root, Claude 2026-12-14
+H5958	H5958	two roots: עָלַם ([idiom] any ways, blind, disse) is another root, Claude 2026-12-14
+H6031	H6031	two roots: עָנָה (give account, afflict (by mist) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H6080	H6080	two roots: עָפָר (ashes, dust, earth, ground, mo) is another root, Claude 2026-12-14; undone by Andrew 2026-12-15	cut-67-afar-dust
+H6082	H6082	two roots: עָפַר (cast (dust).) is another root, Claude 2026-12-14
+H6091	H6091	two roots: עָצַב (displease, grieve, hurt, make,) is another root, Claude 2026-12-14
+H6149	H6149	two roots: עָרַב (engage, (inter-) meddle (with)) is another root, Claude 2026-12-14
+H6150	H6150	two roots: עָרַב (engage, (inter-) meddle (with)) is another root, Claude 2026-12-14
+H6155	H6155	two roots: עָרַב (engage, (inter-) meddle (with)) is another root, Claude 2026-12-14
+H6174	H6174	two roots: עָרַם ([idiom] very, beware, take cra) is another root, Claude 2026-12-14
+H6237	H6237	two roots: עָשַׁר (be(-come, en-, make, make self) is another root, Claude 2026-12-14
+H6282	H6282	two roots: עָתַר (deceitful, multiply.) is another root, Claude 2026-12-14
+H6528	H6528	two roots: פָּרַט (chant.) is another root, Claude 2026-12-14
+H6546	H6546	two roots: פֶּרַע (locks.) is another root, Claude 2026-12-14
+H6569	H6569	two roots: פָּרָשׁ (scatter, declare, distinctly,) is another root, Claude 2026-12-14
+H6571	H6571	two roots: פָּרָשׁ (scatter, declare, distinctly,) is another root, Claude 2026-12-14
+H6643	H6643	two roots: צָבָה (fight swell.) is another root, Claude 2026-12-14
+H6760	H6760	two roots: צֵלָע (beam, board, chamber, corner,) is another root, Claude 2026-12-14
+H6763	H6763	two roots: צָלַע (halt.) is another root, Claude 2026-12-14
+H6823	H6823	two roots: צָפָה (behold, espy, look up (well),) is another root, Claude 2026-12-14
+H6832	H6832	two roots: צֶפַע (adder, cockatrice.) is another root, Claude 2026-12-14
+H7033	H7033	two roots: קָלָה (base, contemn, despise, lightl) is another root, Claude 2026-12-14
+H7121	H7121	two roots: קָרָא (befall, (by) chance, (cause to) is another root, Claude 2026-12-14
+H7251	H7251	two roots: רָבַע (let gender, lie down.) is another root, Claude 2026-12-14
+H7409	H7409	two roots: רָכַשׁ (gather, get.) is another root, Claude 2026-12-14
+H7635	H7635	two roots: שֹׁבֶל (leg.) is another root, Claude 2026-12-14
+H7642	H7642	two roots: שֹׁבֶל (leg.) is another root, Claude 2026-12-14
+H7667	H7667	two roots: שָׁבַר (break (down, off, in pieces, u) is another root, Claude 2026-12-14; undone by Andrew 2026-12-15	cut-91-shever-ruin
+H7668	H7668	two roots: שֶׁבֶר (affliction, breach, breaking,) is another root, Claude 2026-12-14
+H7776	H7776	two roots: שֹׁעַל (handful, hollow of the hand.) is another root, Claude 2026-12-14
+H7778	H7778	two roots: שָׁעַר (think.) is another root, Claude 2026-12-14
+H7912	H7912	two roots: שָׁכַח ([idiom] at all, (cause to) for) is another root, Claude 2026-12-14
+H7952	H7952	two roots: שָׁלָה (take away.) is another root, Claude 2026-12-14
+H8082	H8082	two roots: שָׁמַן (become (make, wax) fat.) is another root, Claude 2026-12-14
+H8083	H8083	two roots: שָׁמֵן (fat, lusty, plenteous.) is another root, Claude 2026-12-14
+H8176	H8176	two roots: שַׁעַר (city, door, gate, port ([idiom) is another root, Claude 2026-12-14; kept by Andrew 2026-12-15
+H8179	H8179	two roots: שָׁעַר (think.) is another root, Claude 2026-12-14
+H8180	H8180	two roots: שָׁעַר (think.) is another root, Claude 2026-12-14
+H8182	H8182	two roots: שָׁעַר (think.) is another root, Claude 2026-12-14
+H8186	H8186	two roots: שָׁעַר (think.) is another root, Claude 2026-12-14
+H8321	H8321	two roots: שָׁרַק (hiss.) is another root, Claude 2026-12-14
+H8374	H8374	two roots: תָּאַב (long.) is another root, Claude 2026-12-14
+H8375	H8375	two roots: תָּאַב (abhor.) is another root, Claude 2026-12-14
+H8638	H8638	two roots: רָגַם ([idiom] certainly, stone.) is another root, Claude 2026-12-14
+
+# ---- From the 135 'unsure' rows of family_sorted.tsv.  Read by Claude and
+# agreed by Andrew, 2026-12-14.  word<TAB>word cuts the word from the family above
+# it; word<TAB>other joins it to that family.  A # before a line switches it off.
+H582	H582	enosh 'man' is not anash 'be sick' (unsure row 2), Claude 2026-12-14
+H505	H505	elef 'thousand' is not elef 'cattle' (unsure row 3), Claude 2026-12-14
+H504	H504	elef 'cattle' is not alaf 'learn' (unsure row 201), Claude 2026-12-14
+H127	H127	adamah 'ground' is not adam 'be red' (unsure row 12), Claude 2026-12-14	adamah-apart
+H1241	H1241	baqar 'cattle' is not baqar 'inquire' (unsure row 16), Claude 2026-12-14
+H6828	H6828	tsafon 'north' is not tsafan 'hide' (unsure row 20), Claude 2026-12-14
+H2543	H2543	chamor 'ass' is not chemar 'bitumen' (unsure row 29), Claude 2026-12-14
+H2561	H2561	chemer 'wine' is not chemar 'bitumen' (unsure row 705), Claude 2026-12-14
+H3180	H3180	yachmur 'roebuck' is not chamar 'daub' (unsure row 393), Claude 2026-12-14
+H5542	H5542	selah is not salah 'tread down' (unsure row 32), Claude 2026-12-14
+H7782	H7782	shofar 'ram's horn' is not shafar 'be goodly' (unsure row 34), Claude 2026-12-14
+H7585	H7585	sheol is not sha'al 'ask' (unsure row 37), Claude 2026-12-14	sheol-apart
+H8163	H8163	sa'ir 'he-goat, hairy' is not sa'ar 'be afraid, storm' (unsure row 42), Claude 2026-12-14
+H8164	H8164	se'irim 'showers' is not sa'ir 'he-goat' (unsure row 519), Claude 2026-12-14
+H8181	H8181	se'ar 'hair' is not sa'ar 'be afraid, storm' (unsure row 87), Claude 2026-12-14
+H8184	H8184	se'orah 'barley' is not sa'ar 'be afraid, storm' (unsure row 70), Claude 2026-12-14
+H1581	H1581	gamal 'camel' is not gamal 'deal, recompense' (unsure row 49), Claude 2026-12-14
+H2461	H2461	chalav 'milk' is not chelev 'fat' (unsure row 56), Claude 2026-12-14
+H6833	H6833	tsippor 'bird' is not tsafar 'depart early' (unsure row 60), Claude 2026-12-14
+H6842	H6842	tsafir 'he-goat' is not tsafar 'depart early' (unsure row 224), Claude 2026-12-14
+H875	H875	be'er 'well' is not ba'ar 'make plain' (unsure row 62), Claude 2026-12-14
+H877	H953	bo'r 'cistern' joins bor 'cistern' (unsure row 286; was joined to be'er 'well' until bor H953 was restored), Claude 2026-12-14
+H5678	H5678	evrah 'wrath' is not ever 'beyond' (under avar 'pass over') (unsure row 72), Claude 2026-12-14	evrah-apart
+H860	H860	aton 'she-ass' is not eitan 'strong, enduring' (unsure row 73), Claude 2026-12-14
+H3972	H3972	me'umah 'anything' is not mum 'blemish' (unsure row 74), Claude 2026-12-14
+H7151	H7151	qiryah 'city' is not qarah 'befall, lay beams' (unsure row 82), Claude 2026-12-14
+H6672	H6672	tsohar, tsohorayim 'noon, window' is not tsahar 'press oil' (under yitshar 'oil') (unsure row 93), Claude 2026-12-14
+H5769	H5769	H5769 heads its own family, for alam 'for ever' (Aramaic) (unsure row 111), Claude 2026-12-14
+H5934	H5958	alumim 'youth' joins H5958, not alam 'hide' (unsure row 303), Claude 2026-12-14
+H7641	H7641	shibbolet 'ear of grain, flood' is not shovel 'skirt' (unsure row 113), Claude 2026-12-14
+H1687	H1687	devir 'inner sanctuary' is not davar 'speak' (unsure row 122), Claude 2026-12-14
+H1682	H1682	devorah 'bee' is not davar 'speak' (unsure row 274), Claude 2026-12-14
+H1702	H1702	dovrot 'rafts' is not davar 'speak' (unsure row 707), Claude 2026-12-14
+H6505	H6505	pered 'mule' is not parad 'divide' (unsure row 129), Claude 2026-12-14
+H1710	H1709	dagah 'fish' joins H1709, not dagah 'multiply' (unsure row 131), Claude 2026-12-14
+H1729	H1709	dugah 'fish hook' joins H1709, not dagah 'multiply' (unsure row 540), Claude 2026-12-14
+H5695	H5695	H5695 heads its own family, for eglah 'heifer' (unsure row 134), Claude 2026-12-14
+H6252	H6252	Ashtaroth is not ashterot 'young of the flock' (unsure row 146), Claude 2026-12-14
+H744	H738	aryeh 'lion' (Aramaic) joins H738, not arah 'pluck' (unsure row 157), Claude 2026-12-14
+H723	H723	urvah 'stall' is not arah 'pluck' (unsure row 327), Claude 2026-12-14
+H6501	H6501	pere 'wild ass' is not para 'be fruitful' (unsure row 159), Claude 2026-12-14
+H2504	H2504	chalatsayim 'loins' is not chalats 'draw off, arm' (unsure row 163), Claude 2026-12-14
+H7214	H7214	re'em 'wild ox' is not ra'am 'be high' (unsure row 171), Claude 2026-12-14
+H7215	H7215	ramot 'coral' is not ra'am 'be high' (unsure row 459), Claude 2026-12-14
+H4806	H4806	meri 'fatling' is not mara 'lift up self, be filthy' (unsure row 178), Claude 2026-12-14
+H7496	H7496	refa'im 'shades of the dead' is not rafa 'heal' (unsure row 184), Claude 2026-12-14
+H2250	H2250	chabburah 'stripe, wound' is not chavar 'join' (unsure row 190), Claude 2026-12-14
+H7982	H7982	shelet 'shield' is not shalat 'rule' (unsure row 199), Claude 2026-12-14
+H4345	H4345	mikhbar 'grating' is not kavar 'multiply' (unsure row 215), Claude 2026-12-14
+H4346	H4345	makhber 'netted cloth' joins H4345, not kavar 'multiply' (unsure row 576), Claude 2026-12-14
+H3531	H4345	kevarah 'sieve' joins H4345, not kavar 'multiply' (unsure row 644), Claude 2026-12-14
+H3523	H4345	kevir 'quilt of goats' hair' joins H4345, not kavar 'multiply' (unsure row 444), Claude 2026-12-14
+H1198	H1198	H1198 heads its own family, for be'ir 'cattle' (unsure row 228), Claude 2026-12-14
+H1165	H1198	be'ir 'cattle' joins H1198, not ba'ar 'burn, be brutish' (unsure row 228), Claude 2026-12-14
+H1197	H1197	H1197 heads its own family, for be'erah 'fire' (unsure row 615), Claude 2026-12-14
+H7835	H7835	shachar 'be black' is not shachar 'seek early' (unsure row 675), Claude 2026-12-14
+H6877	H6877	tseriach 'stronghold, cellar' is not tsarach 'cry out' (unsure row 267), Claude 2026-12-14
+H5748	H5748	ugav 'pipe' is not agav 'lust' (unsure row 281), Claude 2026-12-14
+H6170	H6170	arugah 'garden bed' is not arag 'pant, long for' (unsure row 291), Claude 2026-12-14
+H5133	H5133	notsah 'plumage' is not natsah 'struggle, lay waste' (unsure row 295), Claude 2026-12-14
+H8278	H8278	serad 'woven work' is not sarad 'escape' (unsure row 304), Claude 2026-12-14
+H2571	H2571	chamushim 'armed, in array' is not chomesh 'belly' (unsure row 307), Claude 2026-12-14
+H5378	H5378	nasha 'lend on interest' is not nasha 'deceive' (unsure row 309), Claude 2026-12-14
+H5931	H5931	illah 'pretext' (Aramaic) is not alah 'go up' (unsure row 317), Claude 2026-12-14
+H3244	H3244	yanshuf 'owl' is not nashaf 'blow' (unsure row 323), Claude 2026-12-14
+H3649	H3649	komer 'idol priest' is not kamar 'grow hot, yearn' (unsure row 332), Claude 2026-12-14
+H4364	H4364	mikhmar 'net' is not kamar 'grow hot, yearn' (unsure row 412), Claude 2026-12-14
+H6880	H6880	tsir'ah 'hornet' is not tsara 'be leprous' (unsure row 338), Claude 2026-12-14
+H3095	H3095	yahalom 'a gem' is not halam 'hammer' (unsure row 362), Claude 2026-12-14
+H6289	H6289	parur 'glow, pallor' is not pe'orah 'bough' (unsure row 375), Claude 2026-12-14	parur-apart
+H6286	H6286	H6286 heads its own family, for parur 'glow, pallor' (unsure row 455), Claude 2026-12-14
+H6288	H6288	H6288 heads its own family, for parur 'glow, pallor' (unsure row 455), Claude 2026-12-14
+H5332	H5332	netsach 'juice, lifeblood' is not netsach 'perpetuity' (unsure row 378), Claude 2026-12-14
+H2910	H2910	tuchot 'inward parts' is not tachah 'bowshot' (unsure row 386), Claude 2026-12-14
+H8410	H8410	tidhar 'a tree' is not dahar 'gallop' (unsure row 415), Claude 2026-12-14
+H5427	H5427	neter 'natron' is not natar 'leap, loose' (unsure row 439), Claude 2026-12-14
+H5244	H5244	nemalah 'ant' is not namal 'cut off, wither' (unsure row 440), Claude 2026-12-14
+H7360	H7360	racham 'vulture' is not racham 'have compassion' (unsure row 490), Claude 2026-12-14
+H7607	H7607	H7607 heads its own family, for sha'arah 'kinswoman' (unsure row 502), Claude 2026-12-14
+H8194	H8194	shefot 'cheese' is not shafah 'be bare' (unsure row 512), Claude 2026-12-14
+H648	H648	afil 'late ripening' is not afel 'dark' (unsure row 514), Claude 2026-12-14
+H7661	H7661	shavats 'anguish' is not shavats 'weave, set' (unsure row 541), Claude 2026-12-14
+H7102	H7102	qetsi'ah 'cassia' is not qatsa 'scrape, corner' (unsure row 548), Claude 2026-12-14
+H6746	H6746	tselochit 'bowl' is not tsalach 'prosper, rush' (unsure row 591), Claude 2026-12-14
+H2922	H2922	tela 'lamb' is not tala 'patched, spotted' (unsure row 598), Claude 2026-12-14
+H16	H16	eveh 'papyrus' is not avah 'be willing' (unsure row 600), Claude 2026-12-14
+H3781	H3781	kashil 'axe' is not kashal 'stumble' (unsure row 631), Claude 2026-12-14
+H2762	H2762	charakkim 'lattice' is not charakh 'roast' (unsure row 646), Claude 2026-12-14
+H8320	H8320	saruq 'sorrel' is not sharaq 'hiss' (unsure row 652), Claude 2026-12-14
+H4460	H4460	mammegurot 'granaries' is not magar 'cast down' (unsure row 660), Claude 2026-12-14
+H1070	H1070	bekher 'young camel' is not bakhar 'bear the firstborn' (unsure row 687), Claude 2026-12-14
+H604	H604	anaqah 'gecko' is not anaq 'groan' (unsure row 690), Claude 2026-12-14
+H8331	H8333	sharshah 'chain' joins H8333, not sharash 'take root' (unsure row 701), Claude 2026-12-14
+H2777	H2789	charsit 'potsherd' joins H2789, not cheres 'sun, itch' (unsure row 723), Claude 2026-12-14
+H5507	H5507	socherah 'buckler' is not sachar 'go about, trade' (unsure row 733), Claude 2026-12-14
+H147	H147	iddar 'threshing floor' (Aramaic) is not adar 'be glorious' (unsure row 739), Claude 2026-12-14
+
+# ---- From section 6 of family_review.txt (one family, one head).  Read by Claude and
+# agreed by Andrew, 2026-12-14.  A pair that Strong's derives from each other needs a
+# line for each word to part it.  A # before a line switches it off.
+H7651	H7651	sheva 'seven' is not shava 'swear' (section 6), Claude 2026-12-14
+H7650	H7650	shava 'swear' is not sheva 'seven' (section 6), Claude 2026-12-14
+H7620	H7651	shavua 'week' joins sheva 'seven' (section 6), Claude 2026-12-14
+H2142	H2142	zakhar 'remember' is not zakhar 'male' (section 6), Claude 2026-12-14
+H2145	H2145	zakhar 'male' is not zakhar 'remember' (section 6), Claude 2026-12-14
+H2138	H2145	zakhur 'males' joins zakhar 'male' (section 6), Claude 2026-12-14
+H6106	H6106	etsem 'bone' is not atsam 'be mighty' (section 6), Claude 2026-12-14
+H6105	H6105	atsam 'be mighty' is not etsem 'bone' (section 6), Claude 2026-12-14
+H5329	H5329	natsach 'oversee, chief musician' is not netsach 'for ever' (section 6), Claude 2026-12-14
+H5331	H5331	netsach 'for ever' is not natsach 'oversee' (section 6), Claude 2026-12-14
+H7023	H7023	qir 'wall' is not qur 'dig' (section 6), Claude 2026-12-14
+H6979	H6979	qur 'dig' is not qir 'wall' (section 6), Claude 2026-12-14
+H6980	H6980	qur 'web' is not qur 'dig' (section 6), Claude 2026-12-14
+H6982	H7136B	qorah 'beam' is not qur 'dig' (section 6); moved to H7136B with the extended numbers, Claude 2026-12-14
+H7925	H7925	shakham 'rise early' is not shekhem 'shoulder' (section 6), Claude 2026-12-14
+H7926	H7926	shekhem 'shoulder' is not shakham 'rise early' (section 6), Claude 2026-12-14
+H3835	H3835	lavan 'be white' heads the white family, apart from levenah 'brick' (section 6), Claude 2026-12-14
+H3843	H3843	levenah 'brick' is not lavan 'be white' (section 6), Claude 2026-12-14
+H4404	H3843	malben 'brickkiln' joins levenah 'brick' (section 6), Claude 2026-12-14
+H681	H681	etsel 'beside' is not atsal 'withhold' (section 6), Claude 2026-12-14
+H680	H680	atsal 'withhold' is not etsel 'beside' (section 6), Claude 2026-12-14
+H5275	H5275	na'al 'sandal' is not na'al 'bolt, lock' (section 6), Claude 2026-12-14
+H5274	H5274	na'al 'bolt, lock' is not na'al 'sandal' (section 6), Claude 2026-12-14
+H4515	H5275	min'al 'shoe' joins na'al 'sandal' (section 6), Claude 2026-12-14
+H4608	H5927	ma'aleh 'ascent' joins alah 'go up' (section 6), Claude 2026-12-14
+H7848	H7848	shittah 'acacia' is not shot 'whip' (section 6), Claude 2026-12-14
+H7752	H7752	shot 'whip' is not shut 'go about' (section 6), Claude 2026-12-14
+H5520	H5526	sokh and sukkah 'booth' join sakhakh 'cover' (section 6), Claude 2026-12-14
+H4707	H6822	mitspeh 'watchtower' joins tsafah 'watch' (section 6), Claude 2026-12-14
+H4793	H7323	merots 'race' joins ruts 'run' (section 6), Claude 2026-12-14
+H7955	H7952	shalah 'thing amiss' (Aramaic) joins shalah 'be negligent' (section 6), Claude 2026-12-14
+H1121	H1121	ben 'son' is not banah 'build' (section 6), Claude 2026-12-14	ben-apart
+H1755	H1755	dor 'generation' is not dur 'dwell' (section 6), Claude 2026-12-14	dor-apart
+H3618	H3618	kallah 'bride, daughter-in-law' is not kalal 'make perfect' (section 6), Claude 2026-12-14
+H6440	H6440	panim 'face' stands apart from panah 'turn' (section 6), Claude 2026-12-14	panim-apart
+H2534	H2534	chemah 'wrath' stands apart from yacham 'be hot, conceive' (section 6), Claude 2026-12-14
+H6399	H6399	pelach 'serve' (Aramaic) is not palach 'cleave' (section 6), Claude 2026-12-14
+H7791	H7791	shur 'wall' is not shur 'travel' (section 6), Claude 2026-12-14
+
+# ---- From the near misses (stopped chains, family_review.txt section 4) and six
+# cases found on the way.  Read by Claude and agreed by Andrew, 2026-12-14.
+# Each join names the head of the family the word goes to.
+H4150	H3259	mo'ed 'appointed time, meeting' joins ya'ad 'appoint, meet' (near misses), Claude 2026-12-14	moed-edah-with-yaad
+H5774	H5775	uf 'fly' joins of 'bird' (near misses), Claude 2026-12-14
+H4639	H6213	ma'aseh 'deed, work' joins asah 'do, make' (near misses), Claude 2026-12-14
+H4808	H7378	merivah 'strife' joins riv 'strive' (near misses), Claude 2026-12-14
+H4945	H8248	mashqeh 'cupbearer, drink' joins shaqah 'give to drink' (near misses), Claude 2026-12-14
+H4236	H2372	machazeh 'vision' joins chazah 'see, behold' (near misses), Claude 2026-12-14
+H1404	H1396	geveret 'mistress' joins gevir 'lord' (near misses), Claude 2026-12-14
+H6595	H6626	pat 'morsel' joins patat 'break in pieces' (near misses), Claude 2026-12-14
+H3682	H3680	kesut 'covering' joins kasah 'cover' (near misses), Claude 2026-12-14
+H8453	H3427	toshav 'sojourner' joins yashav 'dwell' (near misses), Claude 2026-12-14
+H5138	H2102	nazid 'pottage' joins zud 'boil' (near misses), Claude 2026-12-14
+H4820	H7411B	mirmah 'deceit' joins ramah 'deceive' (near misses); moved to H7411B with the extended numbers, Claude 2026-12-14
+H6510	H6499	parah 'cow' joins par 'bull' (near misses), Claude 2026-12-14
+H3207	H3205	yaldah 'girl' joins yeled 'child' (near misses), Claude 2026-12-14
+H7459	H7456	re'avon 'hunger' joins ra'ev 'be hungry' (near misses), Claude 2026-12-14
+H4411	H3885	malon 'lodging place' joins lun 'lodge' (near misses), Claude 2026-12-14
+H4870	H7686	mishgeh 'mistake' joins shagah 'go astray' (near misses), Claude 2026-12-14
+H4864	H5375	mas'et 'burden, portion, uprising' joins nasa 'lift, carry' (near misses), Claude 2026-12-14
+H1065	H1058	bekhi 'weeping' joins bakhah 'weep' (near misses), Claude 2026-12-14
+H4202	H2109	mazon 'food' joins zun 'feed' (near misses), Claude 2026-12-14
+H1711	H1709	dagah 'multiply like fish' joins dag 'fish' (near misses), Claude 2026-12-14
+H5794	H5810	az 'strong, fierce' joins azaz 'be strong' (near misses), Claude 2026-12-14
+H2422	H2421	chayeh 'lively' joins chayah 'live' (near misses), Claude 2026-12-14
+H4971	H8505	matkonet 'measure, proportion' joins takhan 'measure' (near misses), Claude 2026-12-14
+H7309	H7304	revachah 'relief' joins ravach 'be wide, relieved' (near misses), Claude 2026-12-14
+H2676	H2673	chatsot 'midnight' joins chatsah 'divide' (near misses), Claude 2026-12-14
+H5712	H3259	edah 'congregation' joins ya'ad 'appoint, meet' (near misses), Claude 2026-12-14	moed-edah-with-yaad
+H7628	H7617	shevi 'captivity' joins shavah 'take captive' (near misses), Claude 2026-12-14
+H1347	H1342	ga'on 'majesty, pride' joins ga'ah 'rise up, be exalted' (near misses), Claude 2026-12-14
+H8513	H3811	tela'ah 'hardship' joins la'ah 'be weary' (near misses), Claude 2026-12-14
+H3555	H3554	keviyah 'burn' joins kavah 'be scorched' (near misses), Claude 2026-12-14
+H1800	H1809	dal 'poor, low' joins dalal 'be brought low' (near misses), Claude 2026-12-14
+H3727	H3722	kapporet 'mercy seat' joins kafar 'cover, atone' (near misses), Claude 2026-12-14
+H3795	H3807	katit 'beaten (oil)' joins katat 'beat' (near misses), Claude 2026-12-14
+H4701	H6801	mitsnefet 'turban' joins tsanaf 'wrap' (near misses), Claude 2026-12-14
+H6731	H6692	tsits 'blossom, plate' joins tsuts 'blossom' (near misses), Claude 2026-12-14
+H2799	H2790	charoshet 'carving, working' joins charash 'engrave, plough' (near misses), Claude 2026-12-14
+H4299	H2901	matveh 'yarn' joins tavah 'spin' (near misses), Claude 2026-12-14
+H7117	H7096	qetsat 'end' joins qatsah 'cut off' (near misses), Claude 2026-12-14
+H3989	H644	ma'afeh 'baked thing' joins afah 'bake' (near misses), Claude 2026-12-14
+H7684	H7683	shegagah 'sin of ignorance' joins shagag 'go astray' (near misses), Claude 2026-12-14
+H125	H119	adamdam 'reddish' joins adam 'be red' (near misses), Claude 2026-12-14
+H3544	H3543	keheh 'dim' joins kahah 'grow dim' (near misses), Claude 2026-12-14
+H6261	H6256	itti 'timely, ready' joins et 'time' (near misses), Claude 2026-12-14
+H8397	H1101	tevel 'confusion' joins balal 'mix' (near misses), Claude 2026-12-14
+H3793	H3789	ketovet 'inscription, mark' joins katav 'write' (near misses), Claude 2026-12-14
+H628	H622	asafsuf 'rabble' joins asaf 'gather' (near misses), Claude 2026-12-14
+H8569	H5106	tenu'ah 'opposition' joins nu 'forbid, frustrate' (near misses), Claude 2026-12-14
+H4546	H5549	mesillah 'highway' joins salal 'cast up a way' (near misses), Claude 2026-12-14
+H7622	H7617	shevut 'captivity' joins shavah 'take captive' (near misses), Claude 2026-12-14
+H4064	H1738	madveh 'disease' joins davah 'be sick' (near misses), Claude 2026-12-14
+H7190	H7185	qeshi 'stubbornness' joins qashah 'be hard' (near misses), Claude 2026-12-14
+H3138	H3384	yoreh 'early rain' joins yarah 'throw, rain, teach' (near misses), Claude 2026-12-14
+H3996	H935	mavo 'entrance, going in' joins bo 'come, go in' (near misses), Claude 2026-12-14
+H1779	H1777	din 'judgment' joins din 'judge' (near misses), Claude 2026-12-14
+H1488	H1494	gez 'fleece, mowing' joins gazaz 'shear' (near misses), Claude 2026-12-14
+H2746	H2787	charchur 'burning fever' joins charar 'burn' (near misses), Claude 2026-12-14
+H7697	H7696	shigga'on 'madness' joins shaga 'be mad' (near misses), Claude 2026-12-14
+H4846	H4751	merorah 'bitter thing, gall' joins marar 'be bitter' (near misses), Claude 2026-12-14
+H8615	H6960	tiqvah 'hope' joins qavah 'wait, hope' (near misses), Claude 2026-12-14
+H4174	H3381	morad 'descent' joins yarad 'go down' (near misses), Claude 2026-12-14
+H4256	H2505	machaloqet 'division, course' joins chalaq 'divide' (near misses), Claude 2026-12-14
+H4747	H7119	meqerah 'cooling' joins qar 'cool' (near misses), Claude 2026-12-14
+H6128	H6127	aqalqal 'crooked' joins aqal 'bend, twist' (near misses), Claude 2026-12-14
+H4791	H7311	marom 'height' joins rum 'be high' (near misses), Claude 2026-12-14
+H8282	H8323	sarah 'princess' joins sar 'prince' (near misses), Claude 2026-12-14
+H1492	H1494	gazzah 'fleece' joins gazaz 'shear' (near misses), Claude 2026-12-14
+H8668	H3467	teshu'ah 'salvation, deliverance' joins yasha 'save' (near misses), Claude 2026-12-14
+H551	H539	omnam 'truly' joins omen 'faithfulness' (near misses), Claude 2026-12-14
+H4690	H6693	matsuq 'distress' joins tsuq 'press, oppress' (near misses), Claude 2026-12-14
+H8052	H8085	shemu'ah 'report, tidings' joins shama 'hear' (near misses), Claude 2026-12-14
+H2377	H2372	chazon 'vision' joins chazah 'see, behold' (near misses), Claude 2026-12-14
+H3148	H3498	yoter 'more, rest' joins yatar 'remain over' (near misses), Claude 2026-12-14
+H4307	H5201	mattara 'guard, target' joins natar 'keep, guard' (near misses), Claude 2026-12-14
+H1781	H1777	dayyan 'judge' joins din 'judge' (near misses), Claude 2026-12-14
+H3463	H3462	yashen 'asleep' joins yashen 'sleep' (near misses), Claude 2026-12-14
+H7015	H6969	qinah 'lament' joins qun 'chant a dirge' (near misses), Claude 2026-12-14
+H2384	H2372	chizzayon 'vision' joins chazah 'see, behold' (near misses), Claude 2026-12-14
+H706	H7251	arba'tayim 'fourfold' joins arba 'four' (near misses), Claude 2026-12-14
+H7871	H3427	shivah 'stay' joins yashav 'dwell' (near misses), Claude 2026-12-14
+H5379	H5375	nisse't 'gift, portion' joins nasa 'lift, carry' (near misses), Claude 2026-12-14
+H6038	H6031	anavah 'humility' joins anav 'humble' (near misses), Claude 2026-12-14
+H4734	H7049B	miqla'at 'carving' joins qala 'carve' (near misses); moved to H7049B with the extended numbers, Claude 2026-12-14
+H2435	H2351	chitson 'outer' joins chuts 'outside' (near misses), Claude 2026-12-14
+H4237	H2372	mechezah 'window, light' joins chazah 'see, behold' (near misses), Claude 2026-12-14
+H7869	H7867	sev 'old age' joins siv 'be grey' (near misses), Claude 2026-12-14
+H4656	H6426	mifletset 'horrid thing' joins palats 'shudder' (near misses), Claude 2026-12-14
+H4580	H5692	ma'og 'cake' joins ug 'bake' (near misses), Claude 2026-12-14
+H5386	H5383	neshi 'debt' joins nashah 'lend' (near misses), Claude 2026-12-14
+H4837	H7529	martsefet 'pavement' joins ratsaf 'pave' (near misses), Claude 2026-12-14
+H2378	H2372	chazot 'vision' joins chazah 'see, behold' (near misses), Claude 2026-12-14
+H4727	H3947	miqqach 'taking' joins laqach 'take' (near misses), Claude 2026-12-14
+H7314	H7311	rum 'height' (Aramaic) joins rum 'be high' (Aramaic) (near misses), Claude 2026-12-14
+H5313	H5312	nifqa 'expense' (Aramaic) joins nefaq 'go out' (Aramaic) (near misses), Claude 2026-12-14
+H1778	H1777	din 'judge' (Aramaic) joins din 'judge' (near misses), Claude 2026-12-14
+H6706	H6705	tsechiach 'bare, glaring' joins tsachach 'be dazzling white' (near misses), Claude 2026-12-14
+H3366	H3365	yeqar 'honour, preciousness' joins yaqar 'be precious' (near misses), Claude 2026-12-14
+H7701	H7703	shod 'destruction' joins shadad 'destroy' (near misses), Claude 2026-12-14
+H1161	H1204	bi'utim 'terrors' joins ba'at 'terrify' (near misses), Claude 2026-12-14
+H7036	H7034	qalon 'shame' joins qalah 'be lightly esteemed' (near misses), Claude 2026-12-14
+H7228	H7232	rav 'archer' joins ravav 'shoot' (near misses), Claude 2026-12-14
+H3338	H3335	yatsur 'what is formed, limb' joins yatsar 'form' (near misses), Claude 2026-12-14
+H4685	H6718	matsod 'net, snare' joins tsud 'hunt' (near misses), Claude 2026-12-14
+H2535	H2552	chammah 'heat, sun' joins cham 'hot' (near misses), Claude 2026-12-14
+H7209	H7200	re'i 'mirror' joins ra'ah 'see' (near misses), Claude 2026-12-14
+H3387	H3418	yaroq 'green thing' joins yereq 'green' (near misses), Claude 2026-12-14
+H4651	H5307	mappal 'what falls, refuse' joins nafal 'fall' (near misses), Claude 2026-12-14
+H1348	H1342	ge'ut 'majesty, pride' joins ga'ah 'rise up, be exalted' (near misses), Claude 2026-12-14
+H200	H191	ivvelet 'folly' joins evil 'fool' (near misses), Claude 2026-12-14
+H8409	H1624	tigrah 'blow, strife' joins garah 'stir up strife' (near misses), Claude 2026-12-14
+H7588	H7582	sha'on 'uproar' joins sha'ah 'crash, make a din' (near misses), Claude 2026-12-14
+H3053	H3051	yehav 'burden, lot' joins yahav 'give' (near misses), Claude 2026-12-14
+H6707	H6705	tsechichah 'parched land' joins tsachach 'be dazzling white' (near misses), Claude 2026-12-14
+H1534	H1556	galgal 'wheel' joins galal 'roll' (near misses), Claude 2026-12-14
+H4288	H2865	mechittah 'ruin, terror' joins chatat 'be shattered, dismayed' (near misses), Claude 2026-12-14
+H7332	H7329	razon 'leanness' joins razah 'grow lean' (near misses), Claude 2026-12-14
+H7389	H7326	resh 'poverty' joins rush 'be poor' (near misses), Claude 2026-12-14
+H5215	H5214	nir 'fallow ground' joins nir 'break up ground' (near misses), Claude 2026-12-14
+H7745	H7743	shuchah 'pit' joins shuach 'sink down' (near misses), Claude 2026-12-14
+H3504	H3498	yitron 'profit' joins yatar 'remain over' (near misses), Claude 2026-12-14
+H4002	H5042	mabbua 'spring' joins nava 'gush' (near misses), Claude 2026-12-14
+H4716	H4743	maq 'rottenness' joins maqaq 'rot, waste away' (near misses), Claude 2026-12-14
+H891	H887	be'ushim 'stinking grapes' joins ba'ash 'stink' (near misses), Claude 2026-12-14
+H3980	H398	ma'akholet 'fuel' joins akhal 'eat, consume' (near misses), Claude 2026-12-14
+H3350	H3344	yeqod 'burning' joins yaqad 'burn' (near misses), Claude 2026-12-14
+H4654	H5307	mappalah 'ruin' joins nafal 'fall' (near misses), Claude 2026-12-14
+H1771	H1709	dayyag 'fisherman' joins dag 'fish' (near misses), Claude 2026-12-14
+H4007	H5027	mabbat 'expectation' joins navat 'look' (near misses), Claude 2026-12-14
+H2380	H2372	chazut 'vision' joins chazah 'see, behold' (near misses), Claude 2026-12-14
+H7334	H7329	razi 'leanness' joins razah 'grow lean' (near misses), Claude 2026-12-14
+H889	H887	be'osh 'stench' joins ba'ash 'stink' (near misses), Claude 2026-12-14
+H3126	H3243	yoneq 'tender plant' joins yanaq 'suck' (near misses), Claude 2026-12-14
+H6710	H6705	tsachtsachot 'scorched places' joins tsachach 'be dazzling white' (near misses), Claude 2026-12-14
+H6495	H6491	peqach-qoach 'opening' joins paqach 'open' (near misses), Claude 2026-12-14
+H4594	H5844	ma'ateh 'mantle' joins atah 'wrap' (near misses), Claude 2026-12-14
+H4647	H5301	mappuach 'bellows' joins nafach 'blow' (near misses), Claude 2026-12-14
+H8595	H8591	ta'tua 'mockery' joins ta'a 'mock' (near misses), Claude 2026-12-14
+H2788	H2787	charerim 'parched places' joins charar 'burn' (near misses), Claude 2026-12-14
+H7728	H7725	shovev 'backsliding' joins shuv 'turn back' (near misses), Claude 2026-12-14
+H3628	H3607	keli 'prison' joins kala 'shut up, restrain' (near misses), Claude 2026-12-14
+H3010	H3009	yagev 'field' joins yagav 'plough' (near misses), Claude 2026-12-14
+H1628	H1481	gerut 'lodging place' joins gur 'sojourn' (near misses), Claude 2026-12-14
+H8606	H6426	tifletset 'terror' joins palats 'shudder' (near misses), Claude 2026-12-14
+H4661	H5310	mappets 'war club' joins nafats 'shatter' (near misses), Claude 2026-12-14
+H5206	H5079	nidah 'filthy thing' joins niddah 'impurity' (near misses), Claude 2026-12-14
+H6314	H6313	pugah 'respite' joins pug 'grow numb, cease' (near misses), Claude 2026-12-14
+H5501	H5500	sechi 'refuse' joins sachah 'scrape away' (near misses), Claude 2026-12-14
+H2014	H6313	hafugah 'ceasing' joins pug 'grow numb, cease' (near misses), Claude 2026-12-14
+H5792	H5791	avvatah 'wrong done' joins avat 'bend, pervert' (near misses), Claude 2026-12-14
+H872	H935	bi'ah 'entrance' joins bo 'come, go in' (near misses), Claude 2026-12-14
+H3242	H3243	yeniqah 'young shoot' joins yanaq 'suck' (near misses), Claude 2026-12-14
+H4562	H631	masoret 'bond' joins asar 'bind' (near misses), Claude 2026-12-14
+H2046	H5413	hittukh 'melting' joins natakh 'pour out, melt' (near misses), Claude 2026-12-14
+H4880	H7751	mashot 'oar' joins shut 'go about, row' (near misses), Claude 2026-12-14
+H3314	H3313	yif'ah 'brightness' joins yafa 'shine forth' (near misses), Claude 2026-12-14
+H7450	H7447	rasas 'moisten' joins rasis 'drop' (near misses), Claude 2026-12-14
+H6930	H6923	qadmon 'eastern' joins qedem 'east, front' (near misses), Claude 2026-12-14
+H1728	H1709	davvag 'fisherman' joins dag 'fish' (near misses), Claude 2026-12-14
+H2376	H2372	chezev 'vision' (Aramaic) joins chaza 'see' (Aramaic) (near misses), Claude 2026-12-14
+H2423	H2421	cheva 'beast' (Aramaic) joins chaya 'live' (Aramaic) (near misses), Claude 2026-12-14
+H7260	H7231	ravrav 'great' (Aramaic) joins rav 'great' (Aramaic) (near misses), Claude 2026-12-14
+H2379	H2372	chazot 'sight' (Aramaic) joins chaza 'see' (Aramaic) (near misses), Claude 2026-12-14
+H5894	H5782	ir 'watcher' (Aramaic) joins ur 'be awake' (near misses), Claude 2026-12-14
+H7261	H7231	ravrevan 'nobles' (Aramaic) joins rav 'great' (Aramaic) (near misses), Claude 2026-12-14
+H3288	H3286	ye'af 'weariness' joins ya'af 'be weary' (near misses), Claude 2026-12-14
+H4895	H7852	mastemah 'hostility' joins satam 'bear a grudge' (near misses), Claude 2026-12-14
+H3545	H3543	kehah 'healing, dimming' joins kahah 'grow dim' (near misses), Claude 2026-12-14
+H2253	H2247	chevyon 'hiding' joins chavah 'hide' (near misses), Claude 2026-12-14
+H4379	H3738	mikhreh 'pit' joins karah 'dig' (near misses), Claude 2026-12-14
+H5383	H5383	nashah 'lend' is not nashah 'forget' (near misses), Claude 2026-12-14
+H1000	H1000	betsah 'egg' is not buts 'fine linen' (near misses), Claude 2026-12-14
+H992	H992	botnim 'nuts' is not beten 'belly' (near misses), Claude 2026-12-14
+H951	H1241	boqer 'herdsman' joins baqar 'cattle' (near misses), Claude 2026-12-14
+H975	H975	bachan 'watchtower' is not bachan 'test' (near misses), Claude 2026-12-14
+H969	H975	bachin 'siege tower' joins bachan 'watchtower' (near misses), Claude 2026-12-14
+
+# ---- From the extended numbers (family_extended.tsv) and four large joins found
+# with them (bread, sword, friend, morning).  Read by Claude and agreed by Andrew,
+# 2026-12-14.  A number with a letter (H3384B) is one extended form of a Strong's
+# number: naming it here makes its uses a word of their own.
+H3384B	H3384B	yarah: B 'teach' (47) from A 'shoot, throw' (33) (extended numbers), Claude 2026-12-14
+H8451	H3384B	yarah: B 'teach' (47) from A 'shoot, throw' (33) (extended numbers), Claude 2026-12-14	torah-with-teach
+H3899	H3899	lechem 'bread' (298) from lacham 'fight' (171) (extended numbers), Claude 2026-12-14
+H3898B	H3899	lechem 'bread' (298) from lacham 'fight' (171) (extended numbers), Claude 2026-12-14
+H2719	H2719	cherev 'sword' (413) from charav 'be dry, waste' (extended numbers), Claude 2026-12-14
+H2717C	H2719	cherev 'sword' (413) from charav 'be dry, waste' (extended numbers), Claude 2026-12-14
+H2721	H2717	cherev 'sword' (413) from charav 'be dry, waste' (extended numbers), Claude 2026-12-14
+H7453	H7453	rea 'friend, neighbour' (188) from ra'ah 'shepherd' (extended numbers), Claude 2026-12-14
+H7462C	H7453	rea 'friend, neighbour' (188) from ra'ah 'shepherd' (extended numbers), Claude 2026-12-14
+H1242	H1242	boker 'morning' (214) from baqar 'inquire' (extended numbers), Claude 2026-12-14
+H6452B	H6452B	pesach 'Passover' (49) with pasach A 'pass over'; pasach B 'limp' (3) parted (extended numbers), Claude 2026-12-14
+H6455	H6452B	pesach 'Passover' (49) with pasach A 'pass over'; pasach B 'limp' (3) parted (extended numbers), Claude 2026-12-14
+H6453	H6452	pesach 'Passover' (49) with pasach A 'pass over'; pasach B 'limp' (3) parted (extended numbers), Claude 2026-12-14
+H3885B	H3885B	lun: B 'grumble' (15) from A 'lodge' (69) (extended numbers), Claude 2026-12-14
+H8519	H3885B	lun: B 'grumble' (15) from A 'lodge' (69) (extended numbers), Claude 2026-12-14
+H6887D	H6887D	tsarar: D 'be an adversary' (26) from B 'be in distress, besiege' (23) (extended numbers), Claude 2026-12-14
+H6887E	H6887D	tsarar: D 'be an adversary' (26) from B 'be in distress, besiege' (23) (extended numbers), Claude 2026-12-14
+H6862C	H6887D	tsarar: D 'be an adversary' (26) from B 'be in distress, besiege' (23) (extended numbers), Claude 2026-12-14
+H6869C	H6887D	tsarar: D 'be an adversary' (26) from B 'be in distress, besiege' (23) (extended numbers), Claude 2026-12-14
+H6696B	H6887D	tsarar: D 'be an adversary' (26) from B 'be in distress, besiege' (23) (extended numbers), Claude 2026-12-14
+H2790B	H2790B	charash: B 'be silent, deaf' (47) from A 'engrave, plough, devise' (27) (extended numbers), Claude 2026-12-14
+H2795	H2790B	charash: B 'be silent, deaf' (47) from A 'engrave, plough, devise' (27) (extended numbers), Claude 2026-12-14
+H2505B	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2509	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2511	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2512	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2514	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2519	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2513B	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H2506B	H2505B	chalaq: B 'be smooth, flatter' (9) from A 'divide' (56) (extended numbers), Claude 2026-12-14
+H1197B	H1198	ba'ar: B 'be brutish' (9) to ba'ar 'brutish' (extended numbers), Claude 2026-12-14
+H7411B	H7411B	ramah: B 'deceive' (8) from A 'shoot' (4) (extended numbers), Claude 2026-12-14
+H7423A	H7411B	ramah: B 'deceive' (8) from A 'shoot' (4) (extended numbers), Claude 2026-12-14
+H8649	H7411B	ramah: B 'deceive' (8) from A 'shoot' (4) (extended numbers), Claude 2026-12-14
+H1984A	H1984A	halal: A 'shine' (4) and C 'be mad, make a fool of' (10) from B 'praise' (122) (extended numbers), Claude 2026-12-14
+H1984C	H1984C	halal: A 'shine' (4) and C 'be mad, make a fool of' (10) from B 'praise' (122) (extended numbers), Claude 2026-12-14
+H1947	H1984C	halal: A 'shine' (4) and C 'be mad, make a fool of' (10) from B 'praise' (122) (extended numbers), Claude 2026-12-14
+H1948	H1984C	halal: A 'shine' (4) and C 'be mad, make a fool of' (10) from B 'praise' (122) (extended numbers), Claude 2026-12-14
+H6030C	H6030C	anah: C 'sing' (15) from B 'answer' (316) (extended numbers), Claude 2026-12-14
+H6030A	H6030C	anah: C 'sing' (15) from B 'answer' (316) (extended numbers), Claude 2026-12-14
+H6031A	H6031A	anah: A 'be busy' (2) from B 'afflict, humble' (80) (extended numbers), Claude 2026-12-14
+H6045	H6031A	anah: A 'be busy' (2) from B 'afflict, humble' (80) (extended numbers), Claude 2026-12-14
+H5674B	H5678	avar: B 'be furious' (7) to evrah 'wrath' (extended numbers), Claude 2026-12-14
+H6605B	H6605B	patach: B 'engrave' (9) from A 'open' (135) (extended numbers), Claude 2026-12-14
+H6603	H6605B	patach: B 'engrave' (9) from A 'open' (135) (extended numbers), Claude 2026-12-14
+H7489B	H7489B	ra'a: B 'break' (8) from A 'do evil' (99) (extended numbers), Claude 2026-12-14
+H3499B	H3499B	yeter: B 'cord' (6) from A 'rest, remainder' (96) (extended numbers), Claude 2026-12-14
+H4340	H3499B	yeter: B 'cord' (6) from A 'rest, remainder' (96) (extended numbers), Claude 2026-12-14
+H1481B	H1481B	gur: B 'stir up strife' (6) and C 'be afraid' (10) from A 'sojourn' (81) (extended numbers), Claude 2026-12-14
+H1481C	H1481C	gur: B 'stir up strife' (6) and C 'be afraid' (10) from A 'sojourn' (81) (extended numbers), Claude 2026-12-14
+H4032	H1481C	gur: B 'stir up strife' (6) and C 'be afraid' (10) from A 'sojourn' (81) (extended numbers), Claude 2026-12-14
+H441B	H441B	alluf: B 'chief' (60) from A 'close friend' (9) (extended numbers), Claude 2026-12-14
+H4853B	H4853B	massa: B 'oracle' (28) from A 'burden' (38) (extended numbers), Claude 2026-12-14
+H6743A	H6743A	tsalach: A 'rush upon' (10) from B 'prosper' (55) (extended numbers), Claude 2026-12-14
+H2490A	H2490A	chalal: A 'pierce' (7) from 'profane, begin' (extended numbers), Claude 2026-12-14
+H2491A	H2490A	chalal: A 'pierce' (7) from 'profane, begin' (extended numbers), Claude 2026-12-14
+H2485	H2485	chalal: A 'pierce' (7) from 'profane, begin' (extended numbers), Claude 2026-12-14
+H2490B	H2485	chalal: A 'pierce' (7) from 'profane, begin' (extended numbers), Claude 2026-12-14
+H8163A	H8181	sa'ir: A 'hairy' (2) to se'ar 'hair' (extended numbers), Claude 2026-12-14
+H7114A	H7114A	qatsar: A 'be short' (15) from B 'reap' (34) (extended numbers), Claude 2026-12-14
+H7116	H7114A	qatsar: A 'be short' (15) from B 'reap' (34) (extended numbers), Claude 2026-12-14
+H7115	H7114A	qatsar: A 'be short' (15) from B 'reap' (34) (extended numbers), Claude 2026-12-14
+H7105B	H7105B	qatsir: B 'boughs' (5) from A 'harvest' (49) (extended numbers), Claude 2026-12-14
+H5945B	H5945B	elyon: B 'Most High' (25) from A 'upper' (20) (extended numbers), Claude 2026-12-14
+H2502B	H2502B	chalats: B 'equipped, armed' (21) from A 'draw off, rescue' (23) (extended numbers), Claude 2026-12-14
+H5749A	H5749A	ud: A 'surround, restore' (4) from B 'testify, warn' (40) (extended numbers), Claude 2026-12-14
+H2764B	H2764B	cherem: B 'net' (9) from A 'devoted thing' (29) (extended numbers), Claude 2026-12-14
+H5035A	H5035A	nevel: A 'skin, jar' (11) from B 'lyre' (27) (extended numbers), Claude 2026-12-14
+H5402	H5402	nashaq: B 'be equipped' (3) and nesheq 'weapons' (10) from A 'kiss' (32) (extended numbers), Claude 2026-12-14
+H5401B	H5402	nashaq: B 'be equipped' (3) and nesheq 'weapons' (10) from A 'kiss' (32) (extended numbers), Claude 2026-12-14
+H3563B	H3563B	kos: B 'owl' (3) from A 'cup' (31) (extended numbers), Claude 2026-12-14
+H5518B	H5518B	sir: B 'thorn, hook' (5) from A 'pot' (29) (extended numbers), Claude 2026-12-14
+H6643B	H6643B	tsevi: B 'gazelle' (14) from A 'beauty, glory' (19) (extended numbers), Claude 2026-12-14
+H6646	H6643B	tsevi: B 'gazelle' (14) from A 'beauty, glory' (19) (extended numbers), Claude 2026-12-14
+H5592A	H5592A	saf: A 'basin' (7) from B 'threshold' (25) (extended numbers), Claude 2026-12-14
+H2563C	H2563C	chomer: C 'homer' the measure (13) from A 'clay' (15) (extended numbers), Claude 2026-12-14
+H2492A	H2492A	chalam: A 'be strong' (2) from B 'dream' (27) (extended numbers), Claude 2026-12-14
+H4541B	H4541B	massekhah: B 'covering' (2) from A 'molten image' (26) (extended numbers), Claude 2026-12-14
+H6601A	H6601A	patah: A 'make wide' (3) from B 'entice' (25) (extended numbers), Claude 2026-12-14
+H2254A	H2254A	chaval: A 'take in pledge' (12) and C 'be in labour' (3) from B 'ruin, act corruptly' (12) (extended numbers), Claude 2026-12-14
+H2258	H2254A	chaval: A 'take in pledge' (12) and C 'be in labour' (3) from B 'ruin, act corruptly' (12) (extended numbers), Claude 2026-12-14
+H2254C	H2254C	chaval: A 'take in pledge' (12) and C 'be in labour' (3) from B 'ruin, act corruptly' (12) (extended numbers), Claude 2026-12-14
+H2256B	H2254C	chaval: A 'take in pledge' (12) and C 'be in labour' (3) from B 'ruin, act corruptly' (12) (extended numbers), Claude 2026-12-14
+H7136B	H7136B	qarah: B 'lay beams' (5) from A 'happen, meet' (22) (extended numbers), Claude 2026-12-14
+H4746	H7136B	qarah: B 'lay beams' (5) from A 'happen, meet' (22) (extended numbers), Claude 2026-12-14
+H2470B	H2470B	chalah: B 'entreat' (16) from 'be weak, sick' (extended numbers), Claude 2026-12-14
+H3867B	H3867B	lavah: B 'lend, borrow' (14) from A 'join' (12) (extended numbers), Claude 2026-12-14
+H7287B	H7287B	radah: B 'scrape out' (4) from A 'rule' (22) (extended numbers), Claude 2026-12-14
+H5034B	H5034B	navel: B 'wither' (20) from A 'be foolish' (5) (extended numbers), Claude 2026-12-14
+H5258B	H5258B	nasakh: B 'install' (2) from A 'pour out' (23) (extended numbers), Claude 2026-12-14
+H2094A	H2094A	zahar: A 'shine' (1) from B 'warn' (21) (extended numbers), Claude 2026-12-14
+H2096	H2094A	zahar: A 'shine' (1) from B 'warn' (21) (extended numbers), Claude 2026-12-14
+H7049B	H7049B	qala: B 'carve' (3) from A 'sling' (4) (extended numbers), Claude 2026-12-14
+H7050B	H7050B	qala: B 'carve' (3) from A 'sling' (4) (extended numbers), Claude 2026-12-14
+H8138B	H8145	shanah: B 'repeat' (9) to sheni 'second, two' (extended numbers), Claude 2026-12-14
+H4686B	H4686B	matsud: B 'stronghold' (17) from A 'net' (4) (extended numbers), Claude 2026-12-14
+H4685D	H4686B	matsud: B 'stronghold' (17) from A 'net' (4) (extended numbers), Claude 2026-12-14
+H5953B	H5953B	alal: B 'glean' (5) from A 'deal with' (13) (extended numbers), Claude 2026-12-14
+H5955	H5953B	alal: B 'glean' (5) from A 'deal with' (13) (extended numbers), Claude 2026-12-14
+H7991C	H7991C	shalish: C 'officer' (17) from 'a third, a measure' (extended numbers), Claude 2026-12-14
+H2742D	H2742D	charuts: D 'gold' (6) from 'sharp, diligent' (extended numbers), Claude 2026-12-14
+H5362A	H5362A	naqaf: A 'strike off' (2) from B 'go round' (17) (extended numbers), Claude 2026-12-14
+H6720	H6720	tsayid: B 'provisions' (5) to tsedah 'provision' (extended numbers), Claude 2026-12-14
+H6718B	H6720	tsayid: B 'provisions' (5) to tsedah 'provision' (extended numbers), Claude 2026-12-14
+H3724B	H3724B	kofer: B 'pitch', C 'henna', D 'village' from A 'ransom' (13) (extended numbers), Claude 2026-12-14
+H3722B	H3724B	kofer: B 'pitch', C 'henna', D 'village' from A 'ransom' (13) (extended numbers), Claude 2026-12-14
+H3724C	H3724C	kofer: B 'pitch', C 'henna', D 'village' from A 'ransom' (13) (extended numbers), Claude 2026-12-14
+H3724D	H3724D	kofer: B 'pitch', C 'henna', D 'village' from A 'ransom' (13) (extended numbers), Claude 2026-12-14
+H6087B	H6087B	atsav: B 'fashion' (2) from A 'grieve' (15) (extended numbers), Claude 2026-12-14
+H7641A	H7641A	shibbolet: A 'flood' (2) from B 'ear of grain' (15) (extended numbers), Claude 2026-12-14
+H5392	H5392	nashakh: B 'lend at interest' (4) and neshekh 'interest' (12) from A 'bite' (12) (extended numbers), Claude 2026-12-14
+H5391B	H5392	nashakh: B 'lend at interest' (4) and neshekh 'interest' (12) from A 'bite' (12) (extended numbers), Claude 2026-12-14
+H7997A	H7997A	shalal: A 'pull out' (2) from B 'plunder' (14) (extended numbers), Claude 2026-12-14
+H6016B	H6016B	omer: B 'omer' the measure (6) from A 'sheaf' (8) (extended numbers), Claude 2026-12-14
+H6286B	H6288	pa'ar: B 'go over the boughs' (1) to pe'orah 'bough' (extended numbers), Claude 2026-12-14
+H7602B	H7602B	sha'af: B 'trample, crush' (6) from A 'pant' (8) (extended numbers), Claude 2026-12-14
+H7280B	H7280B	raga: B 'rest' (6) from A 'stir up' (6) (extended numbers), Claude 2026-12-14
+H4771	H7280B	raga: B 'rest' (6) from A 'stir up' (6) (extended numbers), Claude 2026-12-14
+H3713B	H3713B	kefor: B 'frost' (3) from A 'bowl' (9) (extended numbers), Claude 2026-12-14
+H6960B	H6960B	qavah: B 'gather' (3) from A 'wait, hope' (46) (extended numbers), Claude 2026-12-14
+H4723C	H6960B	qavah: B 'gather' (3) from A 'wait, hope' (46) (extended numbers), Claude 2026-12-14
+H8615A	H8615A	qavah: B 'gather' (3) from A 'wait, hope' (46) (extended numbers), Claude 2026-12-14
+H6735A	H6735A	tsir: A 'envoy' (6) and C 'pangs' (5) from 'hinge' (extended numbers), Claude 2026-12-14
+H6735C	H6735C	tsir: A 'envoy' (6) and C 'pangs' (5) from 'hinge' (extended numbers), Claude 2026-12-14
+H5327B	H5327B	natsah: B 'be ruined' (3) from A 'struggle' (8) (extended numbers), Claude 2026-12-14
+H5737A	H5737A	adar: A 'help' (2) and B 'be hoed' (2) from C 'be missing' (7) (extended numbers), Claude 2026-12-14
+H5737B	H5737B	adar: A 'help' (2) and B 'be hoed' (2) from C 'be missing' (7) (extended numbers), Claude 2026-12-14
+H6154B	H6154B	erev: B 'woof' (9) from A 'mixed people' (2) (extended numbers), Claude 2026-12-14
+H7623A	H7623A	shavach: A 'still, calm' (3) from B 'praise' (8) (extended numbers), Claude 2026-12-14
+H8585B	H8585B	te'alah: B 'healing' (2) from A 'channel' (9) (extended numbers), Claude 2026-12-14
+H5710A	H5710A	adah: A 'pass by' (2) from B 'adorn' (8) (extended numbers), Claude 2026-12-14
+H6049A	H6051	anan: A 'bring cloud' (1) to anan 'cloud' (extended numbers), Claude 2026-12-14
+H6872B	H6872B	tseror: B 'pebble' (2) from A 'bundle' (7) (extended numbers), Claude 2026-12-14
+H8173A	H8173A	sha'a: A 'smear, blind' (3) from B 'delight' (6) (extended numbers), Claude 2026-12-14
+H1803B	H1809	dallah: B 'the poor' (6) to dal 'poor' (extended numbers), Claude 2026-12-14
+H2151A	H2151A	zalal: A 'shake' (2) from B 'be a glutton' (6) (extended numbers), Claude 2026-12-14
+H5425A	H5425A	natar: A 'leap' (3) from B 'set free' (5) (extended numbers), Claude 2026-12-14
+H7531B	H7531B	ritspah: B 'live coal' (1) from A 'pavement' (7) (extended numbers), Claude 2026-12-14
+H7663A	H7663A	savar: A 'examine' (2) from B 'wait, hope' (6) (extended numbers), Claude 2026-12-14
+H8175A	H8175A	sa'ar: A 'shudder' (3) from B 'storm' (4) (extended numbers), Claude 2026-12-14
+H8178A	H8175A	sa'ar: A 'shudder' (3) from B 'storm' (4) (extended numbers), Claude 2026-12-14
+H2131B	H2131B	ziqah: B 'fetters' (4) from A 'firebrands' (3) (extended numbers), Claude 2026-12-14
+H246	H2131B	ziqah: B 'fetters' (4) from A 'firebrands' (3) (extended numbers), Claude 2026-12-14
+H8602A	H8602A	tafel: A 'tasteless' (2) from B 'whitewash' (5) (extended numbers), Claude 2026-12-14
+H5102B	H5102B	nahar: B 'be radiant' (2) from A 'stream' (4) (extended numbers), Claude 2026-12-14
+H5257B	H5257B	nesikh: B 'prince' (4) from A 'drink offering' (2) (extended numbers), Claude 2026-12-14
+H3823B	H3834	lavav: B 'make cakes' (2) to levivah 'cake' (extended numbers), Claude 2026-12-14
+H5322B	H5322B	nets: B 'hawk' (3) from A 'blossom' (1) (extended numbers), Claude 2026-12-14
+H5483A	H5483A	sus: A 'swallow' (2) from 'horse' (extended numbers), Claude 2026-12-14
+H2775B	H2775B	cheres: B 'itch' (1) from A 'sun' (2) (extended numbers), Claude 2026-12-14
+H6014B	H6014B	amar: B 'treat as a slave' (2) from A 'bind sheaves' (1) (extended numbers), Claude 2026-12-14
+H6632B	H6632B	tsav: B 'great lizard' (1) from A 'covered wagon' (2) (extended numbers), Claude 2026-12-14
+H6105B	H6105B	atsam: B 'shut the eyes' (2) from A 'be mighty' (18) (extended numbers), Claude 2026-12-14
+H5274B	H5275	na'al: B 'shoe' (2) to na'al 'sandal' (extended numbers), Claude 2026-12-14
+H3835B	H3843	lavan: B 'make bricks' (3) to levenah 'brick' (extended numbers), Claude 2026-12-14
+H2763B	H2763B	charam: B 'slit-nosed' (1) from A 'devote to destruction' (51) (extended numbers), Claude 2026-12-14
+H1254B	H1277	bara: B 'fatten oneself' (2) from A 'create' (53) (extended numbers); moved to H1277 with the large families, Claude 2026-12-14
+H1238A	H1238A	baqaq: A 'luxuriant' (1) from B 'lay waste' (8) (extended numbers), Claude 2026-12-14
+
+# ---- From the large families, read member by member (every family with two or
+# more members of three or more uses).  Read by Claude and agreed by Andrew,
+# 2026-12-14.  These are words that Strong's links to a family they do not
+# belong with for this work.
+H7979	H7979	shulchan 'table' (71) from shalach 'send' (large families), Claude 2026-12-14
+H8141	H8141	shanah 'year' (877) from shanah 'change, repeat' (large families), Claude 2026-12-14
+H4932	H8145	shanah 'year' (877) from shanah 'change, repeat' (large families), Claude 2026-12-14
+H520	H520	ammah 'cubit' (247) from em 'mother' (large families), Claude 2026-12-14
+H1320	H1320	basar 'flesh' (270) from basar 'bring news' (large families), Claude 2026-12-14
+H899B	H899B	beged 'garment' (215) from bagad 'deal treacherously' (large families), Claude 2026-12-14
+H120	H120	adam 'man' (551) from adam 'be red' (large families), Claude 2026-12-14	adam-apart
+H4399	H4399	melakhah 'work' (167) from mal'akh 'messenger, angel' (214) (large families), Claude 2026-12-14	melakhah-apart
+H1290	H1290	berekh 'knee' (25) and berekhah 'pool' (17) from barakh 'bless' (large families), Claude 2026-12-14
+H1295	H1295	berekh 'knee' (25) and berekhah 'pool' (17) from barakh 'bless' (large families), Claude 2026-12-14
+H2595	H2595	chanit 'spear' (47) from chanah 'encamp' (large families), Claude 2026-12-14
+H7070	H7070	qaneh 'reed, stalk' (62) from qanah 'buy' (large families), Claude 2026-12-14
+H3701	H3701	kesef 'silver, money' (403) from kasaf 'long for' (6) (large families), Claude 2026-12-14	kesef-apart
+H7219	H7219	rosh 'gall, poison' (12) from rosh 'head' (large families), Claude 2026-12-14
+H8068	H8068	shamir 'thorns, flint' (11) and shemer 'lees' (5) from shamar 'keep' (large families), Claude 2026-12-14
+H8105	H8105	shamir 'thorns, flint' (11) and shemer 'lees' (5) from shamar 'keep' (large families), Claude 2026-12-14
+H5048	H5048	neged 'in front of' (151) and nagid 'leader' (45) from nagad 'tell' (large families), Claude 2026-12-14	neged-nagid-apart
+H5057	H5057	neged 'in front of' (151) and nagid 'leader' (45) from nagad 'tell' (large families), Claude 2026-12-14	neged-nagid-apart
+H7130	H7130	qerev 'midst, inward part' (227) from qarav 'draw near' (large families), Claude 2026-12-14	qerev-apart
+H2320	H2320	chodesh 'month, new moon' (285) from chadash 'new' (large families), Claude 2026-12-14	chodesh-apart
+H697	H697	arbeh 'locust' (24) from rabah 'multiply' (large families), Claude 2026-12-14
+H4599	H4599	ma'yan 'spring' (23) from ayin 'eye' (large families), Claude 2026-12-14
+H5869B	H4599	ma'yan 'spring' (23) from ayin 'eye' (large families), Claude 2026-12-14
+H5869M	H4599	ma'yan 'spring' (23) from ayin 'eye' (large families), Claude 2026-12-14
+H6442	H6442	penimi 'inner' (32) and penimah 'within' (13) from panim 'face' (large families), Claude 2026-12-14
+H6441	H6442	penimi 'inner' (32) and penimah 'within' (13) from panim 'face' (large families), Claude 2026-12-14
+H3516	H3516	kaved 'liver' (14) from kavod 'glory, heavy' (large families), Claude 2026-12-14
+H2206	H2206	zaqan 'beard' (19) from zaqen 'old, elder' (large families), Claude 2026-12-14
+H2624	H2624	chasidah 'stork' (6) from chesed (large families), Claude 2026-12-14
+H7603	H7603	se'or 'leaven' (5) from sha'ar 'remain' (large families), Claude 2026-12-14
+H7804	H7804	shezav 'deliver' (Aramaic, 9) from azav 'forsake' (large families), Claude 2026-12-14
+H424	H424	elah, elon, allon 'terebinth, oak' (34) and ayil 'pillar' (22) from ayil 'ram' (large families), Claude 2026-12-14
+H436	H424	elah, elon, allon 'terebinth, oak' (34) and ayil 'pillar' (22) from ayil 'ram' (large families), Claude 2026-12-14
+H437	H424	elah, elon, allon 'terebinth, oak' (34) and ayil 'pillar' (22) from ayil 'ram' (large families), Claude 2026-12-14
+H352D	H424	elah, elon, allon 'terebinth, oak' (34) and ayil 'pillar' (22) from ayil 'ram' (large families), Claude 2026-12-14
+H352B	H352B	elah, elon, allon 'terebinth, oak' (34) and ayil 'pillar' (22) from ayil 'ram' (large families), Claude 2026-12-14
+H4828	H7453	merea, re'eh 'friend' and re'ut 'companion' to rea 'friend' (large families), Claude 2026-12-14
+H7468	H7453	merea, re'eh 'friend' and re'ut 'companion' to rea 'friend' (large families), Claude 2026-12-14
+H7463	H7453	merea, re'eh 'friend' and re'ut 'companion' to rea 'friend' (large families), Claude 2026-12-14
+H3715	H3715	kefir 'young lion' (32) and kefor 'bowl' (9) from kafar 'atone' (large families), Claude 2026-12-14
+H3713	H3713	kefir 'young lion' (32) and kefor 'bowl' (9) from kafar 'atone' (large families), Claude 2026-12-14
+H4054	H4054	migrash 'pasture land' (119) from garash 'drive out' (large families), Claude 2026-12-14	migrash-apart
+H6158	H6158	orev 'raven' (10) from erev 'evening' (large families), Claude 2026-12-14
+H5094	H5102B	nehir 'light' (Aramaic, 3) to nahar 'be radiant' (large families), Claude 2026-12-14
+H2779	H2779	choref 'winter' (7) from charaf 'reproach' (large families), Claude 2026-12-14
+H5923	H5923	ol 'yoke' (40) from alal 'deal with' (large families), Claude 2026-12-14
+H1280	H1280	beriach 'bar' (40) from barach 'flee' (large families), Claude 2026-12-14
+H4147	H631	moser 'bond' (11) to asar 'bind' (large families), Claude 2026-12-14
+H5475	H5475	sod 'council, secret' (21) from yasad 'found' (large families), Claude 2026-12-14
+H2344	H2344	chol 'sand' (23) from chul 'writhe, dance' (large families), Claude 2026-12-14
+H861	H861	attun 'furnace' (Aramaic, 10) from esh 'fire' (large families), Claude 2026-12-14
+H2256	H2256	chevel 'cord, region' (53) from chaval 'ruin' (large families), Claude 2026-12-14
+H2259	H2256	chevel 'cord, region' (53) from chaval 'ruin' (large families), Claude 2026-12-14
+H8458	H2256	chevel 'cord, region' (53) from chaval 'ruin' (large families), Claude 2026-12-14
+H5038	H5034B	nevelah 'corpse' (48) to navel 'wither, fall' (large families), Claude 2026-12-14
+H7086	H7086	qe'arah 'dish' (17) from qara 'tear' (large families), Claude 2026-12-14
+H4753	H4753	mor 'myrrh' (12) from mar 'bitter' (large families), Claude 2026-12-14
+H1277	H1277	bari 'fat' (13) from bara 'create' (large families), Claude 2026-12-14
+H7110B	H7110B	qetsef 'twig' (1) from qetsef 'wrath' (large families), Claude 2026-12-14
+H2942	H2942	te'em 'decree' (Aramaic, 28) from ta'am 'taste' (large families), Claude 2026-12-14
+H3465	H3465	yashan 'old' (7) from yashen 'sleep' (large families), Claude 2026-12-14
+H699	H699	arubbah 'window, lattice' (9) from arav 'lie in wait' (large families), Claude 2026-12-14
+H3828	H3828	levonah 'frankincense' (21) from lavan 'white' (large families), Claude 2026-12-14
+H913	H913	bedil 'tin' (6) from badal 'separate' (large families), Claude 2026-12-14
+H2239	H2239	zeret 'span' (7) from zarah 'scatter' (large families), Claude 2026-12-14
+H5739	H5739	eder 'flock' (38) from adar 'be missing' (large families), Claude 2026-12-14
+H5347	H5347	neqevah 'female' (22) from naqav 'pierce, designate' (large families), Claude 2026-12-14
+H4419	H4419	mallach 'sailor' (4) from melach 'salt' (large families), Claude 2026-12-14
+H155	H155	adderet 'mantle' (12) from addir 'majestic' (large families), Claude 2026-12-14
+H5175	H5175	nachash 'serpent' (31) from nachash 'practise divination' (large families), Claude 2026-12-14
+H1655	H1655	geshem 'body' (Aramaic, 5) from geshem 'rain' (large families), Claude 2026-12-14
+H6260	H6260	attud 'he-goat' (29) from atid 'ready' (large families), Claude 2026-12-14
+H3599	H3599	kis 'bag, purse' (5) from kos 'cup' (large families), Claude 2026-12-14
+H3619	H3619	keluv 'basket, cage' (3) from kelev 'dog' (large families), Claude 2026-12-14
+H3595	H3595	kiyyor 'basin, laver' (23) from kur 'furnace' (large families), Claude 2026-12-14
+H5709	H5710A	ada 'pass away' (Aramaic, 9) to adah 'pass by' (large families), Claude 2026-12-14
+H7140	H7140	qerach 'ice, frost' (7) from qarach 'make bald' (large families), Claude 2026-12-14
+H8247	H8247	shaqed 'almond' (4) from shaqad 'watch' (large families), Claude 2026-12-14
+H8246	H8247	shaqed 'almond' (4) from shaqad 'watch' (large families), Claude 2026-12-14
+H6893	H6893	qa'at 'pelican' (5) from qo 'vomit' (large families), Claude 2026-12-14
+H7720	H7720	saharon 'crescent ornament' (3) from sohar 'prison' (large families), Claude 2026-12-14
+H2443	H2443	chakkah 'fish hook' (3) from chakah 'wait' (large families), Claude 2026-12-14
+H182	H182	odot 'because of' (11) from ud 'firebrand' (large families), Claude 2026-12-14
+
+# ---- Choices that can be switched on or off (see family_switches.tsv).  A line
+# with a fourth column belongs to the switch named there and counts only while
+# that switch is on.  Lines above carry switches too; these are the ones that
+# exist only as a choice to try.  Added 2026-12-15.
+H376	H376	ish 'man' and isha 'woman' apart from enosh 'mortal man' (Andrew's open decision)	ish-isha-apart

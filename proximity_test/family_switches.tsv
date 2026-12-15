@@ -1,0 +1,34 @@
+# Switches for the word families.  One line each:
+#   name<TAB>on or off<TAB>what it does
+# A switch governs the lines of family_overrides.tsv that name it in their
+# fourth column.  ON: those lines count.  OFF: they are passed over.
+# Change on to off (or off to on) here, then run family_check.py and
+# word_repeat_experiment.py.  To see what a switch would move WITHOUT changing
+# anything, run:  family_impact.py NAME      (family_impact.py --list shows them all)
+# This file is hand-kept, like family_overrides.tsv.  Keep it in git.
+#
+# ---- Andrew's open decisions ----
+ish-isha-apart	off	ON: ish 'man' and isha 'woman' are a family apart from enosh 'mortal man'.  OFF: all three are one family.
+torah-with-teach	on	ON: torah is counted with yarah 'teach'.  OFF: torah stands alone.
+qerev-apart	on	ON: qerev 'midst' is apart from qarav 'draw near'.  OFF: one family.
+chodesh-apart	on	ON: chodesh 'month' is apart from chadash 'new'.  OFF: one family.
+#
+# ---- true derivations that were parted for the map ----
+adam-apart	on	ON: adam 'man' is apart from adam 'be red'.  OFF: one family.
+adamah-apart	on	ON: adamah 'ground' is apart from adam 'be red'.  OFF: one family.
+panim-apart	on	ON: panim 'face' is apart from panah 'turn'.  OFF: one family.
+ben-apart	on	ON: ben 'son' is apart from banah 'build'.  OFF: one family.
+dor-apart	on	ON: dor 'generation' is apart from dur 'dwell'.  OFF: one family.
+evrah-apart	on	ON: evrah 'wrath' is apart from avar 'pass over'.  OFF: one family.
+sheol-apart	on	ON: sheol is apart from sha'al 'ask'.  OFF: one family.
+parur-apart	on	ON: parur (Joel 2:6) stands alone.  OFF: counted with pa'ar 'beautify, glory'.
+kesef-apart	on	ON: kesef 'silver' is apart from kasaf 'long for'.  OFF: one family.
+melakhah-apart	on	ON: melakhah 'work' is apart from mal'akh 'messenger'.  OFF: one family.
+neged-nagid-apart	on	ON: neged 'in front of' and nagid 'leader' are each apart from nagad 'tell'.  OFF: one family.
+migrash-apart	on	ON: migrash 'pasture land' is apart from garash 'drive out'.  OFF: one family.
+moed-edah-with-yaad	on	ON: mo'ed 'appointed time' and edah 'congregation' are counted with ya'ad 'appoint'.  OFF: each stands alone.
+#
+# ---- cuts from the first 107 that Andrew undid on 2026-12-15 ----
+cut-14-aramaic-amar	off	ON: Aramaic amar 'say' is apart from Hebrew amar 'say'.  OFF: one family.
+cut-67-afar-dust	off	ON: afar 'throw dust' is cut from afar 'dust' (no visible effect).  OFF: one family.
+cut-91-shever-ruin	off	ON: shever 'breaking, ruin' is apart from shavar 'break'.  OFF: one family.
