@@ -4,11 +4,11 @@ word_repeat_experiment.py  -  a one-off trial of repetition and proximity
 measures on the Hebrew text of single Old Testament books.
 
 This is an experiment, kept apart from Word Atlas proper (in the
-proximity_test folder), in the same way grid_eval_test was.  It reads
+word_map folder), in the same way grid_eval_test was.  It reads
 lxx.db (the TAHOT Hebrew Old Testament that build_tahot.py imported),
 never writes to it, and does three things:
 
-  1. Builds proximity_test.db: one row for every Hebrew word of the Old
+  1. Builds words.db: one row for every Hebrew word of the Old
      Testament, in Hebrew word order, with its running number.  Every
      figure in the report can be checked against this one table.
 
@@ -25,9 +25,9 @@ never writes to it, and does three things:
      Testament where the two word families stand within the window of
      each other, closest first.
 
-Usage (run from the proximity_test folder, with the Word Atlas venv):
+Usage (run from the word_map folder, with the Word Atlas venv):
 
-    cd ~/projects/word_atlas/proximity_test
+    cd ~/projects/word_atlas/word_map
     ../venv/bin/python word_repeat_experiment.py --books Rut Jol --pair H1350:H4191
 
 Book codes are the TAHOT ones: Gen Exo Lev Num Deu Jos Jdg Rut 1Sa 2Sa
@@ -122,7 +122,7 @@ def load_families(src):
 
 
 def build_word_table(lxx_path, out_path):
-    """Write proximity_test.db: one row per root element of every Hebrew word.
+    """Write words.db: one row per root element of every Hebrew word.
 
     word_no counts every Hebrew word of the Old Testament from 1 in the
     order the books stand in lxx.db, function words included, so the
@@ -472,7 +472,7 @@ def pair_report(db, lex, root_a, root_b, window, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--lxx", default=os.path.join(PROJECT, "lxx.db"), help="lxx.db with the TAHOT text")
-    ap.add_argument("--db", default=os.path.join(HERE, "proximity_test.db"), help="word table to write")
+    ap.add_argument("--db", default=os.path.join(HERE, "words.db"), help="word table to write")
     ap.add_argument("--out", default=os.path.join(HERE, "word_repeat_report.txt"), help="report file")
     ap.add_argument("--books", nargs="+", default=["Rut", "Jol"], help="TAHOT book codes")
     ap.add_argument("--window", type=int, default=10, help="words apart that still count as close")
@@ -490,7 +490,7 @@ def main():
            f"Hebrew text: TAHOT from {os.path.basename(args.lxx)}",
            f"{n_words} Hebrew words; {len(words)} content words; window {args.window} words",
            f"word families from {FAMILY_SOURCE}",
-           "Every figure can be checked in proximity_test.db, table words."]
+           "Every figure can be checked in words.db, table words."]
     for code in args.books:
         if code not in BOOK_NAME:
             print(f"unknown book code {code}")

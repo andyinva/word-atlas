@@ -115,7 +115,7 @@ H116	H116	0	H116					57	אֱדַיִן	now, that time, then.
 H117	H142	1	H117 > H142	from	yes	0.18		27	אַדִּיר	excellent, famous, gallant, glorious, goodly, lordly, mighty
 H118	H118	0	H118				name	1	אֲדַלְיָא	Adalia.
 H119	H119	0	H119					10	אָדַם	be (dyed, made) red (ruddy).
-H120	H119	1	H120 > H119	from	yes	0.16		551	אָדָם	[idiom] another, [phrase] hypocrite, [phrase] common sort, [
+H120	H120	0	H120	from	yes		override	551	אָדָם	[idiom] another, [phrase] hypocrite, [phrase] common sort, [
 H121	H121	0	H121	the same as	yes		name	12	אָדָם	Adam.
 H122	H119	1	H122 > H119	from	yes	1.00		9	אָדֹם	red, ruddy.
 H123	H123	0	H123	from	yes		name	100	אֱדֹם	Edom, Edomites, Idumea.
@@ -150,7 +150,7 @@ H151	H151	0	H151	contracted for	near		near letters, name	2	אֲדֹרָם	Adoram
 H152	H152	0	H152				name	3	אֲדְרַמֶּלֶךְ	Adrammelech.
 H153	H2220	2	H153 > H1872 > H2220	variation for	aramaic	1.00		1	אֶדְרָע	force.
 H154	H154	0	H154				name	8	אֶדְרֶעִי	Edrei.
-H155	H142	2	H155 > H117 > H142	feminine of	yes	0.00		12	אַדֶּרֶת	garment, glory, goodly, mantle, robe.
+H155	H155	0	H155	feminine of	yes		override	12	אַדֶּרֶת	garment, glory, goodly, mantle, robe.
 H157	H157	0	H157					211	אָהַב	(be-) love(-d, -ly, -r), like, friend.
 H158	H157	1	H158 > H157	from	yes	0.48		2	אַהַב	love(-r).
 H159	H159	0	H159					1	אֹהַב	love.
@@ -176,7 +176,7 @@ H178	H178	0	H178	the same as	yes			17	אוֹב	bottle, familiar spirit.
 H179	H179	0	H179	from	yes		hedged, name	1	אוֹבִיל	Obil.
 H180	H180	0	H180	from	yes			3	אוּבָל	river.
 H181	H181	0	H181					3	אוּד	(fire-) brand.
-H182	H181	1	H182 > H181	the same as	yes	0.17		11	אוֹדוֹת	(be-) cause, concerning, sake.
+H182	H182	0	H182	the same as	yes		override	11	אוֹדוֹת	(be-) cause, concerning, sake.
 H183	H183	0	H183					26	אָוָה	covet, (greatly) desire, be desirous, long, lust (after).
 H184	H184	0	H184					1	אָוָה	point out.
 H185	H183	1	H185 > H183	from	yes	0.59		7	אַוָּה	desire, lust after, pleasure.
@@ -346,7 +346,9 @@ H348	H348	0	H348	from	yes		name	22	אִיזֶבֶל	Jezebel.
 H349	H335	1	H349 > H335	prolonged from	yes	1.00		82	אֵיךְ	how, what.
 H350	H350	0	H350	from	yes		name	3	אִי־כָבוֹד	I-chabod.
 H351	H335	2	H351 > H349 > H335	variation for	yes	1.00	hedged	1	אֵיכֹה	where.
-H352	H193	1	H352 > H193	the same as	yes	0.26		187	אַיִל	mighty (man), lintel, oak, post, ram, tree.
+H352	H193	1	H352 > H193	the same as	yes	0.26		161	אַיִל	mighty (man), lintel, oak, post, ram, tree.
+H352B	H352B	0	H352B				override	22	אַ֫יִל	pillars
+H352D	H424	1	H352D > H424			0.54	override	4	אַ֫יִל	the oaks
 H353	H193	2	H353 > H352 > H193	variation of	yes	1.00		1	אֱיָל	strength.
 H354	H354	0	H354	form of	yes			11	אַיָּל	hart.
 H355	H354	1	H355 > H354	feminine of	yes	0.27		11	אַיָּלָה	hind.
@@ -382,7 +384,7 @@ H387	H387	0	H387	the same as	yes		name	8	אֵיתָן	Ethan.
 H388	H388	0	H388	plural of	yes			1	אֵיתָנִים	Ethanim.
 H389	H389	0	H389					161	אַךְ	also, in any wise, at least, but, certainly, even, howbeit, 
 H390	H390	0	H390				name	1	אַכַּד	Accad.
-H391	H3576	1	H391 > H3576	from	yes	0.50		2	אַכְזָב	liar, lie.
+H391	H3576	1	H391 > H3576	from	yes	0.51		2	אַכְזָב	liar, lie.
 H392	H392	0	H392	from	yes		name	4	אַכְזִיב	Achzib.
 H393	H393	0	H393					4	אַכְזָר	cruel, fierce.
 H394	H393	1	H394 > H393	from	yes	0.42		8	אַכְזָרִי	cruel (one).
@@ -414,10 +416,10 @@ H420	H420	0	H420				name	2	אֶלְדָּעָה	Eldaah.
 H421	H421	0	H421	identical with	yes		override	1	אָלָה	lament.
 H422	H422	0	H422					7	אָלָה	adjure, curse, swear.
 H423	H422	1	H423 > H422	from	yes	0.49		35	אָלָה	curse, cursing, execration, oath, swearing.
-H424	H193	2	H424 > H352 > H193	feminine of	yes	0.00		13	אֵלָה	elm, oak, teil-tree.
+H424	H424	0	H424	feminine of	yes		override	13	אֵלָה	elm, oak, teil-tree.
 H425	H425	0	H425	the same as	yes		name	16	אֵלָה	Elah.
 H426	H410	2	H426 > H433 > H410	corresponding to	aramaic	1.00		95	אֱלָהּ	God, god.
-H427	H193	3	H427 > H424 > H352 > H193	variation of	yes	0.00		1	אַלָּה	oak.
+H427	H424	1	H427 > H424	variation of	yes	1.00		1	אַלָּה	oak.
 H428	H411	1	H428 > H411	prolonged from	yes	1.00		746	אֵלֶּה	an-(the) other; one sort, so, some, such, them, these (same)
 H429	H411	2	H429 > H428 > H411	corresponding to	aramaic	1.00		1	אֵלֶּה	these.
 H430	H410	2	H430 > H433 > H410	plural of	yes	0.29		2603	אֱלֹהִים	angels, [idiom] exceeding, God (gods) (-dess, -ly), [idiom] 
@@ -425,9 +427,9 @@ H431	H431	0	H431	prolonged from	aramaic		hedged	5	אֲלוּ	behold.
 H432	H408	1	H432 > H408	from	yes	0.22	hedged	2	אִלּוּ	but if, yea though.
 H433	H410	1	H433 > H410	from	yes	0.71	hedged	57	אֱלוֹהַּ	God, god. See H430 (אֱלֹהִים).
 H435	H435	0	H435				name	1	אֱלוּל	Elul.
-H436	H193	2	H436 > H352 > H193	prolonged from	yes	0.00		9	אֵלוֹן	plain. See also H356 (אֵילוֹן).
-H437	H193	3	H437 > H436 > H352 > H193	variation of	yes	0.00		8	אַלּוֹן	oak.
-H438	H193	4	H438 > H437 > H436 > H352 > H193	the same as	yes	0.00		2	אַלּוֹן	Allon.
+H436	H424	1	H436 > H424	prolonged from	yes	0.67	override	9	אֵלוֹן	plain. See also H356 (אֵילוֹן).
+H437	H424	1	H437 > H424	variation of	yes	1.00	override	8	אַלּוֹן	oak.
+H438	H424	2	H438 > H437 > H424	the same as	yes	0.00		2	אַלּוֹן	Allon.
 H439	H439	0	H439	from	yes		name	2	אַלּוֹן בָּכוּת	Allon-bachuth.
 H440	H440	0	H440	from	yes		name	1	אֵלוֹנִי	Elonites.
 H441	H502	1	H441 > H502	from	yes	0.17		9	אַלּוּף	captain, duke, (chief) friend, governor, guide, ox.
@@ -510,8 +512,8 @@ H516	H516	0	H516					8	אַל תַּשְׁחֵת	Al-taschith.
 H517	H517	0	H517					220	אֵם	dam, mother, [idiom] parting.
 H518	H518	0	H518					1070	אִם	(and, can-, doubtless, if, that) (not), [phrase] but, either
 H519	H519	0	H519					56	אָמָה	(hand-) bondmaid(-woman), maid(-servant).
-H520	H517	1	H520 > H517	prolonged from	yes	0.22		247	אַמָּה	cubit, [phrase] hundred (by exchange for H3967 (מֵאָה)), mea
-H521	H517	2	H521 > H520 > H517	corresponding to	aramaic	0.22		4	אַמָּה	cubit.
+H520	H520	0	H520	prolonged from	yes		override	247	אַמָּה	cubit, [phrase] hundred (by exchange for H3967 (מֵאָה)), mea
+H521	H520	1	H521 > H520	corresponding to	aramaic	1.00		4	אַמָּה	cubit.
 H522	H522	0	H522	the same as	yes		name	1	אַמָּה	Ammah.
 H523	H523	0	H523	the same as	yes			7	אֻמַּה	nation, people.
 H524	H523	1	H524 > H523	corresponding to	aramaic	1.00		8	אֻמָּה	nation.
@@ -549,7 +551,7 @@ H556	H553	1	H556 > H553	from	yes	0.46		1	אַמְצָה	strength.
 H557	H557	0	H557	from	yes		name	2	אַמְצִי	Amzi.
 H558	H558	0	H558				name	40	אֲמַצְיָה	Amaziah.
 H559	H559	0	H559					5309	אָמַר	answer, appoint, avouch, bid, boast self, call, certify, cha
-H560	H560	0	H560	corresponding to	aramaic		override	71	אֲמַר	command, declare, say, speak, tell.
+H560	H559	1	H560 > H559	corresponding to	aramaic	1.00		71	אֲמַר	command, declare, say, speak, tell.
 H561	H559	1	H561 > H559	from	yes	0.33		49	אֵמֶר	answer, [idiom] appointed unto him, saying, speech, word.
 H562	H559	2	H562 > H561 > H559	the same as	yes	0.38		6	אֹמֶר	promise, speech, thing, word.
 H563	H563	0	H563	from	aramaic		override, hedged	3	אִמַּר	lamb.
@@ -685,9 +687,9 @@ H693	H693	0	H693					41	אָרַב	(lie in) ambush(-ment), lay (lie in) wait.
 H694	H694	0	H694	from	yes		name	1	אֲרָב	Arab.
 H695	H693	1	H695 > H693	from	yes	0.73		2	אֶרֶב	den, lie in wait.
 H696	H693	2	H696 > H695 > H693	the same as	yes	1.00		2	אֹרֶב	wait.
-H697	H7235	1	H697 > H7235	from	yes	0.23		24	אַרְבֶּה	grasshopper, locust.
+H697	H697	0	H697	from	yes		override	24	אַרְבֶּה	grasshopper, locust.
 H698	H693	3	H698 > H696 > H695 > H693	feminine of	yes	0.56		1	אׇרֳבָה	spoils.
-H699	H693	1	H699 > H693	passive of	yes	0.00		9	אֲרֻבָּה	chimney, window.
+H699	H699	0	H699	passive of	yes		override	9	אֲרֻבָּה	chimney, window.
 H700	H700	0	H700	plural of	yes		name	1	אֲרֻבּוֹת	Aruboth.
 H701	H701	0	H701	patrial from	yes		name	1	אַרְבִּי	Arbite.
 H702	H7251	1	H702 > H7251	from	yes	1.00		318	אַרְבַּע	four.
@@ -844,7 +846,7 @@ H857	H857	0	H857					21	אָתָה	(be-, things to) come (upon), bring.
 H858	H857	1	H858 > H857	corresponding to	aramaic	1.00		16	אָתָה	(be-) come, bring.
 H859	H859	0	H859					1094	אַתָּה	thee, thou, ye, you.
 H860	H860	0	H860	the same as	yes		override, hedged	34	אָתוֹן	(she) ass.
-H861	H784	1	H861 > H784	corresponding to	aramaic	0.28	hedged	10	אַתּוּן	furnace.
+H861	H861	0	H861	corresponding to	aramaic		override, hedged	10	אַתּוּן	furnace.
 H862	H862	0	H862	from	near		near letters	5	אַתּוּק	gallery.
 H863	H863	0	H863	from	yes		name	9	אִתַּי	Ithai, Ittai.
 H864	H864	0	H864				name	4	אֵתָם	Etham.
@@ -880,7 +882,8 @@ H894	H894	0	H894	from	yes		name	262	בָּבֶל	Babel, Babylon.
 H895	H895	0	H895	corresponding to	aramaic		name	25	בַּבֶל	Babylon.
 H896	H896	0	H896	patrial from	aramaic		name	1	בַּבְלִי	Babylonia.
 H898	H898	0	H898					49	בָּגַד	deal deceitfully (treacherously, unfaithfully), offend, tran
-H899	H898	1	H899 > H898	from	yes	0.33		217	בֶּגֶד	apparel, cloth(-es, ing), garment, lap, rag, raiment, robe, 
+H899	H898	1	H899 > H898	from	yes	0.33		2	בֶּגֶד	apparel, cloth(-es, ing), garment, lap, rag, raiment, robe, 
+H899B	H899B	0	H899B				override	215	בֶּ֫גֶד	garments
 H900	H898	1	H900 > H898	participle of	yes	1.00		1	בֹּגְדוֹת	treacherous.
 H901	H898	1	H901 > H898	from	yes	1.00		2	בָּגוֹד	treacherous.
 H902	H902	0	H902				name	6	בִּגְוַי	Bigvai.
@@ -894,7 +897,7 @@ H909	H909	0	H909					3	בָּדַד	alone.
 H910	H909	1	H910 > H909	from	yes	0.54		11	בָּדָד	alone, desolate, only, solitary.
 H911	H911	0	H911	from	yes		name	2	בְּדַד	Bedad.
 H912	H912	0	H912				name	1	בֵּדְיָה	Bedeiah.
-H913	H914	1	H913 > H914	from	yes	0.00		6	בְּדִיל	[phrase] plummet, tin.
+H913	H913	0	H913	from	yes		override	6	בְּדִיל	[phrase] plummet, tin.
 H914	H914	0	H914					42	בָּדַל	(make, put) difference, divide (asunder), (make) separate (s
 H915	H914	1	H915 > H914	from	yes	0.00		1	בָּדָל	piece.
 H916	H916	0	H916	from	yes		hedged	2	בְּדֹלַח	bdellium.
@@ -1222,7 +1225,7 @@ H1251	H1250	1	H1251 > H1250	corresponding to	aramaic	1.00		8	בַּר	field.
 H1252	H1305	1	H1252 > H1305	from	yes	0.27		5	בֹּר	cleanness, pureness.
 H1253	H1305	2	H1253 > H1252 > H1305	the same as	yes	0.08		2	בֹּר	[idiom] never so, purely.
 H1254	H1254	0	H1254					53	בָּרָא	choose, create (creator), cut down, dispatch, do, make (fat)
-H1254B	H1254B	0	H1254B				override	2	בָּרָא	fattening
+H1254B	H1277	1	H1254B > H1277			0.12	override	2	בָּרָא	fattening
 H1255	H1255	0	H1255	variation of	near		near letters, name	2	בְּרֹאדַךְ בַּלְאֲדָן	Berodach-baladan.Birliy.
 H1256	H1256	0	H1256				name	1	בְּרָאיָה	Beraiah.
 H1257	H1250	1	H1257 > H1250	reduplication from	yes	0.28		1	בַּרְבֻּר	fowl.
@@ -1245,10 +1248,10 @@ H1273	H1273	0	H1273	transposition for	near		near letters, name	1	בַּרְחֻ�
 H1274	H1274	0	H1274	from	yes			1	בְּרִי	fat.
 H1275	H1275	0	H1275	contraction from	near		hedged, near letters, name	1	בֵּרִי	Beri.
 H1276	H1276	0	H1276				name	1	בֵּרִי	Berites.
-H1277	H1254	1	H1277 > H1254	from	yes	0.09		13	בָּרִיא	fat ((fleshed), -ter), fed, firm, plenteous, rank.
+H1277	H1277	0	H1277	from	yes		override	13	בָּרִיא	fat ((fleshed), -ter), fed, firm, plenteous, rank.
 H1278	H1254	1	H1278 > H1254	feminine from	yes	0.25		1	בְּרִיאָה	new thing.
 H1279	H1262	1	H1279 > H1262	feminine from	yes	0.51		3	בִּרְיָה	meat.
-H1280	H1272	1	H1280 > H1272	from	yes	0.33		40	בְּרִיחַ	bar, fugitive.
+H1280	H1280	0	H1280	from	yes		override	40	בְּרִיחַ	bar, fugitive.
 H1281	H1272	1	H1281 > H1272	from	yes	0.00		4	בָּרִיחַ	crooked, noble, piercing.
 H1282	H1282	0	H1282	the same as	yes		name	1	בָּרִיחַ	Bariah.
 H1283	H1283	0	H1283	feminine of	yes		hedged, name	11	בְּרִיעָה	Beriah.
@@ -1258,12 +1261,12 @@ H1286	H1286	0	H1286	the same as	yes		name	1	בְּרִית	Berith.
 H1287	H1305	3	H1287 > H1253 > H1252 > H1305	feminine of	yes	0.00		2	בֹּרִית	sope.
 H1288	H1288	0	H1288					330	בָרַךְ	[idiom] abundantly, [idiom] altogether, [idiom] at all, blas
 H1289	H1288	1	H1289 > H1288	corresponding to	aramaic	1.00		5	בְּרַךְ	bless, kneel.
-H1290	H1288	1	H1290 > H1288	from	yes	0.00		25	בֶּרֶךְ	knee.
-H1291	H1288	2	H1291 > H1290 > H1288	corresponding to	aramaic	0.00		1	בֶּרֶךְ	knee.
+H1290	H1290	0	H1290	from	yes		override	25	בֶּרֶךְ	knee.
+H1291	H1290	1	H1291 > H1290	corresponding to	aramaic	1.00		1	בֶּרֶךְ	knee.
 H1292	H1292	0	H1292				name	2	בָּרַכְאֵל	Barachel.
 H1293	H1288	1	H1293 > H1288	from	yes	0.18		69	בְּרָכָה	blessing, liberal, pool, present.
 H1294	H1288	2	H1294 > H1293 > H1288	the same as	yes	0.00		3	בְּרָכָה	Berachah.
-H1295	H1288	1	H1295 > H1288	from	yes	0.17		17	בְּרֵכָה	(fish-) pool.
+H1295	H1295	0	H1295	from	yes		override	17	בְּרֵכָה	(fish-) pool.
 H1296	H1296	0	H1296				name	11	בֶּרֶכְיָה	Berachiah, Berechiah.
 H1297	H1297	0	H1297	from	aramaic		hedged	5	בְּרַם	but, nevertheless, yet.
 H1298	H1298	0	H1298				name	1	בֶּרַע	Bera.
@@ -1288,8 +1291,8 @@ H1316	H1316	0	H1316				name	60	בָּשָׁן	Bashan.
 H1317	H954	1	H1317 > H954	feminine from	yes	1.00		1	בׇּשְׁנָה	shame.
 H1318	H1318	0	H1318					1	בָּשַׁס	tread.
 H1319	H1319	0	H1319					24	בָּשַׂר	messenger, preach, publish, shew forth, (bear, bring, carry,
-H1320	H1319	1	H1320 > H1319	from	yes	0.06		270	בָּשָׂר	body, (fat, lean) flesh(-ed), kin, (man-) kind, [phrase] nak
-H1321	H1319	2	H1321 > H1320 > H1319	corresponding to	aramaic	0.13		3	בְּשַׁר	flesh.
+H1320	H1320	0	H1320	from	yes		override	270	בָּשָׂר	body, (fat, lean) flesh(-ed), kin, (man-) kind, [phrase] nak
+H1321	H1320	1	H1321 > H1320	corresponding to	aramaic	1.00		3	בְּשַׁר	flesh.
 H1322	H954	1	H1322 > H954	from	yes	0.30		30	בֹּשֶׁת	ashamed, confusion, [phrase] greatly, (put to) shame(-ful th
 H1323	H1323	0	H1323					588	בַּת	apple (of the eye), branch, company, daughter, [idiom] first
 H1324	H1324	0	H1324	the same as	yes		hedged	13	בַּת	bath.
@@ -1617,7 +1620,7 @@ H1651	H1651	0	H1651	patrial from	yes		name	6	גְּשׁוּרִי	Geshuri, Geshu
 H1652	H1652	0	H1652					1	גָּשַׁם	(cause to) rain.
 H1653	H1652	1	H1653 > H1652	from	yes	1.00		35	גֶּשֶׁם	rain, shower.
 H1654	H1654	0	H1654	the same as	yes		name	4	גֶּשֶׁם	Geshem, Gashmu.
-H1655	H1652	2	H1655 > H1653 > H1652	the same as	aramaic	0.28	hedged	5	גֶּשֶׁם	body.
+H1655	H1655	0	H1655	the same as	aramaic		override, hedged	5	גֶּשֶׁם	body.
 H1656	H1652	1	H1656 > H1652	from	yes	0.33		1	גֹּשֶׁם	rained upon.
 H1657	H1657	0	H1657				name	15	גֹּשֶׁן	Goshen.
 H1658	H1658	0	H1658				name	1	גִּשְׁפָּא	Gispa.
@@ -2165,7 +2168,7 @@ H2202	H2202	0	H2202				name	1	זִפְרֹן	Ziphron.
 H2203	H2203	0	H2203					3	זֶפֶת	pitch.
 H2204	H2204	0	H2204					27	זָקֵן	aged man, be (wax) old (man).
 H2205	H2204	1	H2205 > H2204	from	yes	0.74		178	זָקֵן	aged, ancient (man), elder(-est), old (man, men and...women)
-H2206	H2204	1	H2206 > H2204	from	yes	0.00		19	זָקָן	beard.
+H2206	H2206	0	H2206	from	yes		override	19	זָקָן	beard.
 H2207	H2204	1	H2207 > H2204	from	yes	0.49		1	זֹקֶן	age.
 H2208	H2204	1	H2208 > H2204	participle of	yes	0.49		4	זָקֻן	old age.
 H2209	H2204	2	H2209 > H2205 > H2204	feminine of	yes	0.49		6	זִקְנָה	old (age).
@@ -2198,7 +2201,7 @@ H2235	H2232	1	H2235 > H2232	from	yes	0.00		2	זֵרֹעַ	pulse.
 H2236	H2236	0	H2236					35	זָרַק	be here and there, scatter, sprinkle, strew.
 H2237	H2237	0	H2237					1	זָרַר	sneeze.
 H2238	H2238	0	H2238				name	4	זֶרֶשׁ	Zeresh.
-H2239	H2219	1	H2239 > H2219	from	yes	0.27		7	זֶרֶת	span.
+H2239	H2239	0	H2239	from	yes		override	7	זֶרֶת	span.
 H2240	H2240	0	H2240				name	5	זַתּוּא	Zattu.
 H2241	H2241	0	H2241	variation for	near		hedged, near letters, name	2	זֵתָם	Zetham.
 H2242	H2242	0	H2242				name	1	זֵתַר	Zethar. j
@@ -2217,11 +2220,11 @@ H2254	H2254	0	H2254					12	חָבַל	[idiom] at all, band, bring forth, (deal) 
 H2254A	H2254A	0	H2254A				override	12	חָבַל	you will take as pledge
 H2254C	H2254C	0	H2254C				override	3	חָבַל	he is in labor with
 H2255	H2254	1	H2255 > H2254	corresponding to	aramaic	0.27		6	חֲבַל	destroy, hurt.
-H2256	H2254	1	H2256 > H2254	from	yes	0.22		53	חֶבֶל	band, coast, company, cord, country, destruction, line, lot,
+H2256	H2256	0	H2256	from	yes		override	53	חֶבֶל	band, coast, company, cord, country, destruction, line, lot,
 H2256B	H2254C	1	H2256B > H2254C			0.28	override	9	חֵ֫בֶל	labor-pains
 H2257	H2254	2	H2257 > H2255 > H2254	from	aramaic	0.00		3	חֲבַל	damage, hurt.
 H2258	H2254A	1	H2258 > H2254A	from	yes	0.24	override	4	חֲבֹל	pledge.
-H2259	H2254	1	H2259 > H2254	participle from	yes	0.00		5	חֹבֵל	pilot, shipmaster.
+H2259	H2256	1	H2259 > H2256	participle from	yes	0.00	override	5	חֹבֵל	pilot, shipmaster.
 H2260	H2254	1	H2260 > H2254	from	yes	0.00		1	חִבֵּל	mast.
 H2261	H2261	0	H2261					2	חֲבַצֶּלֶת	rose.
 H2262	H2262	0	H2262				name	1	חֲבַצַּנְיָה	Habazaniah.
@@ -2281,7 +2284,7 @@ H2315	H2314	1	H2315 > H2314	from	yes	0.12		38	חֶדֶר	((bed) inner) chamber, 
 H2317	H2317	0	H2317				name	1	חַדְרָךְ	Hadrach.
 H2318	H2318	0	H2318					10	חָדַשׁ	renew, repair.
 H2319	H2318	1	H2319 > H2318	from	yes	0.39		53	חָדָשׁ	fresh, new thing.
-H2320	H2318	1	H2320 > H2318	from	yes	0.33		285	חֹדֶשׁ	month(-ly), new moon.
+H2320	H2320	0	H2320	from	yes		override	285	חֹדֶשׁ	month(-ly), new moon.
 H2321	H2321	0	H2321	the same as	yes		name	1	חֹדֶשׁ	Hodesh.
 H2322	H2322	0	H2322	feminine of	yes		name	1	חֲדָשָׁה	Hadashah.
 H2323	H2318	2	H2323 > H2319 > H2318	corresponding to	aramaic	1.00		1	חֲדָת	new.
@@ -2304,7 +2307,7 @@ H2340	H2340	0	H2340	from	yes		hedged, name	25	חִוִּי	Hivite.
 H2341	H2341	0	H2341	from	yes		hedged, name	7	חֲוִילָה	Havilah.
 H2342	H2342	0	H2342					58	חוּל	bear, (make to) bring forth, (make to) calve, dance, drive a
 H2343	H2343	0	H2343	from	yes		name	2	חוּל	Hul.
-H2344	H2342	1	H2344 > H2342	from	yes	0.25		23	חוֹל	sand.
+H2344	H2344	0	H2344	from	yes		override	23	חוֹל	sand.
 H2345	H2345	0	H2345					4	חוּם	brown.
 H2346	H2346	0	H2346					133	חוֹמָה	wall, walled.
 H2347	H2347	0	H2347					24	חוּס	pity, regard, spare.
@@ -2401,7 +2404,7 @@ H2438	H2438	0	H2438	form of	yes		name	22	חִירָם	Hiram, Huram.
 H2440	H2363	2	H2440 > H2439 > H2363	from	yes	0.25		1	חִישׁ	soon.
 H2441	H2441	0	H2441	from	near		hedged, near letters	18	חֵךְ	(roof of the) mouth, taste.
 H2442	H2442	0	H2442					14	חָכָה	long, tarry, wait.
-H2443	H2442	1	H2443 > H2442	from	yes	0.35	hedged	3	חַכָּה	angle, hook.
+H2443	H2443	0	H2443	from	yes		override, hedged	3	חַכָּה	angle, hook.
 H2444	H2444	0	H2444	the same as	yes		name	3	חֲכִילָה	Hachilah.
 H2445	H2449	1	H2445 > H2449	corresponding to	aramaic	0.42		14	חַכִּים	wise.
 H2446	H2446	0	H2446				name	2	חֲכַלְיָה	Hachaliah.
@@ -2561,7 +2564,7 @@ H2591	H2406	1	H2591 > H2406	corresponding to	aramaic	1.00		2	חִנְטָא	whea
 H2592	H2592	0	H2592				name	2	חַנִּיאֵל	Hanniel.
 H2593	H2596	1	H2593 > H2596	from	yes	0.69		1	חָנִיךְ	trained.
 H2594	H2603	1	H2594 > H2603	from	yes	1.00		1	חֲנִינָה	favour.
-H2595	H2583	1	H2595 > H2583	from	yes	0.28		47	חֲנִית	javelin, spear.
+H2595	H2595	0	H2595	from	yes		override	47	חֲנִית	javelin, spear.
 H2596	H2596	0	H2596					5	חָנַךְ	dedicate, train up.
 H2597	H2596	2	H2597 > H2598 > H2596	corresponding to	aramaic	0.55		4	חֲנֻכָּא	dedication.
 H2598	H2596	1	H2598 > H2596	from	yes	0.53		8	חֲנֻכָּה	dedicating(-tion).
@@ -2590,7 +2593,7 @@ H2620	H2620	0	H2620					37	חָסָה	have hope, make refuge, (put) trust.
 H2621	H2621	0	H2621	from	yes		name	5	חֹסָה	Hosah.
 H2622	H2620	1	H2622 > H2620	from	yes	1.00		1	חָסוּת	trust.
 H2623	H2616	1	H2623 > H2616	from	yes	0.20		33	חָסִיד	godly (man), good, holy (one), merciful, saint, (un-) godly.
-H2624	H2616	2	H2624 > H2623 > H2616	feminine of	yes	0.17		6	חֲסִידָה	[idiom] feather, stork.
+H2624	H2624	0	H2624	feminine of	yes		override	6	חֲסִידָה	[idiom] feather, stork.
 H2625	H2628	1	H2625 > H2628	from	yes	0.00		6	חָסִיל	caterpillar.
 H2626	H2630	1	H2626 > H2630	from	yes	0.00		1	חֲסִין	strong.
 H2627	H2637	1	H2627 > H2637	corresponding to	aramaic	0.00		1	חַסִּיר	wanting.
@@ -2745,7 +2748,7 @@ H2775B	H2775B	0	H2775B				override	1	חֶ֫רֶס	scabies
 H2776	H2776	0	H2776	the same as	yes		name	2	חֶרֶס	Heres.
 H2777	H2789	1	H2777 > H2789	from	yes	0.20	override	1	חַרְסוּת	east.
 H2778	H2778	0	H2778	from	yes		override	41	חָרַף	betroth, blaspheme, defy, jeopard, rail, reproach, upbraid.
-H2779	H2778	1	H2779 > H2778	from	yes	0.11		7	חֹרֶף	cold, winter (-house), youth.
+H2779	H2779	0	H2779	from	yes		override	7	חֹרֶף	cold, winter (-house), youth.
 H2780	H2780	0	H2780	from	yes		name	1	חָרֵף	Hareph.
 H2781	H2778	1	H2781 > H2778	from	yes	0.13		73	חֶרְפָּה	rebuke, reproach(-fully), shame.
 H2782	H2782	0	H2782					11	חָרַץ	bestir self, decide, decree, determine, maim, move.
@@ -2908,7 +2911,7 @@ H2938	H2938	0	H2938					11	טָעַם	[idiom] but, perceive, taste.
 H2939	H2938	1	H2939 > H2938	corresponding to	aramaic	0.38		3	טְעַם	make to eat, feed.
 H2940	H2938	1	H2940 > H2938	from	yes	0.74		13	טַעַם	advice, behaviour, decree, discretion, judgment, reason, tas
 H2941	H2938	2	H2941 > H2939 > H2938	from	aramaic	0.38		2	טַעַם	account, [idiom] to be commanded, commandment, matter.
-H2942	H2938	2	H2942 > H2939 > H2938	from	aramaic	0.38		28	טְעֵם	[phrase] chancellor, [phrase] command, commandment, decree, 
+H2942	H2942	0	H2942	from	aramaic		override	28	טְעֵם	[phrase] chancellor, [phrase] command, commandment, decree, 
 H2943	H2943	0	H2943					1	טָעַן	lade.
 H2944	H2944	0	H2944					1	טָעַן	thrust through.
 H2945	H2945	0	H2945	from	yes			42	טַף	(little) children (ones), families.
@@ -3414,7 +3417,7 @@ H3461	H3461	0	H3461	from	yes		name	1	יִשְׁמְרַי	Ishmerai.
 H3462	H3462	0	H3462					20	יָשֵׁן	old (store), remain long, (make to) sleep.
 H3463	H3462	1	H3463 > H3462	from	yes	0.15	override	9	יָשֵׁן	asleep, (one out of) sleep(-eth, -ing), slept.
 H3464	H3464	0	H3464	the same as	yes		name	1	יָשֵׁן	Jashen.
-H3465	H3462	1	H3465 > H3462	from	yes	1.00		7	יָשָׁן	old.
+H3465	H3465	0	H3465	from	yes		override	7	יָשָׁן	old.
 H3466	H3466	0	H3466	feminine of	yes			2	יְשָׁנָה	Jeshanah.
 H3467	H3467	0	H3467					206	יָשַׁע	[idiom] at all, avenging, defend, deliver(-er), help, preser
 H3468	H3467	1	H3468 > H3467	from	yes	0.31		36	יֶשַׁע	safety, salvation, saving.
@@ -3464,7 +3467,7 @@ H3512	H3512	0	H3512					4	כָּאָה	broken, be grieved, make sad.
 H3513	H3513	0	H3513					113	כָּבַד	abounding with, more grievously afflict, boast, be chargeabl
 H3514	H3513	1	H3514 > H3513	from	yes	0.55		4	כֹּבֶד	grievousness, heavy, great number.
 H3515	H3513	1	H3515 > H3513	from	yes	0.41		41	כָּבֵד	(so) great, grievous, hard(-ened), (too) heavy(-ier), laden,
-H3516	H3513	2	H3516 > H3515 > H3513	the same as	yes	0.28		14	כָּבֵד	liver.
+H3516	H3516	0	H3516	the same as	yes		override	14	כָּבֵד	liver.
 H3517	H3513	2	H3517 > H3515 > H3513	feminine of	yes	0.46		1	כְּבֵדֻת	[idiom] heavily.
 H3518	H3518	0	H3518					24	כָּבָה	go (put) out, quench.
 H3519	H3513	1	H3519 > H3513	from	yes	0.54		200	כָּבוֹד	glorious(-ly), glory, honour(-able).
@@ -3543,11 +3546,11 @@ H3591	H3591	0	H3591	the same as	yes			9	כִּידוֹן	lance, shield, spear, t
 H3592	H3592	0	H3592	the same as	yes		name	1	כִּידוֹן	Chidon.
 H3593	H3593	0	H3593					1	כִּידוֹר	battle.
 H3594	H3594	0	H3594	from	yes		name	1	כִּיּוּן	Chiun.
-H3595	H3564	1	H3595 > H3564	the same as	yes	0.37		23	כִּיּוֹר	hearth, laver, pan, scaffold.
+H3595	H3595	0	H3595	the same as	yes		override	23	כִּיּוֹר	hearth, laver, pan, scaffold.
 H3596	H3596	0	H3596	from	yes			2	כִּילַי	churl.
 H3597	H3597	0	H3597					1	כֵּילַף	hammer.
 H3598	H3598	0	H3598	the same as	near		near letters, name	3	כִּימָה	Pleiades, seven stars.
-H3599	H3563	1	H3599 > H3563	form for	yes	0.18		5	כִּיס	bag, cup, purse.
+H3599	H3599	0	H3599	form for	yes		override	5	כִּיס	bag, cup, purse.
 H3600	H3600	0	H3600	form for	yes			1	כִּיר	ranges for pots.
 H3601	H3787	1	H3601 > H3787	from	yes	0.19		1	כִּישׁוֹר	spindle.
 H3602	H3541	1	H3602 > H3541	from	yes	0.22		37	כָּכָה	after that (this) manner, this matter, (even) so, in such a 
@@ -3567,7 +3570,7 @@ H3615	H3615	0	H3615					208	כָּלָה	accomplish, cease, consume (away), dete
 H3616	H3615	1	H3616 > H3615	from	yes	0.42		1	כָּלֶה	fail.
 H3617	H3615	1	H3617 > H3615	from	yes	0.56		21	כָּלָה	altogether, (be, utterly) consume(-d), consummation(-ption),
 H3618	H3618	0	H3618	from	yes		override	34	כַּלָּה	bride, daughter-in-law, spouse.
-H3619	H3611	1	H3619 > H3611	the same as	yes	0.12		3	כְּלוּב	basket, cage.
+H3619	H3619	0	H3619	the same as	yes		override	3	כְּלוּב	basket, cage.
 H3620	H3620	0	H3620	the same as	yes		name	2	כְּלוּב	Chelub.
 H3621	H3621	0	H3621	form of	yes		name	1	כְּלוּבַי	Chelubai.
 H3622	H3622	0	H3622	from	yes		name	1	כְּלוּהַי	Chelluh.
@@ -3648,8 +3651,8 @@ H3697	H3697	0	H3697					2	כָּסַם	[idiom] only, poll. Compare H3765 (כִּ
 H3698	H3698	0	H3698	from	yes			3	כֻּסֶּמֶת	fitches, rie.
 H3699	H3699	0	H3699					1	כָּסַס	make count.
 H3700	H3700	0	H3700					6	כָּסַף	(have) desire, be greedy, long, sore.
-H3701	H3700	1	H3701 > H3700	from	yes	0.17		403	כֶּסֶף	money, price, silver(-ling).
-H3702	H3700	2	H3702 > H3701 > H3700	corresponding to	aramaic	0.26		13	כְּסַף	money, silver.
+H3701	H3701	0	H3701	from	yes		override	403	כֶּסֶף	money, price, silver(-ling).
+H3702	H3701	1	H3702 > H3701	corresponding to	aramaic	1.00		13	כְּסַף	money, silver.
 H3703	H3703	0	H3703	from	yes		hedged, name	2	כָּסִפְיָא	Casiphia.
 H3704	H3704	0	H3704	from	yes			2	כֶּסֶת	pillow.
 H3705	H3705	0	H3705	from	aramaic		hedged	13	כְּעַן	now.
@@ -3660,10 +3663,10 @@ H3709	H3709	0	H3709	from	yes			193	כַּף	branch, [phrase] foot, hand((-ful), 
 H3710	H3710	0	H3710	from	yes			2	כֵּף	rock.
 H3711	H3711	0	H3711					1	כָּפָה	pacify.
 H3712	H3709	1	H3712 > H3709	feminine of	yes	0.26		3	כִּפָּה	branch.
-H3713	H3722	1	H3713 > H3722	from	yes	0.08		9	כְּפוֹר	bason, hoar(-y) frost.
+H3713	H3713	0	H3713	from	yes		override	9	כְּפוֹר	bason, hoar(-y) frost.
 H3713B	H3713B	0	H3713B				override	3	כְּפוֹר	frost
 H3714	H3714	0	H3714					1	כָּפִיס	beam.
-H3715	H3722	1	H3715 > H3722	from	yes	0.10		32	כְּפִיר	(young) lion, village. Compare H3723 (כָּפָר).
+H3715	H3715	0	H3715	from	yes		override	32	כְּפִיר	(young) lion, village. Compare H3723 (כָּפָר).
 H3716	H3716	0	H3716	feminine of	yes		name	4	כְּפִירָה	Chephirah.
 H3717	H3717	0	H3717					5	כָּפַל	double.
 H3718	H3717	1	H3718 > H3717	from	yes	0.48		3	כֶּפֶל	double.
@@ -3772,7 +3775,7 @@ H3817	H3817	0	H3817	plural of	yes		name	1	לְאֻמִּים	Leummim.
 H3818	H3818	0	H3818				name	2	לֹא עַמִּי	Lo-ammi.
 H3819	H3819	0	H3819				name	4	לֹא רֻחָמָה	Lo-ruhamah.
 H3820	H3824	1	H3820 > H3824	form of	yes	0.56		595	לֵב	[phrase] care for, comfortably, consent, [idiom] considered,
-H3821	H3824	2	H3821 > H3820 > H3824	corresponding to	aramaic	0.08		1	לֵב	heart.
+H3821	H3824	2	H3821 > H3820 > H3824	corresponding to	aramaic	0.09		1	לֵב	heart.
 H3822	H3822	0	H3822	plural of	yes		name	1	לְבָאוֹת	Lebaoth. See also H1034 (בֵּית לְבָאוֹת).
 H3823	H3823	0	H3823	denominative from	yes			3	לָבַב	make cakes, ravish, be wise.
 H3823B	H3834	1	H3823B > H3834			0.00	override	2	לִבֵּב	let her make cakes
@@ -3780,7 +3783,7 @@ H3824	H3824	0	H3824	from	yes			252	לֵבָב	[phrase] bethink themselves, breas
 H3825	H3824	1	H3825 > H3824	corresponding to	aramaic	1.00		7	לְבַב	heart.
 H3826	H3824	2	H3826 > H3820 > H3824	feminine of	yes	1.00		7	לִבָּה	heart.
 H3827	H3827	0	H3827					1	לַבָּה	flame.
-H3828	H3835	2	H3828 > H3836 > H3835	from	yes	0.20		21	לְבוֹנָה	(frank-) incense.
+H3828	H3828	0	H3828	from	yes		override	21	לְבוֹנָה	(frank-) incense.
 H3829	H3829	0	H3829	the same as	yes		name	1	לְבוֹנָה	Lebonah.
 H3830	H3847	1	H3830 > H3847	from	yes	0.22		33	לְבוּשׁ	apparel, clothed with, clothing, garment, raiment, vestment,
 H3831	H3847	2	H3831 > H3830 > H3847	corresponding to	aramaic	0.00		2	לְבוּשׁ	garment.
@@ -4005,7 +4008,7 @@ H4050	H1641	1	H4050 > H1641	from	yes	0.52		4	מְגֵרָה	axe, saw.
 H4051	H4051	0	H4051	from	yes		name	2	מִגְרוֹן	Migron.
 H4052	H1639	1	H4052 > H1639	from	yes	0.00		1	מִגְרָעָה	narrowed rest.
 H4053	H1640	1	H4053 > H1640	from	yes	0.16		1	מִגְרָפָה	clod.
-H4054	H1644	1	H4054 > H1644	from	yes	0.18		119	מִגְרָשׁ	cast out, suburb.
+H4054	H4054	0	H4054	from	yes		override	119	מִגְרָשׁ	cast out, suburb.
 H4055	H4058	1	H4055 > H4058	from	yes	0.29		11	מַד	armour, clothes, garment, judgment, measure, raiment, statur
 H4056	H2076	2	H4056 > H1684 > H2076	from	aramaic	0.46		1	מַדְבַּח	altar.
 H4057	H4057	0	H4057	from	yes		override	271	מִדְבָּר	desert, south, speech, wilderness.
@@ -4094,7 +4097,7 @@ H4143	H3245	1	H4143 > H3245	from	yes	1.00		2	מוּסָד	foundation.
 H4144	H3245	1	H4144 > H3245	from	yes	1.00		8	מוֹסָד	foundation.
 H4145	H3245	2	H4145 > H4143 > H3245	feminine of	yes	0.64		2	מוּסָדָה	foundation, grounded. Compare H4328 (מְיֻסָּדָה).
 H4146	H3245	2	H4146 > H4144 > H3245	feminine of	yes	1.00		5	מוֹסָדָה	foundation.
-H4147	H3256	1	H4147 > H3256	from	yes	0.21		11	מוֹסֵר	band, bond.
+H4147	H631	1	H4147 > H631	from	yes	0.00	override	11	מוֹסֵר	band, bond.
 H4148	H3256	1	H4148 > H3256	from	yes	0.33		50	מוּסָר	bond, chastening(-eth), chastisement, check, correction, dis
 H4149	H4149	0	H4149	feminine of	yes		name	3	מוֹסֵרָה	Mosera, Moseroth.
 H4150	H3259	1	H4150 > H3259	from	yes	0.13	override	223	מוֹעֵד	appointed (sign, time), (place of, solemn) assembly, congreg
@@ -4340,7 +4343,7 @@ H4395	H4390	2	H4395 > H4392 > H4390	feminine of	yes	0.29		3	מְלֵאָה	(firs
 H4396	H4390	2	H4396 > H4394 > H4390	feminine of	yes	0.00		3	מִלֻּאָה	enclosing, setting.
 H4397	H4397	0	H4397					214	מֲלְאָךְ	ambassador, angel, king, messenger.
 H4398	H4397	1	H4398 > H4397	corresponding to	aramaic	1.00		2	מַלְאַךְ	angel.
-H4399	H4397	1	H4399 > H4397	the same as	yes	0.00		167	מְלָאכָה	business, [phrase] cattle, [phrase] industrious, occupation,
+H4399	H4399	0	H4399	the same as	yes		override	167	מְלָאכָה	business, [phrase] cattle, [phrase] industrious, occupation,
 H4400	H4397	1	H4400 > H4397	the same as	yes	0.00		1	מַלְאֲכוּת	message.
 H4401	H4401	0	H4401	the same as	yes		name	1	מַלְאָכִי	Malachi.
 H4402	H4390	1	H4402 > H4390	from	yes	0.17		1	מִלֵּאת	[idiom] fitly.
@@ -4360,7 +4363,7 @@ H4415	H4414	1	H4415 > H4414	corresponding to	aramaic	0.17		1	מְלַח	[phrase]
 H4416	H4414	2	H4416 > H4415 > H4414	from	aramaic	0.40		3	מְלַח	[phrase] maintenance, salt.
 H4417	H4414	1	H4417 > H4414	from	yes	0.33		28	מֶלַח	salt(-pit).
 H4418	H4418	0	H4418	from	yes		override	2	מָלָח	rotten rag.
-H4419	H4414	1	H4419 > H4414	from	yes	0.23		4	מַלָּח	mariner.
+H4419	H4419	0	H4419	from	yes		override	4	מַלָּח	mariner.
 H4420	H4414	1	H4420 > H4414	from	yes	0.17		3	מְלֵחָה	barren land(-ness), salt (land).
 H4421	H3898	1	H4421 > H3898	from	yes	0.44		320	מִלְחָמָה	battle, fight(-ing), war(-rior).
 H4422	H4422	0	H4422					95	מָלַט	deliver (self), escape, lay, leap out, let alone, let go, pr
@@ -4541,7 +4544,7 @@ H4595	H5848	1	H4595 > H5848	from	yes	0.00		1	מַעֲטָפָה	mantle.
 H4596	H4596	0	H4596	from	yes			1	מְעִי	heap.
 H4597	H4597	0	H4597	from	yes		hedged, name	1	מָעַי	Maai.
 H4598	H4598	0	H4598	from	yes		override	28	מְעִיל	cloke, coat, mantle, robe.
-H4599	H5869	1	H4599 > H5869	from	yes	0.34		23	מַעְיָן	fountain, spring, well.
+H4599	H4599	0	H4599	from	yes		override	23	מַעְיָן	fountain, spring, well.
 H4600	H4600	0	H4600					3	מָעַךְ	bruised, stuck, be pressed.
 H4601	H4601	0	H4601	from	yes		name	23	מַעֲכָה	Maachah, Maachathites. See also H1038 (בֵּית מַעֲכָה).
 H4602	H4602	0	H4602	patrial from	yes		name	8	מַעֲכָתִי	Maachathite.
@@ -4618,7 +4621,7 @@ H4674	H5324	1	H4674 > H5324	from	near	0.26	near letters	1	מֻצָּב	mount.
 H4675	H5324	2	H4675 > H4673 > H5324	feminine of	yes	0.00		2	מַצָּבָה	army, garrison.
 H4676	H5324	1	H4676 > H5324	participle of	near	0.28	near letters	32	מַצֵּבָה	garrison, (standing) image, pillar.
 H4677	H4677	0	H4677				name	1	מְצֹבָיָה	Mesobaite.
-H4678	H5324	1	H4678 > H5324	from	near	0.26	near letters	6	מַצֶּבֶת	pillar, substance.
+H4678	H5324	1	H4678 > H5324	from	near	0.25	near letters	6	מַצֶּבֶת	pillar, substance.
 H4679	H4679	0	H4679	from	yes			11	מְצַד	castle, fort, (strong) hold, munition.
 H4680	H4680	0	H4680					7	מָצָה	suck, wring (out).
 H4681	H4681	0	H4681	feminine of	yes		name	1	מֹצָה	Mozah.
@@ -4695,7 +4698,7 @@ H4749	H4748	1	H4749 > H4748	feminine of	yes	0.11		9	מִקְשָׁה	beaten (out
 H4750	H7180	1	H4750 > H7180	denominative from	near	0.32	near letters	2	מִקְשָׁה	garden of cucumbers.
 H4751	H4751	0	H4751	from	yes			37	מַר	[phrase] angry, bitter(-ly, -ness), chafed, discontented, [i
 H4752	H4752	0	H4752	from	yes			1	מַר	drop.
-H4753	H4751	2	H4753 > H4843 > H4751	from	yes	0.21		12	מֹר	myrrh.
+H4753	H4753	0	H4753	from	yes		override	12	מֹר	myrrh.
 H4754	H4754	0	H4754					2	מָרָא	be filthy, lift up self.
 H4755	H4755	0	H4755					1	מָרָא	Mara.
 H4756	H4756	0	H4756	corresponding to	aramaic		override	4	מָרֵא	lord, Lord.
@@ -4757,7 +4760,7 @@ H4811	H4811	0	H4811	from	yes		name	1	מְרָיָה	Meraiah. Compare H3236 (יִ
 H4812	H4812	0	H4812	plural of	yes		name	7	מְרָיוֹת	Meraioth.
 H4813	H4813	0	H4813	from	yes		name	15	מִרְיָם	Miriam.
 H4814	H4751	2	H4814 > H4843 > H4751	from	yes	0.50		1	מְרִירוּת	bitterness.
-H4815	H4751	2	H4815 > H4843 > H4751	from	yes	0.45		1	מְרִירִי	bitter.
+H4815	H4751	2	H4815 > H4843 > H4751	from	yes	0.46		1	מְרִירִי	bitter.
 H4816	H7401	1	H4816 > H7401	from	yes	0.30	hedged	1	מֹרֶךְ	faintness.
 H4817	H7392	1	H4817 > H7392	from	yes	0.42		3	מֶרְכָּב	chariot, covering, saddle.
 H4818	H7392	2	H4818 > H4817 > H7392	feminine of	yes	0.58		44	מֶרְכָּבָה	chariot. See also H1024 (בֵּית הַמַּרְכָּבוֹת).
@@ -4770,7 +4773,7 @@ H4824	H4824	0	H4824				name	2	מֵרֹנֹתִי	Meronothite.
 H4825	H4825	0	H4825				name	1	מֶרֶס	Meres.
 H4826	H4826	0	H4826				name	1	מַרְסְנָא	Marsena.
 H4827	H7489	1	H4827 > H7489	from	yes	0.47		1	מֵרַע	do mischief.
-H4828	H7462	1	H4828 > H7462	from	yes	1.00		7	מֵרֵעַ	companion, friend.
+H4828	H7453	1	H4828 > H7453	from	yes	1.00	override	7	מֵרֵעַ	companion, friend.
 H4829	H7462	1	H4829 > H7462	from	yes	0.16		13	מִרְעֶה	feeding place, pasture.
 H4830	H7462	1	H4830 > H7462	from	yes	0.76		10	מִרְעִית	flock, pasture.
 H4831	H4831	0	H4831	from	yes		name	1	מַרְעֲלָה	Maralah.
@@ -4874,12 +4877,12 @@ H4928	H4928	0	H4928	feminine of	yes			4	מִשְׁמַעַת	bidding, guard, obe
 H4929	H8104	1	H4929 > H8104	from	yes	0.27		22	מִשְׁמָר	diligence, guard, office, prison, ward, watch.
 H4930	H4930	0	H4930					1	מַשְׂמְרָה	nail.
 H4931	H8104	2	H4931 > H4929 > H8104	feminine of	yes	0.17		78	מִשְׁמֶרֶת	charge, keep, or to be kept, office, ordinace, safeguard, wa
-H4932	H8138	1	H4932 > H8138	from	yes	0.18		35	מִשְׁנֶה	college, copy, double, fatlings, next, second (order), twice
+H4932	H8145	1	H4932 > H8145	from	yes	0.30	override	35	מִשְׁנֶה	college, copy, double, fatlings, next, second (order), twice
 H4933	H8155	1	H4933 > H8155	from	yes	0.63		6	מְשִׁסָּה	booty, spoil.
 H4934	H8168	1	H4934 > H8168	the same as	yes	0.24		1	מִשְׁעוֹל	path.
 H4935	H8159	1	H4935 > H8159	from	yes	0.54	hedged	1	מִשְׁעִי	to supple.
 H4936	H4936	0	H4936	from	yes		hedged, name	1	מִשְׁעָם	Misham.
-H4937	H8172	1	H4937 > H8172	from	yes	0.41		5	מִשְׁעֵן	stay.
+H4937	H8172	1	H4937 > H8172	from	yes	0.40		5	מִשְׁעֵן	stay.
 H4938	H8172	2	H4938 > H4937 > H8172	feminine of	yes	0.15		12	מִשְׁעֵנָה	staff.
 H4939	H4939	0	H4939	from	near		near letters	1	מִשְׂפָּח	oppression.
 H4940	H4940	0	H4940	from	yes			303	מִשְׁפָּחָה	family, kind(-red).
@@ -4979,7 +4982,7 @@ H5035	H5035	0	H5035	from	yes		override	27	נֶבֶל	bottle, pitcher, psaltery, 
 H5035A	H5035A	0	H5035A				override	11	נֵ֫בֶל	a skin of
 H5036	H5034	1	H5036 > H5034	from	yes	0.22		18	נָבָל	fool(-ish, -ish man, -ish woman), vile person.
 H5037	H5037	0	H5037	the same as	yes		name	22	נָבָל	Nabal.
-H5038	H5034	1	H5038 > H5034	from	yes	0.00		48	נְבֵלָה	(dead) body, (dead) carcase, dead of itself, which died, (be
+H5038	H5034B	1	H5038 > H5034B	from	yes	0.00	override	48	נְבֵלָה	(dead) body, (dead) carcase, dead of itself, which died, (be
 H5039	H5034	2	H5039 > H5036 > H5034	feminine of	yes	0.40		13	נְבָלָה	folly, vile, villany.
 H5040	H5034	2	H5040 > H5036 > H5034	from	yes	0.24		1	נַבְלוּת	lewdness.
 H5041	H5041	0	H5041				name	1	נְבַלָּט	Neballat.
@@ -4989,8 +4992,8 @@ H5044	H5044	0	H5044				name	1	נִבְשָׁן	Nibshan.
 H5045	H5045	0	H5045					112	נֶגֶב	south (country, side, -ward).
 H5046	H5046	0	H5046					371	נָגַד	bewray, [idiom] certainly, certify, declare(-ing), denounce,
 H5047	H5046	1	H5047 > H5046	corresponding to	aramaic	0.00		1	נְגַד	issue.
-H5048	H5046	1	H5048 > H5046	from	yes	0.18		151	נֶגֶד	about, (over) against, [idiom] aloof, [idiom] far (off), [id
-H5049	H5046	2	H5049 > H5048 > H5046	corresponding to	aramaic	0.49		1	נֶגֶד	toward.
+H5048	H5048	0	H5048	from	yes		override	151	נֶגֶד	about, (over) against, [idiom] aloof, [idiom] far (off), [id
+H5049	H5048	1	H5049 > H5048	corresponding to	aramaic	0.49		1	נֶגֶד	toward.
 H5050	H5050	0	H5050					6	נָגַהּ	(en-) lighten, (cause to) shine.
 H5051	H5050	1	H5051 > H5050	from	yes	0.16		19	נֹגַהּ	bright(-ness), light, (clear) shining.
 H5052	H5052	0	H5052	the same as	yes		name	2	נֹגַהּ	Nogah.
@@ -4998,7 +5001,7 @@ H5053	H5050	2	H5053 > H5051 > H5050	corresponding to	aramaic	0.00		1	נֹגַה�
 H5054	H5050	2	H5054 > H5051 > H5050	feminine of	yes	0.00		1	נְגֹהָה	brightness.
 H5055	H5055	0	H5055					11	נָגַח	gore, push (down, -ing).
 H5056	H5055	1	H5056 > H5055	from	yes	0.19		2	נַגָּח	used (wont) to push.
-H5057	H5046	1	H5057 > H5046	from	yes	0.05		45	נָגִיד	captain, chief, excellent thing, (chief) governor, leader, n
+H5057	H5057	0	H5057	from	yes		override	45	נָגִיד	captain, chief, excellent thing, (chief) governor, leader, n
 H5058	H5059	1	H5058 > H5059	from	yes	0.27		14	נְגִינָה	stringed instrument, musick, Neginoth (plural), song.
 H5059	H5059	0	H5059					15	נָגַן	player on instruments, sing to the stringed instruments, mel
 H5060	H5060	0	H5060					150	נָגַע	beat, ([idiom] be able to) bring (down), cast, come (nigh), 
@@ -5034,7 +5037,7 @@ H5089	H5089	0	H5089					1	נֹהַּ	wailing.
 H5090	H5090	0	H5090					31	נָהַג	acquaint, bring (away), carry away, drive (away), lead (away
 H5091	H5091	0	H5091					3	נָהָה	lament, wail.
 H5092	H5091	1	H5092 > H5091	from	yes	0.26		7	נְהִי	lamentation, wailing.
-H5094	H5102	2	H5094 > H5105 > H5102	the same as	aramaic	0.26		3	נְהִיר	light.
+H5094	H5102B	1	H5094 > H5102B	the same as	aramaic	0.00	override	3	נְהִיר	light.
 H5095	H5095	0	H5095					10	נָהַל	carry, feed, guide, lead (gently, on).
 H5096	H5096	0	H5096	the same as	yes		name	3	נַהֲלָל	Nahalal, Nahallal, Nahalol.
 H5097	H5095	1	H5097 > H5095	from	yes	0.00		1	נַהֲלֹל	bush.
@@ -5115,7 +5118,7 @@ H5171	H5171	0	H5171	the same as	yes		name	2	נַחֲרַי	Naharai, Nahari.
 H5172	H5172	0	H5172					11	נָחַשׁ	[idiom] certainly, divine, enchanter, (use) [idiom] enchantm
 H5173	H5172	1	H5173 > H5172	from	yes	0.31		2	נַחַשׁ	enchantment.
 H5174	H5153	2	H5174 > H5154 > H5153	corresponding to	aramaic	1.00		9	נְחָשׁ	brass.
-H5175	H5172	1	H5175 > H5172	from	yes	0.35		31	נָחָשׁ	serpent.
+H5175	H5175	0	H5175	from	yes		override	31	נָחָשׁ	serpent.
 H5176	H5176	0	H5176	the same as	yes		name	10	נָחָשׁ	Nahash.
 H5177	H5177	0	H5177	from	yes		name	10	נַחְשׁוֹן	Naashon, Nahshon.
 H5178	H5178	0	H5178					140	נְחֹשֶׁת	brasen, brass, chain, copper, fetter (of brass), filthiness,
@@ -5195,7 +5198,7 @@ H5253	H5253	0	H5253					9	נָסַג	departing away, remove, take (hold), turn a
 H5254	H5254	0	H5254					36	נָסָה	adventure, assay, prove, tempt, try.
 H5255	H5255	0	H5255					4	נָסַח	destroy, pluck, root.
 H5256	H5255	1	H5256 > H5255	corresponding to	aramaic	0.50		1	נְסַח	pull down.
-H5257	H5258	1	H5257 > H5258	from	yes	0.30		2	נְסִיךְ	drink offering, duke, prince(-ipal).
+H5257	H5258	1	H5257 > H5258	from	yes	0.31		2	נְסִיךְ	drink offering, duke, prince(-ipal).
 H5257B	H5257B	0	H5257B				override	4	נָסִיךְ	princes of
 H5258	H5258	0	H5258					23	נָסַךְ	cover, melt, offer, (cause to) pour (out), set (up).
 H5258B	H5258B	0	H5258B				override	2	נָסַךְ	i have installed
@@ -5289,7 +5292,7 @@ H5343	H5352	1	H5343 > H5352	corresponding to	aramaic	0.48		1	נְקֵא	pure.
 H5344	H5344	0	H5344					19	נָקַב	appoint, blaspheme, bore, curse, express, with holes, name, 
 H5345	H5345	0	H5345					1	נֶקֶב	pipe.
 H5346	H5346	0	H5346	the same as	yes		name	1	נֶקֶב	Nekeb.
-H5347	H5344	1	H5347 > H5344	from	yes	0.00		22	נְקֵבָה	female.
+H5347	H5347	0	H5347	from	yes		override	22	נְקֵבָה	female.
 H5348	H5348	0	H5348					9	נָקֹד	speckled.
 H5349	H5348	1	H5349 > H5348	the same as	yes	0.50		2	נֹקֵד	herdman, sheepmaster.
 H5350	H5348	1	H5350 > H5348	the same as	yes	0.00		3	נִקֻּד	cracknel, mouldy.
@@ -5420,7 +5423,7 @@ H5471	H5471	0	H5471				name	1	סוֹא	So.
 H5472	H5472	0	H5472					14	סוּג	backslider, drive, go back, turn (away, back).
 H5473	H5473	0	H5473	identical with	yes		hedged	1	סוּג	set about.
 H5474	H5462	1	H5474 > H5462	from	yes	0.25		1	סוּגַר	ward.
-H5475	H3245	1	H5475 > H3245	from	yes	0.15		21	סוֹד	assembly, consel, inward, secret (counsel).
+H5475	H5475	0	H5475	from	yes		override	21	סוֹד	assembly, consel, inward, secret (counsel).
 H5476	H5476	0	H5476	from	yes		name	1	סוֹדִי	Sodi.
 H5477	H5477	0	H5477				name	1	סוּחַ	Suah.
 H5478	H5478	0	H5478	the same as	yes			1	סוּחָה	torn.
@@ -5657,7 +5660,7 @@ H5705	H5704	1	H5705 > H5704	corresponding to	aramaic	0.93		35	עַד	[idiom] and
 H5706	H5706	0	H5706	the same as	yes			2	עַד	prey.
 H5707	H5749	1	H5707 > H5749	contracted from	yes	0.54		70	עֵד	witness.
 H5708	H5708	0	H5708					1	עֵד	filthy.
-H5709	H5710	1	H5709 > H5710	corresponding to	aramaic	0.82		9	עֲדָא	alter, depart, pass (away), remove, take (away).
+H5709	H5710A	1	H5709 > H5710A	corresponding to	aramaic	0.86	override	9	עֲדָא	alter, depart, pass (away), remove, take (away).
 H5710	H5710	0	H5710					8	עָדָה	adorn, deck (self), pass by, take away.
 H5710A	H5710A	0	H5710A				override	2	עָדָה	it passes by
 H5711	H5711	0	H5711	from	yes		name	8	עָדָה	Adah.
@@ -5690,7 +5693,7 @@ H5737	H5737	0	H5737					7	עֲדַר	dig, fail, keep (rank), lack.
 H5737A	H5737A	0	H5737A				override	2	עָדַר	help
 H5737B	H5737B	0	H5737B				override	2	עָדַר	it will be hoed
 H5738	H5738	0	H5738	from	yes		name	1	עֶדֶר	Ader.
-H5739	H5737	1	H5739 > H5737	from	yes	0.34		38	עֵדֶר	drove, flock, herd.
+H5739	H5739	0	H5739	from	yes		override	38	עֵדֶר	drove, flock, herd.
 H5740	H5740	0	H5740	the same as	yes		name	3	עֵדֶר	Edar, Eder.
 H5741	H5741	0	H5741				name	2	עַדְרִיאֵל	Adriel.
 H5742	H5742	0	H5742					4	עָדָשׁ	lentile.
@@ -5819,7 +5822,9 @@ H5865	H5865	0	H5865					1	עֵילוֹם	ever.
 H5866	H5866	0	H5866	from	yes		name	1	עִילַי	Ilai.
 H5867	H5867	0	H5867	from	yes		hedged, name	28	עֵילָם	Elam.
 H5868	H5868	0	H5868					1	עֲיָם	mighty.
-H5869	H5869	0	H5869					887	עַיִן	affliction, outward appearance, [phrase] before, [phrase] th
+H5869	H5869	0	H5869					867	עַיִן	affliction, outward appearance, [phrase] before, [phrase] th
+H5869B	H4599	1	H5869B > H4599			0.40	override	3	עַ֫יִן	spring
+H5869M	H4599	1	H5869M > H4599			0.40	override	17	עַ֫יִן	spring
 H5870	H5869	1	H5870 > H5869	corresponding to	aramaic	1.00		5	עַיִן	eye.
 H5871	H5871	0	H5871	the same as	yes		name	5	עַיִן	Ain.
 H5872	H5872	0	H5872				name	12	עֵין גֶּדִי	En-gedi.
@@ -5838,7 +5843,7 @@ H5884	H5884	0	H5884				name	2	עֵין רִמּוֹן	En-rimmon.
 H5885	H5885	0	H5885				name	4	עֵין שֶׁמֶשׁ	Enshemesh.
 H5887	H5887	0	H5887				name	2	עֵין תַּפּוּחַ	En-tappuah.
 H5888	H5888	0	H5888					5	עָיֵף	be wearied.
-H5889	H5888	1	H5889 > H5888	from	yes	0.45		17	עָיֵף	faint, thirsty, weary.
+H5889	H5888	1	H5889 > H5888	from	yes	0.46		17	עָיֵף	faint, thirsty, weary.
 H5890	H5775	2	H5890 > H5774 > H5775	feminine from	yes	0.25		2	עֵיפָה	darkness.
 H5891	H5891	0	H5891	the same as	yes		name	5	עֵיפָה	Ephah.
 H5892	H5892	0	H5892	from	yes			1090	עִיר	Ai (from margin), city, court (from margin), town.
@@ -5871,7 +5876,7 @@ H5919	H5919	0	H5919					1	עַכְשׁוּב	adder.
 H5920	H5920	0	H5920	from	yes			4	עַל	above, high, most High.
 H5921	H5921	0	H5921	the same as	yes			5774	עַל	above, according to(-ly), after, (as) against, among, and, [
 H5922	H5921	1	H5922 > H5921	corresponding to	aramaic	0.71		104	עַל	about, against, concerning, for, (there-) fore, from, in, [i
-H5923	H5953	1	H5923 > H5953	from	yes	0.33		40	עֹל	yoke.
+H5923	H5923	0	H5923	from	yes		override	40	עֹל	yoke.
 H5924	H5927	4	H5924 > H5922 > H5921 > H5920 > H5927	from	aramaic	0.41		1	עֵלָּא	over.
 H5925	H5925	0	H5925	feminine of	yes		name	1	עֻלָּא	Ulla.
 H5926	H5926	0	H5926					1	עִלֵּג	stammerer.
@@ -6033,10 +6038,10 @@ H6076	H6075	1	H6076 > H6075	from	yes	0.00		3	עֹפֶל	emerod, fort, strong hol
 H6077	H6077	0	H6077	the same as	yes		name	5	עֹפֶל	Ophel.
 H6078	H6078	0	H6078				name	1	עׇפְנִי	Ophni.
 H6079	H6079	0	H6079	from	yes			10	עַפְעַף	dawning, eye-lid.
-H6080	H6080	0	H6080	denominative from	yes		override	1	עָפַר	cast (dust).
+H6080	H6083	1	H6080 > H6083	denominative from	yes	0.58		1	עָפַר	cast (dust).
 H6081	H6081	0	H6081	variation of	yes		hedged, name	4	עֵפֶר	Epher.
 H6082	H6082	0	H6082	from	yes		override	5	עֹפֶר	young roe (hart).
-H6083	H6080	1	H6083 > H6080	from	yes	0.58		110	עָפָר	ashes, dust, earth, ground, morter, powder, rubbish.
+H6083	H6083	0	H6083	from	yes			110	עָפָר	ashes, dust, earth, ground, morter, powder, rubbish.
 H6084	H6084	0	H6084	feminine of	yes		name	8	עׇפְרָה	Ophrah.
 H6085	H6085	0	H6085	the same as	yes		name	14	עֶפְרוֹן	Ephron, Ephrain (from the margin).
 H6086	H6086	0	H6086	from	yes			330	עֵץ	[phrase] carpenter, gallows, helve, [phrase] pine, plank, st
@@ -6113,7 +6118,7 @@ H6154B	H6154B	0	H6154B				override	9	עֵ֫רֶב	woof
 H6155	H6155	0	H6155	from	yes		override	5	עָרָב	willow.
 H6156	H6149	1	H6156 > H6149	from	yes	1.00		2	עָרֵב	sweet.
 H6157	H6148	1	H6157 > H6148	from	yes	0.00		9	עָרֹב	divers sorts of flies, swarm.
-H6158	H6150	1	H6158 > H6150	from	yes	0.31		10	עֹרֵב	raven.
+H6158	H6158	0	H6158	from	yes		override	10	עֹרֵב	raven.
 H6159	H6159	0	H6159	the same as	yes		name	7	עֹרֵב	Oreb.
 H6160	H6160	0	H6160	from	yes		name	61	עֲרָבָה	Arabah, champaign, desert, evening, heaven, plain, wildernes
 H6161	H6161	0	H6161					2	עֲרֻבָּה	pledge, surety.
@@ -6214,7 +6219,7 @@ H6256	H6256	0	H6256					296	עֵת	[phrase] after, (al-) ways, [idiom] certain, 
 H6257	H6257	0	H6257					2	עָתַד	make fit, be ready to become.
 H6258	H6256	1	H6258 > H6256	from	yes	0.30		433	עַתָּה	henceforth, now, straightway, this time, whereas.
 H6259	H6257	1	H6259 > H6257	participle of	yes	1.00		1	עָתוּד	ready.
-H6260	H6257	1	H6260 > H6257	from	yes	0.21		29	עַתּוּד	chief one, (he) goat, ram.
+H6260	H6260	0	H6260	from	yes		override	29	עַתּוּד	chief one, (he) goat, ram.
 H6261	H6256	1	H6261 > H6256	from	yes	0.00	override	1	עִתִּי	fit.
 H6262	H6262	0	H6262				name	4	עַתַּי	Attai.
 H6263	H6257	2	H6263 > H6264 > H6257	corresponding to	aramaic	1.00		1	עֲתִיד	ready.
@@ -6394,8 +6399,8 @@ H6437	H6437	0	H6437					135	פָּנָה	appear, at (even-) tide, behold, cast o
 H6438	H6434	1	H6438 > H6434	feminine of	yes	0.50		29	פִּנָּה	bulwark, chief, corner, stay, tower.
 H6439	H6439	0	H6439				name	9	פְּנוּאֵל	Peniel, Penuel.
 H6440	H6440	0	H6440	from	yes		override	2127	פָּנִים	[phrase] accept, a-(be-) fore(-time), against, anger, [idiom
-H6441	H6440	1	H6441 > H6440	from	yes	0.29		13	פְּנִימָה	(with-) in(-ner part, -ward).
-H6442	H6440	1	H6442 > H6440	from	yes	0.31		32	פְּנִימִי	(with-) in(-ner, -ward).
+H6441	H6442	1	H6441 > H6442	from	yes	0.73	override	13	פְּנִימָה	(with-) in(-ner part, -ward).
+H6442	H6442	0	H6442	from	yes		override	32	פְּנִימִי	(with-) in(-ner, -ward).
 H6443	H6443	0	H6443	the same as	yes			6	פָּנִין	ruby.
 H6444	H6444	0	H6444	feminine from	yes		hedged, name	3	פְּנִנָּה	Peninnah.
 H6445	H6445	0	H6445					1	פָּנַק	bring up.
@@ -6857,7 +6862,7 @@ H6889	H6889	0	H6889	from	near		hedged, near letters, name	1	צֶרֶת	Zereth.
 H6890	H6890	0	H6890				name	2	צֶרֶת הַשַּׁחַר	Zareth-shahar.
 H6891	H6891	0	H6891				name	3	צָרְתָן	Zarthan. q
 H6892	H6958	1	H6892 > H6958	from	yes	1.00		4	קֵא	vomit.
-H6893	H6958	1	H6893 > H6958	from	yes	0.31		5	קָאַת	cormorant.
+H6893	H6893	0	H6893	from	yes		override	5	קָאַת	cormorant.
 H6894	H6894	0	H6894	from	yes			1	קַב	cab.
 H6895	H6895	0	H6895					14	קָבַב	[idiom] at all, curse.
 H6896	H6896	0	H6896	from	yes			1	קֵבָה	maw.
@@ -7035,7 +7040,7 @@ H7066	H7069	1	H7066 > H7069	corresponding to	aramaic	1.00		1	קְנָא	buy.
 H7067	H7065	1	H7067 > H7065	from	yes	1.00		6	קַנָּא	jealous. Compare H7072 (קַנּוֹא).
 H7068	H7065	1	H7068 > H7065	from	yes	0.61		43	קִנְאָה	envy(-ied), jealousy, [idiom] sake, zeal.
 H7069	H7069	0	H7069					84	קָנָה	attain, buy(-er), teach to keep cattle, get, provoke to jeal
-H7070	H7069	1	H7070 > H7069	from	yes	0.05		62	קָנֶה	balance, bone, branch, calamus, cane, reed, [idiom] spearman
+H7070	H7070	0	H7070	from	yes		override	62	קָנֶה	balance, bone, branch, calamus, cane, reed, [idiom] spearman
 H7071	H7071	0	H7071	feminine of	yes		name	3	קָנָה	Kanah.
 H7072	H7072	0	H7072					2	קַנּוֹא	jealous.
 H7073	H7073	0	H7073				name	11	קְנַז	Kenaz.
@@ -7051,7 +7056,7 @@ H7082	H7082	0	H7082					1	קָסַס	cut off.
 H7083	H7083	0	H7083					3	קֶסֶת	inkhorn.
 H7084	H7084	0	H7084	from	near		hedged, near letters, name	18	קְעִילָה	Keilah.
 H7085	H7085	0	H7085	the same as	yes			1	קַעֲקַע	[phrase] mark.
-H7086	H7167	1	H7086 > H7167	from	near	0.24	hedged, near letters	17	קְעָרָה	charger, dish.
+H7086	H7086	0	H7086	from	near		override, hedged, near letters	17	קְעָרָה	charger, dish.
 H7087	H7087	0	H7087					4	קָפָא	congeal, curdle, dark, settle.
 H7088	H7088	0	H7088					1	קָפַד	cut off.
 H7089	H7088	1	H7089 > H7088	from	yes	0.00		1	קְפָדָה	destruction.
@@ -7076,7 +7081,8 @@ H7106	H7106	0	H7106					2	קָצַע	cause to scrape, corner.
 H7107	H7107	0	H7107					34	קָצַף	(be) anger(-ry), displease, fret self, (provoke to) wrath (c
 H7108	H7107	1	H7108 > H7107	corresponding to	aramaic	0.00		1	קְצַף	be furious.
 H7109	H7107	2	H7109 > H7108 > H7107	from	aramaic	1.00		1	קְצַף	wrath.
-H7110	H7107	1	H7110 > H7107	from	yes	0.28		29	קֶצֶף	foam, indignation, [idiom] sore, wrath.
+H7110	H7107	1	H7110 > H7107	from	yes	0.28		28	קֶצֶף	foam, indignation, [idiom] sore, wrath.
+H7110B	H7110B	0	H7110B				override	1	קֶ֫צֶף	a twig
 H7111	H7107	1	H7111 > H7107	from	yes	0.00		1	קְצָפָה	bark(-ed).
 H7112	H7112	0	H7112					14	קָצַץ	cut (asunder, in pieces, in sunder, off), [idiom] utmost.
 H7113	H7112	1	H7113 > H7112	corresponding to	aramaic	1.00		1	קְצַץ	cut off.
@@ -7096,7 +7102,7 @@ H7126	H7126	0	H7126					280	קָרַב	(cause to) approach, (cause to) bring (fo
 H7127	H7126	1	H7127 > H7126	corresponding to	aramaic	1.00		9	קְרֵב	approach, come (near, nigh), draw near.
 H7128	H7126	1	H7128 > H7126	from	yes	0.00		9	קְרָב	battle, war.
 H7129	H7126	2	H7129 > H7128 > H7126	corresponding to	aramaic	0.00		1	קְרָב	war.
-H7130	H7126	1	H7130 > H7126	from	yes	0.00		227	קֶרֶב	[idiom] among, [idiom] before, bowels, [idiom] unto charge, 
+H7130	H7130	0	H7130	from	yes		override	227	קֶרֶב	[idiom] among, [idiom] before, bowels, [idiom] unto charge, 
 H7131	H7126	1	H7131 > H7126	from	yes	1.00		12	קָרֵב	approach, come (near, nigh), draw near.
 H7132	H7126	1	H7132 > H7126	from	yes	1.00		2	קְרָבָה	approaching, draw near.
 H7133	H7126	1	H7133 > H7126	from	yes	0.34		82	קׇרְבָּן	oblation, that is offered, offering.
@@ -7107,7 +7113,7 @@ H7136B	H7136B	0	H7136B				override	5	קָרָה	make beams for
 H7137	H7136	1	H7137 > H7136	from	yes	0.13		1	קָרֶה	uncleanness that chanceth.
 H7138	H7126	1	H7138 > H7126	from	yes	0.34		77	קָרוֹב	allied, approach, at hand, [phrase] any of kin, kinsfold(-sm
 H7139	H7139	0	H7139					5	קָרַח	make (self) bald.
-H7140	H7139	1	H7140 > H7139	from	yes	0.29		7	קֶרַח	crystal, frost, ice.
+H7140	H7140	0	H7140	from	yes		override	7	קֶרַח	crystal, frost, ice.
 H7141	H7141	0	H7141	from	yes		name	37	קֹרַח	Korah.
 H7142	H7139	1	H7142 > H7139	from	yes	0.38		3	קֵרֵחַ	bald (head).
 H7143	H7143	0	H7143	from	yes		name	14	קָרֵחַ	Careah, Kareah.
@@ -7185,7 +7191,7 @@ H7215	H7215	0	H7215	from	yes		override	2	רָאמָה	coral.
 H7216	H7216	0	H7216	plural of	yes		name	4	רָאמוֹת	Ramoth.
 H7217	H7218	1	H7217 > H7218	corresponding to	aramaic	1.00		14	רֵאשׁ	chief, head, sum.
 H7218	H7218	0	H7218					600	רֹאשׁ	band, beginning, captain, chapiter, chief(-est place, man, t
-H7219	H7218	1	H7219 > H7218	the same as	yes	0.07	hedged	12	רֹאשׁ	gall, hemlock, poison, venom.
+H7219	H7219	0	H7219	the same as	yes		override, hedged	12	רֹאשׁ	gall, hemlock, poison, venom.
 H7220	H7220	0	H7220	the same as	yes		hedged, name	1	רֹאשׁ	Rosh.
 H7221	H7218	1	H7221 > H7218	the same as	yes	1.00		1	רִאשָׁה	beginning.
 H7222	H7218	1	H7222 > H7218	feminine of	yes	0.52		1	רֹאשָׁה	head(-stone).
@@ -7233,7 +7239,7 @@ H7263	H7263	0	H7263					2	רֶגֶב	clod.
 H7264	H7264	0	H7264					41	רָגַז	be afraid, stand in awe, disquiet, fall out, fret, move, pro
 H7265	H7264	1	H7265 > H7264	corresponding to	aramaic	0.75		1	רְגַז	provoke unto wrath.
 H7266	H7264	2	H7266 > H7265 > H7264	from	aramaic	1.00		1	רְגַז	rage.
-H7267	H7264	1	H7267 > H7264	from	yes	0.36		7	רֹגֶז	fear, noise, rage, trouble(-ing), wrath.
+H7267	H7264	1	H7267 > H7264	from	yes	0.35		7	רֹגֶז	fear, noise, rage, trouble(-ing), wrath.
 H7268	H7264	1	H7268 > H7264	intensive from	yes	0.40		1	רַגָּז	trembling.
 H7269	H7264	2	H7269 > H7267 > H7264	feminine of	yes	0.40		1	רׇגְזָה	trembling.
 H7270	H7272	1	H7270 > H7272	denominative from	yes	0.00		25	רָגַל	backbite, search, slander, (e-) spy (out), teach to go, view
@@ -7431,12 +7437,12 @@ H7460	H7460	0	H7460					3	רָעַד	tremble.
 H7461	H7460	1	H7461 > H7460	from	yes	1.00		6	רַעַד	trembling.
 H7462	H7462	0	H7462					171	רָעָה	[idiom] break, companion, keep company with, devour, eat up,
 H7462C	H7453	1	H7462C > H7453			0.17	override	6	רָעָה	one who associates with
-H7463	H7462	1	H7463 > H7462	from	yes	0.62		3	רֵעֶה	friend.
+H7463	H7453	1	H7463 > H7453	from	yes	0.62	override	3	רֵעֶה	friend.
 H7464	H7453	1	H7464 > H7453	feminine of	yes	0.76		3	רֵעָה	companion, fellow.
 H7465	H7465	0	H7465					1	רֹעָה	broken, utterly.
 H7466	H7466	0	H7466				name	5	רְעוּ	Reu.
 H7467	H7467	0	H7467				name	11	רְעוּאֵל	Raguel, Reuel.
-H7468	H7462	1	H7468 > H7462	from	yes	0.27		6	רְעוּת	[phrase] another, mate, neighbour.
+H7468	H7453	1	H7468 > H7453	from	yes	0.25	override	6	רְעוּת	[phrase] another, mate, neighbour.
 H7469	H7469	0	H7469	from	yes		hedged	7	רְעוּת	vexation.
 H7470	H7469	1	H7470 > H7469	corresponding to	aramaic	0.00		2	רְעוּת	pleasure, will.
 H7471	H7462	1	H7471 > H7462	from	yes	1.00		1	רְעִי	pasture.
@@ -7570,7 +7576,7 @@ H7599	H7599	0	H7599					5	שָׁאַן	be at ease, be quiet, rest. See also H105
 H7600	H7599	1	H7600 > H7599	from	yes	0.33		10	שַׁאֲנָן	that is at ease, quiet, tumult. Compare H7946 (שַׁלְאֲנָן).
 H7602	H7602	0	H7602					8	שָׁאַף	desire (earnestly), devour, haste, pant, snuff up, swallow u
 H7602B	H7602B	0	H7602B				override	6	שָׁאַף	he has crushed
-H7603	H7604	1	H7603 > H7604	from	yes	0.28		5	שְׂאֹר	leaven.
+H7603	H7603	0	H7603	from	yes		override	5	שְׂאֹר	leaven.
 H7604	H7604	0	H7604					133	שָׁאַר	leave, (be) left, let, remain, remnant, reserve, the rest.
 H7605	H7604	1	H7605 > H7604	from	yes	0.62		26	שְׁאָר	[idiom] other, remnant, residue, rest.
 H7606	H7604	2	H7606 > H7605 > H7604	corresponding to	aramaic	0.37		12	שְׁאָר	[idiom] whatsoever more, residue, rest.
@@ -7636,7 +7642,7 @@ H7663A	H7663A	0	H7663A				override	2	שָׂבַר	examining
 H7664	H7663	1	H7664 > H7663	from	yes	1.00		2	שֵׂבֶר	hope.
 H7665	H7665	0	H7665					147	שָׁבַר	break (down, off, in pieces, up), broken (-hearted), bring t
 H7666	H7668	1	H7666 > H7668	denominative from	yes	0.21		21	שָׁבַר	buy, sell.
-H7667	H7667	0	H7667	from	yes		override	45	שֶׁבֶר	affliction, breach, breaking, broken(-footed, -handed), brui
+H7667	H7665	1	H7667 > H7665	from	yes	0.22		45	שֶׁבֶר	affliction, breach, breaking, broken(-footed, -handed), brui
 H7668	H7668	0	H7668	the same as	yes		override	9	שֶׁבֶר	corn, victuals.
 H7669	H7669	0	H7669	the same as	yes		name	1	שֶׁבֶר	Sheber.
 H7670	H7665	1	H7670 > H7665	from	yes	0.29		2	שִׁבְרוֹן	breaking, destruction.
@@ -7688,7 +7694,7 @@ H7716	H7716	0	H7716					47	שֶׂה	(lesser, small) cattle, ewe, goat, lamb, she
 H7717	H7717	0	H7717					1	שָׂהֵד	record.
 H7718	H7718	0	H7718					11	שֹׁהַם	onyx.
 H7719	H7719	0	H7719	the same as	yes		name	1	שֹׁהַם	Shoham.
-H7720	H5469	1	H7720 > H5469	the same as	near	1.00	near letters	3	שַׂהֲרֹן	ornament, round tire like the moon.
+H7720	H7720	0	H7720	the same as	near		override, near letters	3	שַׂהֲרֹן	ornament, round tire like the moon.
 H7722	H7722	0	H7722					13	שׁוֹא	desolate(-ion), destroy, destruction, storm, wasteness.
 H7723	H7723	0	H7723	the same as	yes			53	שָׁוְא	false(-ly), lie, lying, vain, vanity.
 H7724	H7724	0	H7724	the same as	yes		name	2	שְׁוָא	Sheva.
@@ -7768,7 +7774,7 @@ H7799	H7799	0	H7799	from	yes			17	שׁוּשַׁן	lily, Shoshannim.
 H7800	H7800	0	H7800	the same as	yes		name	21	שׁוּשַׁן	Shushan.
 H7801	H7801	0	H7801				name	1	שׁוּשַׁנְכִי	Susanchites.
 H7803	H7803	0	H7803				name	4	שׁוּתֶלַח	Shuthelah.
-H7804	H5800	1	H7804 > H5800	corresponding to	aramaic	0.32		9	שְׁזַב	deliver.
+H7804	H7804	0	H7804	corresponding to	aramaic		override	9	שְׁזַב	deliver.
 H7805	H7805	0	H7805					3	שָׁזַף	look up, see.
 H7806	H7806	0	H7806					21	שָׁזַר	twine.
 H7807	H7817	1	H7807 > H7817	from	yes	0.23		1	שַׁח	[phrase] humble.
@@ -7938,7 +7944,7 @@ H7975	H7971	1	H7975 > H7971	from	yes	0.00		2	שִׁלֹחַ	Shiloah, Siloah.
 H7976	H7971	2	H7976 > H7964 > H7971	feminine of	yes	0.52		1	שִׁלֻּחָה	branch.
 H7977	H7977	0	H7977	from	yes		name	2	שִׁלְחִי	Shilhi.
 H7978	H7978	0	H7978	plural of	yes		name	1	שִׁלְחִים	Shilhim.
-H7979	H7971	1	H7979 > H7971	from	yes	0.38		71	שֻׁלְחָן	table.
+H7979	H7979	0	H7979	from	yes		override	71	שֻׁלְחָן	table.
 H7980	H7980	0	H7980					8	שָׁלַט	(bear, have) rule, have dominion, give (have) power.
 H7981	H7980	1	H7981 > H7980	corresponding to	aramaic	0.89		7	שְׁלֵט	have the mastery, have power, bear rule, be (make) ruler.
 H7982	H7982	0	H7982	from	yes		override	7	שֶׁלֶט	shield.
@@ -8028,7 +8034,7 @@ H8064	H8064	0	H8064					421	שָׁמַיִם	air, [idiom] astrologer, heaven(-s)
 H8065	H8064	1	H8065 > H8064	corresponding to	aramaic	1.00		38	שָׁמַיִן	heaven.
 H8066	H8083	1	H8066 > H8083	from	yes	1.00		28	שְׁמִינִי	eight.
 H8067	H8083	2	H8067 > H8066 > H8083	feminine of	yes	0.20		3	שְׁמִינִית	Sheminith.
-H8068	H8104	1	H8068 > H8104	from	yes	0.10		11	שָׁמִיר	adamant (stone), brier, diamond.
+H8068	H8068	0	H8068	from	yes		override	11	שָׁמִיר	adamant (stone), brier, diamond.
 H8069	H8069	0	H8069	the same as	yes		name	4	שָׁמִיר	Shamir. Compare H8053 (שָׁמוּר).
 H8070	H8070	0	H8070	from	yes		hedged, name	4	שְׁמִירָמוֹת	Shemiramoth.
 H8071	H8071	0	H8071	feminine of	near		near letters	29	שִׂמְלָה	apparel, cloth(-es, -ing), garment, raiment. Compare H8008 (
@@ -8064,7 +8070,7 @@ H8101	H8101	0	H8101	patronymically from	yes		name	1	שִׁמְעָתִי	Shimeat
 H8102	H8102	0	H8102					2	שֶׁמֶץ	a little.
 H8103	H8102	1	H8103 > H8102	feminine of	yes	0.00		1	שִׁמְצָה	shame.
 H8104	H8104	0	H8104					469	שָׁמַר	beward, be circumspect, take heed (to self), keep(-er, self)
-H8105	H8104	1	H8105 > H8104	from	yes	0.09		5	שֶׁמֶר	dregs, (wines on the) lees.
+H8105	H8105	0	H8105	from	yes		override	5	שֶׁמֶר	dregs, (wines on the) lees.
 H8106	H8106	0	H8106	the same as	yes		name	5	שֶׁמֶר	Shamer, Shemer.
 H8107	H8104	1	H8107 > H8104	from	yes	0.51		2	שִׁמֻּר	[idiom] be (much) observed.
 H8108	H8104	1	H8108 > H8104	from	yes	1.00		1	שׇׁמְרָה	watch.
@@ -8100,8 +8106,8 @@ H8137	H8137	0	H8137				name	1	שֶׁנְאַצַּר	Senazar.
 H8138	H8138	0	H8138					13	שָׁנָה	do (speak, strike) again, alter, double, (be given to) chang
 H8138B	H8145	1	H8138B > H8145			0.00	override	9	שָׁנָה	the being repeated of
 H8139	H3462	2	H8139 > H8142 > H3462	corresponding to	aramaic	1.00		1	שְׁנָה	sleep.
-H8140	H8138	2	H8140 > H8141 > H8138	corresponding to	aramaic	0.25		7	שְׁנָה	year.
-H8141	H8138	1	H8141 > H8138	from	yes	0.10		877	שָׁנֶה	[phrase] whole age, [idiom] long, [phrase] old, year([idiom]
+H8140	H8141	1	H8140 > H8141	corresponding to	aramaic	1.00		7	שְׁנָה	year.
+H8141	H8141	0	H8141	from	yes		override	877	שָׁנֶה	[phrase] whole age, [idiom] long, [phrase] old, year([idiom]
 H8142	H3462	1	H8142 > H3462	from	yes	1.00		23	שֵׁנָה	sleep.
 H8143	H8127	1	H8143 > H8127	from	yes	0.41		2	שֶׁנְהַבִּים	ivory.
 H8144	H8144	0	H8144					42	שָׁנִי	crimson, scarlet (thread).
@@ -8210,8 +8216,8 @@ H8242	H8242	0	H8242	from	yes			49	שַׂק	sack(-cloth, -clothes).
 H8243	H7785	1	H8243 > H7785	corresponding to	aramaic	1.00		1	שָׁק	leg.
 H8244	H8244	0	H8244					1	שָׂקַד	bind.
 H8245	H8245	0	H8245					12	שָׁקַד	hasten, remain, wake, watch (for).
-H8246	H8245	2	H8246 > H8247 > H8245	denominative from	yes	0.00		6	שָׁקַד	make like (unto, after the fashion of) almonds.
-H8247	H8245	1	H8247 > H8245	from	yes	0.00		4	שָׁקֵד	almond (tree).
+H8246	H8247	1	H8246 > H8247	denominative from	yes	0.18	override	6	שָׁקַד	make like (unto, after the fashion of) almonds.
+H8247	H8247	0	H8247	from	yes		override	4	שָׁקֵד	almond (tree).
 H8248	H8248	0	H8248					61	שָׁקָה	cause to (give, give to, let, make to) drink, drown, moisten
 H8249	H8248	1	H8249 > H8248	from	yes	0.27		1	שִׁקֻּו	drink.
 H8250	H8248	1	H8250 > H8248	from	yes	0.35		2	שִׁקּוּי	drink, marrow.
@@ -8418,7 +8424,7 @@ H8454	H8454	0	H8454					12	תּוּשִׁיָּה	enterprise, that which (thing 
 H8455	H8455	0	H8455					1	תּוֹתָח	darts.
 H8456	H8456	0	H8456					1	תָּזַז	cut down.
 H8457	H2181	1	H8457 > H2181	from	yes	1.00		20	תַּזְנוּת	fornication, whoredom.
-H8458	H2254	1	H8458 > H2254	from	yes	0.00		6	תַּחְבֻּלָה	good advice, (wise) counsels.
+H8458	H2256	1	H8458 > H2256	from	yes	0.00	override	6	תַּחְבֻּלָה	good advice, (wise) counsels.
 H8459	H8459	0	H8459				name	1	תֹּחוּ	Tohu.
 H8460	H8478	1	H8460 > H8478	corresponding to	aramaic	1.00		5	תְּחוֹת	under.
 H8461	H8461	0	H8461				name	1	תַּחְכְּמֹנִי	Tachmonite.

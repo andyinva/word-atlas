@@ -1,0 +1,632 @@
+THE ECHOES OF THE HEBREW OLD TESTAMENT  (echoes_scan.py)
+an echo: in 2 or more books and in no more than 6 verses; by word family, in Hebrew word order
+11865 phrases (4155 of 2 words, 4007 of 3 words, 959 of 4 words, 367 of 5 words, 2377 of 6 words)
+654 rare words;  24844 pairs of verses joined across books
+
+Below, for each book, the verses joined most strongly to a verse of another book.
+shared = different words the two verses share in their echoes; the wording is
+the longest echo between them, word by word in Hebrew order.
+
+====================================================================================================
+GENESIS  (2413 links to other books)
+====================================================================================================
+  10:25   = 1 Chronicles 1:19      shared 12, 10 echoes, longest 6:  eber / he fathered / two / the son of / name / one
+  36:35   = 1 Chronicles 1:46      shared 10, 5 echoes, longest 6:  hadad / the son of / bedad / he struck down / midian / field
+  36:39   = 1 Chronicles 1:50      shared  8, 6 echoes, longest 6:  name / city / was pau / name / man / was mehetabel
+  50:25   = Exodus 13:19           shared  7, 4 echoes, longest 6:  the son of / israel / he said / enrolled men / enrolled men / god
+  6:15   = 1 Kings 7:2            shared  7, 4 echoes, longest 6:  fifty / cubits / breadth / thirty / cubits / height
+  33:19   = Joshua 24:32           shared  6, 2 echoes, longest 6:  the son of / hamor / father / shechem / hundred<s> / pieces of money
+  7:8    = Leviticus 20:25        shared  6, 4 echoes, longest 4:  the birds of / all / creeps / ground
+  3:8    = Daniel 9:10            shared  5, 1 echoes, longest 5:  hear / voice / yahweh / god / go
+  46:12   = Numbers 26:19          shared  5, 1 echoes, longest 5:  he died / er / onan / land / canaan
+  49:26   = Deuteronomy 33:16      shared  5, 1 echoes, longest 5:  head / joseph / scalp / nazirite / brother
+  1:26   = Ezekiel 38:20          shared  6, 3 echoes, longest 4:  the fish of / sea / the birds of / heavens
+  50:24   = Exodus 33:1            shared  5, 1 echoes, longest 5:  land / he swore / abraham / isaac / jacob
+
+====================================================================================================
+EXODUS  (2721 links to other books)
+====================================================================================================
+  20:10   = Deuteronomy 5:14       shared 15, 12 echoes, longest 6:  day / seventh / sabbath / yahweh / god / he did
+  20:5    = Deuteronomy 5:9        shared 12, 10 echoes, longest 6:  he bowed down / servant / yahweh / god / god / jealousy
+  27:20   = Leviticus 24:2         shared 12, 8 echoes, longest 6:  he commanded / the son of / israel / he took / oil / olive trees
+  20:4    = Deuteronomy 5:8        shared  9, 8 echoes, longest 6:  he did / idol / all / kind / heavens / he went up
+  29:23   = Leviticus 8:26         shared  9, 5 echoes, longest 6:  one / a cake of / food / oil / one / wafers of
+  29:13   = Leviticus 8:16         shared  9, 4 echoes, longest 6:  lobe / liver / two / kidneys / fat / make smoke
+  15:27   = Numbers 33:9           shared  8, 3 echoes, longest 6:  two / teen / a spring / water / seventh / palm trees
+  34:6    = Psalms 86:15           shared  8, 3 echoes, longest 6:  god / i will have compassion on / show favor to / length / anger / many
+  13:19   = Genesis 50:25          shared  7, 4 echoes, longest 6:  the son of / israel / he said / enrolled men / enrolled men / god
+  29:39   = Numbers 28:4           shared  7, 5 echoes, longest 6:  lambs / one / he did / morning / lambs / two
+  12:16   = Numbers 28:25          shared  7, 5 echoes, longest 6:  day / seventh / he called / holiness / it was / all
+  5:1    = Jeremiah 42:9          shared  6, 1 echoes, longest 6:  thus / he said / yahweh / god / israel / he sent
+
+====================================================================================================
+LEVITICUS  (2095 links to other books)
+====================================================================================================
+  24:2    = Exodus 27:20           shared 12, 8 echoes, longest 6:  he commanded / the son of / israel / he took / oil / olive trees
+  8:26   = Exodus 29:23           shared  9, 5 echoes, longest 6:  one / a cake of / food / oil / one / wafers of
+  8:16   = Exodus 29:13           shared  9, 4 echoes, longest 6:  lobe / liver / two / kidneys / fat / make smoke
+  23:27   = Numbers 29:7           shared  8, 2 echoes, longest 5:  he called / holiness / it was / you will afflict / self
+  10:1    = Numbers 16:17          shared  7, 3 echoes, longest 4:  make smoke / he will present / before / yahweh
+  23:39   = Numbers 29:12          shared  8, 3 echoes, longest 5:  five / teen / day / month / seventh
+  11:16   = Deuteronomy 14:15      shared  6, 3 echoes, longest 6:  daughters / an ostrich / violence / gull / falcon / kind
+  24:23   = Deuteronomy 34:9       shared  6, 3 echoes, longest 6:  the son of / israel / he did / he commanded / yahweh / moses
+  26:34   = 2 Chronicles 36:21     shared  6, 2 echoes, longest 6:  it will be accepted / land / sabbath / all / day / he will be appalled
+  20:25   = Genesis 7:8            shared  6, 4 echoes, longest 4:  the birds of / all / creeps / ground
+  11:5    = Deuteronomy 14:7       shared  5, 4 echoes, longest 6:  shaphan / he went up / cud / a hoof / a hoof / he will be unclean
+  4:22   = 2 Kings 17:16          shared  5, 3 echoes, longest 5:  all / he commanded / yahweh / god / he did
+
+====================================================================================================
+NUMBERS  (2511 links to other books)
+====================================================================================================
+  21:33   = Deuteronomy 3:1        shared 12, 9 echoes, longest 6:  he turned / he went up / way / bashan / he went out / og
+  21:34   = Deuteronomy 3:2        shared 12, 13 echoes, longest 6:  you be afraid / hand / he gave / all / people / land
+  3:4    = 1 Chronicles 24:2      shared  9, 3 echoes, longest 5:  the son of / it was / priest / eleazar / ithamar
+  33:9    = Exodus 15:27           shared  8, 3 echoes, longest 6:  two / teen / a spring / water / seventh / palm trees
+  29:7    = Leviticus 23:27        shared  8, 2 echoes, longest 5:  he called / holiness / it was / you will afflict / self
+  28:4    = Exodus 29:39           shared  7, 5 echoes, longest 6:  lambs / one / he did / morning / lambs / two
+  21:23   = Judges 11:20           shared  7, 5 echoes, longest 6:  sihon / israel / pass over / the border of / they gathered / sihon
+  28:25   = Exodus 12:16           shared  7, 5 echoes, longest 6:  day / seventh / he called / holiness / it was / all
+  16:17   = Leviticus 10:1         shared  7, 3 echoes, longest 4:  make smoke / he will present / before / yahweh
+  29:12   = Leviticus 23:39        shared  8, 3 echoes, longest 5:  five / teen / day / month / seventh
+  27:1    = Joshua 17:3            shared  6, 1 echoes, longest 6:  name / daughters / mahlah / noah / hoglah / milcah
+  29:40   = Deuteronomy 1:3        shared  6, 3 echoes, longest 6:  moses / the son of / israel / all / he commanded / yahweh
+
+====================================================================================================
+DEUTERONOMY  (2711 links to other books)
+====================================================================================================
+  5:14   = Exodus 20:10           shared 15, 12 echoes, longest 6:  day / seventh / sabbath / yahweh / god / he did
+  5:9    = Exodus 20:5            shared 12, 10 echoes, longest 6:  he bowed down / servant / yahweh / god / god / jealousy
+  3:1    = Numbers 21:33          shared 12, 9 echoes, longest 6:  he turned / he went up / way / bashan / he went out / og
+  3:2    = Numbers 21:34          shared 12, 13 echoes, longest 6:  you be afraid / hand / he gave / all / people / land
+  5:8    = Exodus 20:4            shared  9, 8 echoes, longest 6:  he did / idol / all / kind / heavens / he went up
+  3:20   = Joshua 1:15            shared  8, 4 echoes, longest 6:  he left / yahweh / brother / take possession of / also / land
+  11:31   = Joshua 1:11            shared  8, 9 echoes, longest 6:  pass over / jordan / he came / take possession of / land / yahweh
+  6:11   = Nehemiah 9:25          shared  8, 3 echoes, longest 4:  the house of / fill / all / good
+  26:17   = 1 Kings 2:3            shared  7, 8 echoes, longest 6:  god / go / way / keep / statutes / he commanded
+  14:15   = Leviticus 11:16        shared  6, 3 echoes, longest 6:  daughters / an ostrich / violence / gull / falcon / kind
+  34:9    = Leviticus 24:23        shared  6, 3 echoes, longest 6:  the son of / israel / he did / he commanded / yahweh / moses
+  1:3    = Numbers 29:40          shared  6, 3 echoes, longest 6:  moses / the son of / israel / all / he commanded / yahweh
+
+====================================================================================================
+JOSHUA  (1519 links to other books)
+====================================================================================================
+  15:18   = Judges 1:14            shared 10, 6 echoes, longest 6:  it was / he came / she incited / ask / father / field
+  15:16   = Judges 1:12            shared  9, 6 echoes, longest 6:  he said / caleb / he struck down / sepher / sepher / he captured
+  24:29   = Judges 2:8             shared  9, 7 echoes, longest 6:  he died / joshua / the son of / nun / servant / yahweh
+  21:5    = 1 Chronicles 6:61      shared  9, 3 echoes, longest 5:  the son of / kohath / remained / clans / the tribe of
+  21:7    = 1 Chronicles 6:63      shared 10, 5 echoes, longest 6:  the son of / merari / clans / the tribe of / reuben / the tribe of
+  1:15   = Deuteronomy 3:20       shared  8, 4 echoes, longest 6:  he left / yahweh / brother / take possession of / also / land
+  1:11   = Deuteronomy 11:31      shared  8, 9 echoes, longest 6:  pass over / jordan / he came / take possession of / land / yahweh
+  21:12   = 1 Chronicles 6:56      shared  7, 2 echoes, longest 6:  field / city / courtyard / he gave / caleb / the son of
+  24:32   = Genesis 33:19          shared  6, 2 echoes, longest 6:  the son of / hamor / father / shechem / hundred<s> / pieces of money
+  17:3    = Numbers 27:1           shared  6, 1 echoes, longest 6:  name / daughters / mahlah / noah / hoglah / milcah
+  15:2    = Numbers 34:3           shared  6, 3 echoes, longest 6:  it was / the border of / the south / the end of / sea / salt
+  20:3    = Numbers 35:11          shared  6, 4 echoes, longest 6:  they fled / there / killer / he struck down / self / inadvertence
+
+====================================================================================================
+JUDGES  (1373 links to other books)
+====================================================================================================
+  1:14   = Joshua 15:18           shared 10, 6 echoes, longest 6:  it was / he came / she incited / ask / father / field
+  1:12   = Joshua 15:16           shared  9, 6 echoes, longest 6:  he said / caleb / he struck down / sepher / sepher / he captured
+  2:8    = Joshua 24:29           shared  9, 7 echoes, longest 6:  he died / joshua / the son of / nun / servant / yahweh
+  11:20   = Numbers 21:23          shared  7, 5 echoes, longest 6:  sihon / israel / pass over / the border of / they gathered / sihon
+  2:12   = 2 Chronicles 7:22      shared  7, 3 echoes, longest 6:  they have forsaken / yahweh / god / father / he went out / land
+  2:14   = 2 Kings 13:3           shared  6, 1 echoes, longest 6:  it burned / anger / yahweh / israel / he gave / hand
+  6:8    = 1 Samuel 10:18         shared  6, 1 echoes, longest 6:  thus / he said / yahweh / god / israel / he went up
+  1:27   = 1 Chronicles 7:29      shared  6, 2 echoes, longest 6:  manasseh / beth / beth / daughters / taanach / daughters
+  2:12   = Deuteronomy 6:14       shared  5, 4 echoes, longest 6:  go / after / god / after / god / people
+  2:7    = Deuteronomy 11:7       shared  5, 2 echoes, longest 6:  see / all / he did / yahweh / great / he did
+  19:30   = Exodus 19:1            shared  5, 2 echoes, longest 5:  the son of / israel / land / egypt / day
+  2:13   = 1 Samuel 12:10         shared  5, 2 echoes, longest 5:  they have forsaken / yahweh / servant / baal / ashtaroth
+
+====================================================================================================
+RUTH  (170 links to other books)
+====================================================================================================
+  2:13   = Genesis 33:8           shared  5, 2 echoes, longest 5:  he said / he found / show favor to / eyes / lord
+  2:13   = Genesis 33:15          shared  5, 2 echoes, longest 5:  he said / he found / show favor to / eyes / lord
+  4:13   = Genesis 16:11          shared  4, 1 echoes, longest 4:  yahweh / she conceived / he fathered / the son of
+  2:2    = 1 Samuel 20:3          shared  4, 1 echoes, longest 4:  he found / show favor to / eyes / he said
+  3:4    = 1 Samuel 26:5          shared  3, 2 echoes, longest 3:  place / he lay down / there
+  3:11   = Exodus 18:21           shared  3, 1 echoes, longest 3:  people / man / strength
+  3:8    = Exodus 12:29           shared  3, 1 echoes, longest 3:  it was / the half of / night
+  4:13   = Judges 4:20            shared  3, 1 echoes, longest 3:  it was / man / he came
+  3:16   = Ezekiel 16:30          shared  3, 1 echoes, longest 3:  all / he did / man
+  4:2    = Judges 20:10           shared  3, 1 echoes, longest 3:  he took / ten / man
+  1:5    = Deuteronomy 22:22      shared  3, 1 echoes, longest 3:  he died / also / two
+  1:5    = 2 Chronicles 24:3      shared  3, 1 echoes, longest 3:  man / two / he fathered
+
+====================================================================================================
+1 SAMUEL  (1835 links to other books)
+====================================================================================================
+  31:4    = 1 Chronicles 10:4      shared 15, 9 echoes, longest 6:  he said / saul / he lifted up / articles / who drew / sword
+  31:8    = 1 Chronicles 10:8      shared 12, 5 echoes, longest 6:  it was / tomorrow / he came / the philistines / they made a raid / those slain of
+  31:1    = 1 Chronicles 10:1      shared 10, 9 echoes, longest 6:  the philistines / battle / israel / they fled / man / israel
+  10:18   = Judges 6:8             shared  6, 1 echoes, longest 6:  thus / he said / yahweh / god / israel / he went up
+  2:8    = Psalms 113:7           shared  6, 1 echoes, longest 6:  he arose / dust / poor people / dung / you will offer up / the needy
+  19:5    = 2 Samuel 23:12         shared  6, 3 echoes, longest 6:  he struck down / the philistines / he did / yahweh / save / great
+  26:5    = 2 Samuel 2:8           shared  6, 2 echoes, longest 6:  abner / the son of / ner / the commanders of / of hosts / saul
+  27:3    = 2 Samuel 2:2           shared  6, 2 echoes, longest 6:  two / man / ahinoam / jezreelite / abigail / man
+  3:11   = 2 Kings 21:12          shared  5, 2 echoes, longest 5:  all / hear / cymbals / two / ears
+  12:10   = Judges 2:13            shared  5, 2 echoes, longest 5:  they have forsaken / yahweh / servant / baal / ashtaroth
+  8:8    = Judges 10:13           shared  5, 2 echoes, longest 5:  they have forsaken / servant / god / after / therefore
+  15:2    = Jeremiah 11:22         shared  5, 2 echoes, longest 5:  thus / he said / yahweh / of hosts / enrolled men
+
+====================================================================================================
+2 SAMUEL  (1665 links to other books)
+====================================================================================================
+  23:20   = 1 Chronicles 11:22     shared 17, 16 echoes, longest 6:  the son of / jehoiada / the son of / man / strength / many
+  12:30   = 1 Chronicles 20:2      shared 15, 11 echoes, longest 6:  shekels / talents of / gold / stones / precious / it was
+  7:8    = 1 Chronicles 17:7      shared 15, 18 echoes, longest 6:  now / thus / he said / servant / david / thus
+  22:16   = Psalms 18:15           shared 10, 7 echoes, longest 6:  you will uncover / it was founded / the world / rebuke / yahweh / the breath of
+  22:31   = Psalms 18:30           shared  9, 6 echoes, longest 6:  god / unblemished / way / he said / yahweh / a metalsmith
+  20:1    = 2 Chronicles 10:16     shared  8, 4 echoes, longest 6:  a portion / david / inheritance / the son of / jesse / man
+  22:1    = Psalms 18:1            shared  8, 4 echoes, longest 6:  yahweh / the word of / song / day / deliver / yahweh
+  4:9    = 1 Kings 1:29           shared  7, 4 echoes, longest 6:  he said / life / yahweh / you will redeem / self / all
+  12:7    = 2 Kings 9:6            shared  7, 2 echoes, longest 6:  thus / he said / yahweh / god / israel / you will anoint
+  23:12   = 1 Samuel 19:5          shared  6, 3 echoes, longest 6:  he struck down / the philistines / he did / yahweh / save / great
+  2:8    = 1 Samuel 26:5          shared  6, 2 echoes, longest 6:  abner / the son of / ner / the commanders of / of hosts / saul
+  2:2    = 1 Samuel 27:3          shared  6, 2 echoes, longest 6:  two / man / ahinoam / jezreelite / abigail / man
+
+====================================================================================================
+1 KINGS  (2508 links to other books)
+====================================================================================================
+  14:21   = 2 Chronicles 12:13     shared 21, 23 echoes, longest 6:  the son of / forty / one / years / rehoboam / king
+  8:1    = 2 Chronicles 5:2       shared 19, 11 echoes, longest 6:  then / assembly / solomon / the elders of / israel / all
+  10:2    = 2 Chronicles 9:1       shared 17, 9 echoes, longest 6:  jerusalem / strength / glory / exceedingly / camels / he lifted up
+  2:11   = 1 Chronicles 29:27     shared  9, 6 echoes, longest 6:  israel / forty / years / hebron / king / seven
+  7:15   = Jeremiah 52:21         shared  9, 7 echoes, longest 6:  teen / cubits / height / he stood / one / a line of
+  14:23   = 2 Kings 17:10          shared  8, 7 echoes, longest 6:  were standing / asherah poles / all / hills / high / under
+  2:3    = Deuteronomy 26:17      shared  7, 8 echoes, longest 6:  god / go / way / keep / statutes / he commanded
+  1:29   = 2 Samuel 4:9           shared  7, 4 echoes, longest 6:  he said / life / yahweh / you will redeem / self / all
+  21:21   = 2 Kings 9:8            shared  7, 6 echoes, longest 6:  it will be cut off / ahab / one who urinates / wall / shut up / they have forsaken
+  16:5    = 2 Kings 13:8           shared  7, 2 echoes, longest 6:  he did / warriors / written / the scroll of / the word of / day
+  7:2    = Genesis 6:15           shared  7, 4 echoes, longest 6:  fifty / cubits / breadth / thirty / cubits / height
+  7:14   = Exodus 36:1            shared  6, 2 echoes, longest 6:  wisdom / understanding / you will know / he did / all / work
+
+====================================================================================================
+2 KINGS  (2087 links to other books)
+====================================================================================================
+  19:23   = Isaiah 37:24           shared 19, 13 echoes, longest 6:  reproach / the lord / he said / many / chariotry / he went up
+  19:4    = Isaiah 37:4            shared 18, 18 echoes, longest 6:  the chief / he sent / king / assyria / lord / reproach
+  23:3    = 2 Chronicles 34:31     shared 18, 21 echoes, longest 6:  he stood / king / he stood / it will be cut off / covenant / before
+  14:9    = 2 Chronicles 25:18     shared 17, 17 echoes, longest 6:  israel / amaziah / king / judah / he said / thorns
+  25:1    = Jeremiah 52:4          shared 16, 17 echoes, longest 6:  it was / years / nine / king / month / ten
+  25:4    = Jeremiah 52:7          shared 16, 13 echoes, longest 6:  night / way / the gate of / between / wall / the garden of
+  25:27   = Jeremiah 52:31         shared 16, 15 echoes, longest 6:  it was / thirty / seven / years / you will uncover / jehoiachin
+  20:13   = Isaiah 39:2            shared 16, 15 echoes, longest 6:  the house of / treasure / silver / gold / spices / oil
+  11:15   = 2 Chronicles 23:14     shared 15, 17 echoes, longest 6:  jehoiada / priest / the commanders of / hundred<s> / enrolled men / strength
+  17:10   = 1 Kings 14:23          shared  8, 7 echoes, longest 6:  were standing / asherah poles / all / hills / high / under
+  9:6    = 2 Samuel 12:7          shared  7, 2 echoes, longest 6:  thus / he said / yahweh / god / israel / you will anoint
+  9:8    = 1 Kings 21:21          shared  7, 6 echoes, longest 6:  it will be cut off / ahab / one who urinates / wall / shut up / they have forsaken
+
+====================================================================================================
+1 CHRONICLES  (1429 links to other books)
+====================================================================================================
+  11:22   = 2 Samuel 23:20         shared 17, 16 echoes, longest 6:  the son of / jehoiada / the son of / man / strength / many
+  10:4    = 1 Samuel 31:4          shared 15, 9 echoes, longest 6:  he said / saul / he lifted up / articles / who drew / sword
+  20:2    = 2 Samuel 12:30         shared 15, 11 echoes, longest 6:  shekels / talents of / gold / stones / precious / it was
+  17:7    = 2 Samuel 7:8           shared 15, 18 echoes, longest 6:  now / thus / he said / servant / david / thus
+  1:19   = Genesis 10:25          shared 12, 10 echoes, longest 6:  eber / he fathered / two / the son of / name / one
+  10:8    = 1 Samuel 31:8          shared 12, 5 echoes, longest 6:  it was / tomorrow / he came / the philistines / they made a raid / those slain of
+  1:46   = Genesis 36:35          shared 10, 5 echoes, longest 6:  hadad / the son of / bedad / he struck down / midian / field
+  10:1    = 1 Samuel 31:1          shared 10, 9 echoes, longest 6:  the philistines / battle / israel / they fled / man / israel
+  29:27   = 1 Kings 2:11           shared  9, 6 echoes, longest 6:  israel / forty / years / hebron / king / seven
+  24:2    = Numbers 3:4            shared  9, 3 echoes, longest 5:  the son of / it was / priest / eleazar / ithamar
+  6:61   = Joshua 21:5            shared  9, 3 echoes, longest 5:  the son of / kohath / remained / clans / the tribe of
+  16:36   = Psalms 106:48          shared  9, 5 echoes, longest 6:  yahweh / god / israel / perpetuity / perpetuity / he said
+
+====================================================================================================
+2 CHRONICLES  (2521 links to other books)
+====================================================================================================
+  12:13   = 1 Kings 14:21          shared 21, 23 echoes, longest 6:  the son of / forty / one / years / rehoboam / king
+  5:2    = 1 Kings 8:1            shared 19, 11 echoes, longest 6:  then / assembly / solomon / the elders of / israel / all
+  34:31   = 2 Kings 23:3           shared 18, 21 echoes, longest 6:  he stood / king / he stood / it will be cut off / covenant / before
+  36:22   = Ezra 1:1               shared 18, 20 echoes, longest 6:  years / one / cyrus / king / persia / finished
+  9:1    = 1 Kings 10:2           shared 17, 9 echoes, longest 6:  jerusalem / strength / glory / exceedingly / camels / he lifted up
+  25:18   = 2 Kings 14:9           shared 17, 17 echoes, longest 6:  israel / amaziah / king / judah / he said / thorns
+  36:23   = Ezra 1:2               shared 16, 13 echoes, longest 6:  thus / he said / cyrus / king / persia / all
+  23:14   = 2 Kings 11:15          shared 15, 17 echoes, longest 6:  jehoiada / priest / the commanders of / hundred<s> / enrolled men / strength
+  10:16   = 2 Samuel 20:1          shared  8, 4 echoes, longest 6:  a portion / david / inheritance / the son of / jesse / man
+  7:22   = Judges 2:12            shared  7, 3 echoes, longest 6:  they have forsaken / yahweh / god / father / he went out / land
+  36:21   = Leviticus 26:34        shared  6, 2 echoes, longest 6:  it will be accepted / land / sabbath / all / day / he will be appalled
+  24:12   = 1 Chronicles 23:24     shared  5, 4 echoes, longest 5:  he did / work / servant / the house of / yahweh
+
+====================================================================================================
+EZRA  (627 links to other books)
+====================================================================================================
+  1:1    = 2 Chronicles 36:22     shared 18, 20 echoes, longest 6:  years / one / cyrus / king / persia / finished
+  1:2    = 2 Chronicles 36:23     shared 16, 13 echoes, longest 6:  thus / he said / cyrus / king / persia / all
+  2:1    = Nehemiah 7:6           shared 13, 5 echoes, longest 6:  the son of / province / he went up / captivity / you will uncover / you will uncover
+  2:36   = Nehemiah 7:39          shared  9, 4 echoes, longest 6:  priest / the son of / jedaiah / the house of / jeshua / nine
+  2:61   = Nehemiah 7:63          shared  9, 7 echoes, longest 6:  the son of / hakkoz / the son of / barzillai / he took / daughters
+  6:22   = 2 Chronicles 30:21     shared  5, 3 echoes, longest 5:  the festival of / unleavened bread<s> / seven / day / rejoice
+  1:11   = 1 Chronicles 18:10     shared  4, 3 echoes, longest 4:  all / articles / gold / silver
+  10:16   = 1 Chronicles 9:9       shared  4, 1 echoes, longest 5:  man / head / father / the house of / father
+  3:8    = 1 Chronicles 23:4      shared  4, 1 echoes, longest 4:  choirmaster / work / the house of / yahweh
+  6:3    = Daniel 3:1             shared  4, 2 echoes, longest 5:  you will offer up / cubits / sixty / he will be deceived / cubits
+  2:35   = Numbers 4:40           shared  4, 1 echoes, longest 4:  thousand / six / hundred<s> / thirty
+  6:11   = Daniel 3:10            shared  4, 2 echoes, longest 4:  he put / a decree / all / man
+
+====================================================================================================
+NEHEMIAH  (935 links to other books)
+====================================================================================================
+  7:6    = Ezra 2:1               shared 13, 5 echoes, longest 6:  the son of / province / he went up / captivity / you will uncover / you will uncover
+  7:39   = Ezra 2:36              shared  9, 4 echoes, longest 6:  priest / the son of / jedaiah / the house of / jeshua / nine
+  7:63   = Ezra 2:61              shared  9, 7 echoes, longest 6:  the son of / hakkoz / the son of / barzillai / he took / daughters
+  9:25   = Deuteronomy 6:11       shared  8, 3 echoes, longest 4:  the house of / fill / all / good
+  1:9    = Deuteronomy 30:4       shared  6, 3 echoes, longest 6:  it was / i have banished / the end of / heavens / there / i will gather
+  11:3    = 1 Chronicles 9:2       shared  6, 1 echoes, longest 6:  it has seized / city / israel / priest / levites / he gave
+  1:9    = Deuteronomy 14:23      shared  5, 1 echoes, longest 5:  place / he will choose / tabernacle / name / there
+  8:1    = 2 Kings 14:6           shared  5, 2 echoes, longest 5:  the scroll of / law / moses / he commanded / yahweh
+  9:18   = Exodus 32:4            shared  5, 2 echoes, longest 5:  he did / calf / drink offerings / he said / god
+  1:8    = Joshua 1:13            shared  5, 1 echoes, longest 5:  remember / the word of / he commanded / moses / servant
+  9:17   = Joel 2:13              shared  6, 1 echoes, longest 6:  show favor to / i will have compassion on / length / anger / many / covenant loyalty
+  9:17   = Jonah 4:2              shared  6, 1 echoes, longest 6:  show favor to / i will have compassion on / length / anger / many / covenant loyalty
+
+====================================================================================================
+ESTHER  (392 links to other books)
+====================================================================================================
+  10:2    = 1 Kings 14:19          shared  5, 2 echoes, longest 6:  king / written / the scroll of / the word of / day / king
+  3:7    = Exodus 16:1            shared  4, 2 echoes, longest 4:  teen / day / month / two
+  5:1    = 2 Kings 11:19          shared  3, 3 echoes, longest 4:  king / the inhabitants of / throne / king
+  6:1    = 2 Chronicles 34:24     shared  3, 1 echoes, longest 3:  he called / before / king
+  2:7    = Leviticus 20:9         shared  3, 1 echoes, longest 3:  he died / father / mother
+  3:7    = Nehemiah 2:1           shared  3, 1 echoes, longest 3:  month / nisan / years
+  9:28   = Numbers 15:40          shared  3, 1 echoes, longest 3:  remember / he did / all
+  6:10   = Joshua 21:45           shared  3, 1 echoes, longest 4:  they will fall / the word of / all / the word of
+  3:12   = 2 Chronicles 29:3      shared  3, 1 echoes, longest 3:  king / month / head
+  1:16   = 1 Chronicles 28:21     shared  3, 1 echoes, longest 4:  the commanders of / all / people / all
+  2:7    = Genesis 28:2           shared  3, 1 echoes, longest 3:  father / mother / he took
+  2:7    = Lamentations 5:3       shared  3, 1 echoes, longest 3:  there not / father / mother
+
+====================================================================================================
+JOB  (1376 links to other books)
+====================================================================================================
+  1:21   = Ecclesiastes 5:15      shared  5, 2 echoes, longest 5:  he went out / belly / mother / naked / return
+  14:11   = Isaiah 19:5            shared  5, 1 echoes, longest 5:  water / sea / river / waste places / it has dried up
+  2:7    = Deuteronomy 28:35      shared  5, 2 echoes, longest 3:  hands / feet / scalp
+  1:21   = Psalms 113:2           shared  4, 1 echoes, longest 4:  it was / name / yahweh / be blessed
+  15:35   = Isaiah 59:4            shared  4, 3 echoes, longest 4:  she conceived / toil / he fathered / wickedness
+  33:14   = Psalms 62:11           shared  4, 1 echoes, longest 4:  one / the word of / god / two
+  12:10   = Numbers 16:22          shared  4, 2 echoes, longest 4:  spirit / all / flesh / man
+  12:10   = Numbers 27:16          shared  4, 2 echoes, longest 4:  spirit / all / flesh / man
+  11:13   = 1 Kings 8:38           shared  3, 1 echoes, longest 3:  heart / he spread out / hands
+  42:12   = Isaiah 36:1            shared  3, 1 echoes, longest 3:  it was / four / teen
+  1:10   = Leviticus 16:17        shared  3, 2 echoes, longest 5:  for / for / the house of / for / all
+  42:11   = Genesis 24:22          shared  3, 2 echoes, longest 3:  man / a ring of / gold
+
+====================================================================================================
+PSALMS  (3218 links to other books)
+====================================================================================================
+  18:15   = 2 Samuel 22:16         shared 10, 7 echoes, longest 6:  you will uncover / it was founded / the world / rebuke / yahweh / the breath of
+  18:30   = 2 Samuel 22:31         shared  9, 6 echoes, longest 6:  god / unblemished / way / he said / yahweh / a metalsmith
+  106:48   = 1 Chronicles 16:36     shared  9, 5 echoes, longest 6:  yahweh / god / israel / perpetuity / perpetuity / he said
+  86:15   = Exodus 34:6            shared  8, 3 echoes, longest 6:  god / i will have compassion on / show favor to / length / anger / many
+  18:1    = 2 Samuel 22:1          shared  8, 4 echoes, longest 6:  yahweh / the word of / song / day / deliver / yahweh
+  135:7    = Jeremiah 10:13         shared 10, 5 echoes, longest 6:  he went up / he lifted up / the end of / land / lightning / rain
+  135:7    = Jeremiah 51:16         shared 10, 5 echoes, longest 6:  he went up / he lifted up / the end of / land / lightning / rain
+  105:3    = 1 Chronicles 16:10     shared  7, 2 echoes, longest 6:  praise / name / holiness / rejoice / heart / seek
+  105:8    = 1 Chronicles 16:15     shared  7, 6 echoes, longest 6:  remember / perpetuity / covenant / the word of / he commanded / thousand
+  107:35   = Isaiah 41:18           shared  7, 5 echoes, longest 6:  he put / wilderness / a pool of / water / land / dry
+  113:7    = 1 Samuel 2:8           shared  6, 1 echoes, longest 6:  he arose / dust / poor people / dung / you will offer up / the needy
+  98:3    = Isaiah 52:10           shared  6, 2 echoes, longest 6:  see / all / the ends of / land / save / god
+
+====================================================================================================
+PROVERBS  (1422 links to other books)
+====================================================================================================
+  1:16   = Isaiah 59:7            shared  6, 1 echoes, longest 6:  feet / evil / he ran / hurry / pour out / blood
+  25:18   = Exodus 20:16           shared  4, 4 echoes, longest 4:  he answered / neighbor / witnesses / falsehood
+  17:13   = 1 Samuel 25:21         shared  4, 2 echoes, longest 4:  return / evil / under / good
+  24:18   = Isaiah 59:15           shared  4, 1 echoes, longest 4:  see / yahweh / evil / eyes
+  16:33   = Exodus 24:3            shared  3, 1 echoes, longest 3:  yahweh / all / justice
+  14:15   = Jeremiah 42:5          shared  3, 1 echoes, longest 3:  faithfulness / all / the word of
+  24:29   = Judges 15:11           shared  3, 3 echoes, longest 4:  he said / he did / therefore / he did
+  24:29   = Jeremiah 36:3          shared  3, 1 echoes, longest 3:  he did / return / man
+  24:18   = Numbers 22:34          shared  3, 1 echoes, longest 3:  evil / eyes / return
+  20:22   = Genesis 44:4           shared  3, 1 echoes, longest 3:  he said / peace / evil
+  13:22   = 1 Chronicles 28:8      shared  3, 1 echoes, longest 3:  good / inheritance / the son of
+  31:12   = Genesis 6:5            shared  3, 1 echoes, longest 3:  evil / all / day
+
+====================================================================================================
+ECCLESIASTES  (418 links to other books)
+====================================================================================================
+  5:15   = Job 1:21               shared  5, 2 echoes, longest 5:  he went out / belly / mother / naked / return
+  2:4    = 1 Chronicles 22:8      shared  4, 2 echoes, longest 4:  great / he did / he built / the house of
+  2:4    = Ezekiel 28:26          shared  4, 1 echoes, longest 4:  he built / the house of / plant / vineyards
+  8:10   = 1 Samuel 8:8           shared  3, 1 echoes, longest 3:  therefore / he did / also
+  2:16   = Deuteronomy 28:15      shared  3, 1 echoes, longest 3:  day / he came / all
+  7:10   = Deuteronomy 4:32       shared  3, 1 echoes, longest 3:  day / head / it was
+  2:1    = 2 Kings 5:26           shared  3, 1 echoes, longest 3:  he said / heart / go
+  3:17   = Genesis 18:25          shared  3, 2 echoes, longest 3:  righteous people / wicked people / justice
+  3:17   = Genesis 39:22          shared  3, 1 echoes, longest 3:  all / he did / there
+  9:8    = Exodus 18:22           shared  3, 1 echoes, longest 3:  all / now / it was
+  4:15   = Leviticus 11:27        shared  3, 1 echoes, longest 3:  all / life / go
+  3:13   = Jeremiah 31:30         shared  3, 1 echoes, longest 3:  all / humankind / you will eat
+
+====================================================================================================
+SONG OF SOLOMON  (261 links to other books)
+====================================================================================================
+  3:8    = Exodus 32:27           shared  3, 2 echoes, longest 3:  man / sword / thigh
+  4:15   = Genesis 26:19          shared  3, 1 echoes, longest 3:  well / water / life
+  1:9    = Exodus 14:9            shared  3, 1 echoes, longest 3:  horses / chariotry / pharaoh
+  2:14   = 1 Samuel 25:35         shared  3, 1 echoes, longest 3:  see / hear / voice
+  7:1    = Psalms 111:7           shared  3, 1 echoes, longest 3:  he did / hand / faithfulness
+  4:11   = Proverbs 5:3           shared  3, 2 echoes, longest 3:  honey / they dropped / lips
+  8:7    = Proverbs 6:31          shared  3, 1 echoes, longest 3:  all / wealth / the house of
+  8:7    = 1 Kings 8:39           shared  3, 1 echoes, longest 3:  he gave / man / all
+  8:7    = 2 Chronicles 6:30      shared  3, 1 echoes, longest 3:  he gave / man / all
+  4:14   = Proverbs 7:17          shared  3, 3 echoes, longest 2:  myrrh / aloes
+  3:7    = 1 Chronicles 9:13      shared  2, 1 echoes, longest 2:  sixty / warriors
+  4:3    = Joshua 2:18            shared  2, 1 echoes, longest 2:  a line of / scarlet
+
+====================================================================================================
+ISAIAH  (3254 links to other books)
+====================================================================================================
+  37:24   = 2 Kings 19:23          shared 19, 13 echoes, longest 6:  reproach / the lord / he said / many / chariotry / he went up
+  37:4    = 2 Kings 19:4           shared 18, 18 echoes, longest 6:  the chief / he sent / king / assyria / lord / reproach
+  2:3    = Micah 4:2              shared 16, 15 echoes, longest 6:  many / he said / go / he went up / the mountain of / yahweh
+  39:2    = 2 Kings 20:13          shared 16, 15 echoes, longest 6:  the house of / treasure / silver / gold / spices / oil
+  2:4    = Micah 4:3              shared 10, 10 echoes, longest 6:  they scattered / sword / plowshares / spear / a branch / he lifted up
+  2:2    = Micah 4:1              shared 10, 4 echoes, longest 5:  head / the mountain of / he lifted up / hills / river
+  16:10   = Jeremiah 48:33         shared  8, 4 echoes, longest 4:  they gathered / rejoice / let it be glad / vineyards
+  41:18   = Psalms 107:35          shared  7, 5 echoes, longest 6:  he put / wilderness / a pool of / water / land / dry
+  51:15   = Jeremiah 31:35         shared  7, 6 echoes, longest 6:  a moment / sea / multitude / waves / yahweh / of hosts
+  52:10   = Psalms 98:3            shared  6, 2 echoes, longest 6:  see / all / the ends of / land / save / god
+  59:7    = Proverbs 1:16          shared  6, 1 echoes, longest 6:  feet / evil / he ran / hurry / pour out / blood
+  13:6    = Joel 1:15              shared  6, 1 echoes, longest 6:  he will present / day / yahweh / it has been devastated / the almighty / he came
+
+====================================================================================================
+JEREMIAH  (3500 links to other books)
+====================================================================================================
+  52:4    = 2 Kings 25:1           shared 16, 17 echoes, longest 6:  it was / years / nine / king / month / ten
+  52:7    = 2 Kings 25:4           shared 16, 13 echoes, longest 6:  night / way / the gate of / between / wall / the garden of
+  52:31   = 2 Kings 25:27          shared 16, 15 echoes, longest 6:  it was / thirty / seven / years / you will uncover / jehoiachin
+  26:18   = Micah 3:12             shared 10, 7 echoes, longest 6:  zion / field / craftsmen / jerusalem / heaps of ruins / it was
+  52:21   = 1 Kings 7:15           shared  9, 7 echoes, longest 6:  teen / cubits / height / he stood / one / a line of
+  10:13   = Psalms 135:7           shared 10, 5 echoes, longest 6:  he went up / he lifted up / the end of / land / lightning / rain
+  51:16   = Psalms 135:7           shared 10, 5 echoes, longest 6:  he went up / he lifted up / the end of / land / lightning / rain
+  48:33   = Isaiah 16:10           shared  8, 4 echoes, longest 4:  they gathered / rejoice / let it be glad / vineyards
+  31:35   = Isaiah 51:15           shared  7, 6 echoes, longest 6:  a moment / sea / multitude / waves / yahweh / of hosts
+  14:10   = Hosea 8:13             shared  7, 3 echoes, longest 6:  yahweh / it will be accepted / now / remember / iniquity / enrolled men
+  49:16   = Obadiah 1:4            shared  7, 2 echoes, longest 5:  nest / there / he went down / the utterance of / yahweh
+  42:9    = Exodus 5:1             shared  6, 1 echoes, longest 6:  thus / he said / yahweh / god / israel / he sent
+
+====================================================================================================
+LAMENTATIONS  (376 links to other books)
+====================================================================================================
+  4:21   = Genesis 36:43          shared  3, 1 echoes, longest 3:  edom / the inhabitants of / land
+  2:18   = Jeremiah 16:13         shared  3, 1 echoes, longest 3:  day / night / he gave
+  1:22   = 2 Chronicles 7:22      shared  3, 1 echoes, longest 3:  he came / all / evil
+  5:3    = Esther 2:7             shared  3, 1 echoes, longest 3:  there not / father / mother
+  4:18   = Genesis 29:21          shared  3, 1 echoes, longest 3:  fill / day / he came
+  2:4    = 1 Kings 20:6           shared  3, 1 echoes, longest 3:  all / desirable / eyes
+  1:20   = Deuteronomy 32:25      shared  3, 1 echoes, longest 3:  the outside / it will make childless / sword
+  4:16   = Joshua 18:10           shared  3, 1 echoes, longest 3:  before / yahweh / a portion
+  1:1    = 1 Kings 20:15          shared  3, 1 echoes, longest 3:  the commanders of / province / it was
+  1:1    = Isaiah 10:2            shared  3, 1 echoes, longest 3:  people / it was / a widow
+  2:7    = Psalms 31:8            shared  3, 2 echoes, longest 3:  he will shut up / hand / enemies
+  2:15   = Psalms 48:2            shared  3, 1 echoes, longest 3:  he will rejoice / all / land
+
+====================================================================================================
+EZEKIEL  (2801 links to other books)
+====================================================================================================
+  18:2    = Jeremiah 31:29         shared  6, 4 echoes, longest 6:  father / you will eat / sour grapes / teeth / the son of / they will be blunt
+  20:28   = Exodus 6:8             shared  5, 5 echoes, longest 5:  he came / land / he lifted up / hand / he gave
+  45:21   = Numbers 28:17          shared  5, 4 echoes, longest 5:  the festival of / seven / day / unleavened bread<s> / you will eat
+  45:17   = Hosea 2:11             shared  5, 3 echoes, longest 5:  the festival of / month / sabbath / all / meeting
+  7:19   = Zephaniah 1:18         shared  6, 4 echoes, longest 6:  gold / they were able / deliver / day / wrath / yahweh
+  38:20   = Genesis 1:26           shared  6, 3 echoes, longest 4:  the fish of / sea / the birds of / heavens
+  21:3    = 1 Samuel 10:18         shared  4, 1 echoes, longest 4:  israel / thus / he said / yahweh
+  41:4    = 1 Kings 6:20           shared  4, 6 echoes, longest 6:  length / twenty / cubits / breadth / twenty / cubits
+  11:5    = Jeremiah 24:8          shared  4, 2 echoes, longest 4:  thus / he said / yahweh / therefore
+  36:36   = Jeremiah 45:4          shared  4, 3 echoes, longest 4:  yahweh / he built / tear down / plant
+  12:10   = Isaiah 49:22           shared  5, 1 echoes, longest 5:  thus / he said / the lord / yahweh / he lifted up
+  36:7    = Isaiah 49:22           shared  5, 1 echoes, longest 5:  thus / he said / the lord / yahweh / he lifted up
+
+====================================================================================================
+DANIEL  (703 links to other books)
+====================================================================================================
+  9:10   = Genesis 3:8            shared  5, 1 echoes, longest 5:  hear / voice / yahweh / god / go
+  9:4    = Nehemiah 1:5           shared  8, 8 echoes, longest 6:  god / great / you be afraid / keep / covenant / covenant loyalty
+  9:15   = 2 Chronicles 6:5       shared  4, 1 echoes, longest 4:  he went out / people / land / egypt
+  10:12   = 2 Chronicles 34:27     shared  4, 1 echoes, longest 4:  before / god / hear / the word of
+  9:10   = Jeremiah 26:4          shared  4, 2 echoes, longest 4:  go / law / he gave / before
+  3:1    = Ezra 6:3               shared  4, 2 echoes, longest 5:  you will offer up / cubits / sixty / he will be deceived / cubits
+  9:2    = Jeremiah 25:3          shared  4, 1 echoes, longest 4:  years / it was / the word of / yahweh
+  3:10   = Ezra 6:11              shared  4, 2 echoes, longest 4:  he put / a decree / all / man
+  9:20   = Jeremiah 36:7          shared  4, 2 echoes, longest 4:  they will fall / show favor to / before / yahweh
+  12:6    = Ezekiel 10:2           shared  4, 2 echoes, longest 4:  he said / man / he clothed / linen
+  1:21   = 2 Chronicles 36:22     shared  4, 1 echoes, longest 4:  years / one / cyrus / king
+  1:21   = Ezra 1:1               shared  4, 1 echoes, longest 4:  years / one / cyrus / king
+
+====================================================================================================
+HOSEA  (425 links to other books)
+====================================================================================================
+  8:13   = Jeremiah 14:10         shared  7, 3 echoes, longest 6:  yahweh / it will be accepted / now / remember / iniquity / enrolled men
+  2:11   = Ezekiel 45:17          shared  5, 3 echoes, longest 5:  the festival of / month / sabbath / all / meeting
+  13:16   = 2 Kings 8:12           shared  4, 3 echoes, longest 4:  children / they will be dashed in pieces / she conceived / he split open
+  11:5    = Zechariah 10:10        shared  4, 2 echoes, longest 4:  return / land / egypt / assyria
+  9:9    = Jeremiah 14:10         shared  4, 1 echoes, longest 4:  remember / iniquity / enrolled men / sin
+  1:4    = Isaiah 8:3             shared  4, 2 echoes, longest 4:  he said / yahweh / he called / name
+  1:4    = Isaiah 44:5            shared  4, 2 echoes, longest 4:  he said / yahweh / he called / name
+  2:15   = Isaiah 11:16           shared  4, 1 echoes, longest 4:  day / he went up / land / egypt
+  2:15   = Jeremiah 11:7          shared  4, 1 echoes, longest 4:  day / he went up / land / egypt
+  2:5    = Deuteronomy 13:2       shared  3, 1 echoes, longest 3:  he said / go / after
+  2:19   = Zechariah 7:9          shared  3, 1 echoes, longest 3:  justice / covenant loyalty / i will have compassion on
+  9:3    = Deuteronomy 12:10      shared  3, 1 echoes, longest 3:  the inhabitants of / land / yahweh
+
+====================================================================================================
+JOEL  (268 links to other books)
+====================================================================================================
+  2:13   = Jonah 4:2              shared  9, 5 echoes, longest 6:  god / show favor to / i will have compassion on / length / anger / many
+  1:15   = Isaiah 13:6            shared  6, 1 echoes, longest 6:  he will present / day / yahweh / it has been devastated / the almighty / he came
+  2:31   = Malachi 4:5            shared  6, 1 echoes, longest 6:  before / he came / day / yahweh / great / you be afraid
+  3:16   = Amos 1:2               shared  6, 1 echoes, longest 6:  yahweh / zion / he will roar / jerusalem / he gave / voice
+  2:2    = Zephaniah 1:15         shared  5, 5 echoes, longest 6:  day / darkness / darkness / day / cloud / thick darkness
+  2:13   = Nehemiah 9:17          shared  6, 1 echoes, longest 6:  show favor to / i will have compassion on / length / anger / many / covenant loyalty
+  1:14   = Joshua 9:11            shared  4, 1 echoes, longest 4:  the elders of / all / the inhabitants of / land
+  2:27   = Deuteronomy 4:35       shared  4, 2 echoes, longest 4:  yahweh / god / there not / again
+  2:27   = 1 Kings 8:60           shared  4, 2 echoes, longest 4:  yahweh / god / there not / again
+  1:15   = Ezekiel 30:3           shared  3, 1 echoes, longest 4:  day / he will present / day / yahweh
+  2:2    = Psalms 61:6            shared  3, 3 echoes, longest 4:  he repeated / years / a generation / a generation
+  3:16   = 1 Chronicles 29:11     shared  3, 1 echoes, longest 3:  heavens / land / yahweh
+
+====================================================================================================
+AMOS  (361 links to other books)
+====================================================================================================
+  1:2    = Joel 3:16              shared  6, 1 echoes, longest 6:  yahweh / zion / he will roar / jerusalem / he gave / voice
+  7:17   = Jeremiah 11:21         shared  5, 2 echoes, longest 5:  therefore / thus / he said / yahweh / man
+  2:10   = Jeremiah 2:6           shared  5, 2 echoes, longest 5:  he went up / land / egypt / go / wilderness
+  9:14   = Zephaniah 1:13         shared  5, 4 echoes, longest 5:  the inhabitants of / plant / vineyards / drink / wine
+  9:14   = Jeremiah 30:3          shared  4, 2 echoes, longest 4:  return / captivity / people / israel
+  5:4    = Isaiah 29:22           shared  4, 1 echoes, longest 4:  thus / he said / yahweh / the house of
+  9:14   = Isaiah 54:3            shared  3, 1 echoes, longest 3:  city / he will be appalled / the inhabitants of
+  5:3    = Ezekiel 22:3           shared  5, 1 echoes, longest 5:  thus / he said / the lord / yahweh / city
+  5:3    = Ezekiel 24:6           shared  5, 1 echoes, longest 5:  thus / he said / the lord / yahweh / city
+  5:3    = Ezekiel 24:9           shared  5, 1 echoes, longest 5:  thus / he said / the lord / yahweh / city
+  7:3    = Malachi 3:17           shared  3, 1 echoes, longest 3:  it was / he said / yahweh
+  7:2    = Genesis 43:2           shared  3, 1 echoes, longest 3:  it was / finished / you will eat
+
+====================================================================================================
+OBADIAH  (35 links to other books)
+====================================================================================================
+  1:4    = Jeremiah 49:16         shared  7, 2 echoes, longest 5:  nest / there / he went down / the utterance of / yahweh
+  1:1    = Jeremiah 49:14         shared  5, 2 echoes, longest 6:  hear / hear / yahweh / an envoy / nations / he sent
+  1:8    = Jeremiah 4:9           shared  4, 1 echoes, longest 4:  day / the utterance of / yahweh / destroy
+  1:15   = Ezekiel 31:11          shared  2, 1 echoes, longest 3:  nations / he did / he did
+  1:15   = 2 Chronicles 32:25     shared  2, 1 echoes, longest 2:  he has dealt out to / return
+  1:11   = Isaiah 57:6            shared  2, 1 echoes, longest 2:  lot / also
+  1:10   = Micah 7:10             shared  2, 1 echoes, longest 2:  it covered / they will be ashamed
+  1:15   = Deuteronomy 26:19      shared  3, 1 echoes, longest 3:  all / nations / he did
+  1:15   = Deuteronomy 29:24      shared  3, 1 echoes, longest 3:  all / nations / he did
+  1:15   = Psalms 86:9            shared  3, 1 echoes, longest 3:  all / nations / he did
+  1:4    = Job 39:27              shared  2, 1 echoes, longest 2:  high / eagle
+  1:3    = Song of Solomon 2:14   shared  2, 2 echoes, longest 2:  the clefts of / rock
+
+====================================================================================================
+JONAH  (95 links to other books)
+====================================================================================================
+  4:2    = Joel 2:13              shared  9, 5 echoes, longest 6:  god / show favor to / i will have compassion on / length / anger / many
+  4:3    = 1 Kings 19:4           shared  5, 1 echoes, longest 5:  now / yahweh / he took / self / good
+  4:2    = Nehemiah 9:17          shared  6, 1 echoes, longest 6:  show favor to / i will have compassion on / length / anger / many / covenant loyalty
+  4:2    = Joshua 24:27           shared  4, 1 echoes, longest 4:  he said / yahweh / the word of / it was
+  4:8    = 1 Kings 19:4           shared  4, 2 echoes, longest 4:  ask / self / he died / he said
+  3:9    = 2 Chronicles 30:8      shared  4, 1 echoes, longest 4:  god / return / it burned / anger
+  2:3    = Psalms 42:7            shared  4, 2 echoes, longest 4:  all / i will break / waves / pass over
+  1:17   = 1 Samuel 30:12         shared  3, 1 echoes, longest 4:  three / day / three / night
+  4:8    = 1 Kings 2:42           shared  3, 1 echoes, longest 3:  he died / he said / good
+  3:9    = Joel 2:14              shared  3, 2 echoes, longest 3:  you will know / return / comfort
+  1:14   = Deuteronomy 21:8       shared  3, 1 echoes, longest 3:  he gave / blood / he will go unpunished
+  1:14   = Joel 3:21              shared  3, 1 echoes, longest 3:  blood / he will go unpunished / yahweh
+
+====================================================================================================
+MICAH  (274 links to other books)
+====================================================================================================
+  4:2    = Isaiah 2:3             shared 16, 15 echoes, longest 6:  many / he said / go / he went up / the mountain of / yahweh
+  4:3    = Isaiah 2:4             shared 10, 10 echoes, longest 6:  they scattered / sword / plowshares / spear / a branch / he lifted up
+  3:12   = Jeremiah 26:18         shared 10, 7 echoes, longest 6:  zion / field / craftsmen / jerusalem / heaps of ruins / it was
+  4:1    = Isaiah 2:2             shared 10, 4 echoes, longest 5:  head / the mountain of / he lifted up / hills / river
+  4:4    = 1 Kings 4:25           shared  4, 2 echoes, longest 5:  man / under / vine / under / figs
+  4:5    = Genesis 21:33          shared  4, 1 echoes, longest 4:  name / yahweh / god / perpetuity
+  4:5    = Judges 7:7             shared  4, 2 echoes, longest 4:  all / people / go / man
+  3:5    = Jeremiah 14:15         shared  4, 1 echoes, longest 4:  thus / he said / yahweh / prophet
+  2:13   = Deuteronomy 9:18       shared  3, 1 echoes, longest 3:  before / yahweh / head
+  4:4    = Exodus 16:29           shared  3, 1 echoes, longest 3:  the inhabitants of / man / under
+  4:1    = Ezekiel 38:16          shared  3, 1 echoes, longest 3:  after / day / it was
+  5:10   = Jeremiah 31:31         shared  3, 1 echoes, longest 3:  the utterance of / yahweh / it will be cut off
+
+====================================================================================================
+NAHUM  (167 links to other books)
+====================================================================================================
+  1:15   = Isaiah 52:7            shared  5, 1 echoes, longest 5:  the mountain of / feet / one who bears news / hear / peace
+  3:7    = Judges 19:30           shared  3, 1 echoes, longest 3:  it was / all / see
+  1:12   = Judges 6:23            shared  3, 1 echoes, longest 3:  he said / yahweh / peace
+  2:9    = Isaiah 2:7             shared  3, 2 echoes, longest 3:  gold / there not / the end of
+  1:6    = Jeremiah 7:20          shared  3, 1 echoes, longest 3:  anger / rage / it was poured out
+  3:5    = Jeremiah 13:26         shared  3, 1 echoes, longest 3:  the skirts of / before / see
+  1:3    = Psalms 145:8           shared  4, 2 echoes, longest 4:  yahweh / length / anger / great
+  1:15   = Amos 7:8               shared  3, 1 echoes, longest 3:  he repeated / again / pass over
+  1:15   = Amos 8:2               shared  3, 1 echoes, longest 3:  he repeated / again / pass over
+  2:13   = 2 Samuel 19:35         shared  3, 1 echoes, longest 3:  hear / again / voice
+  2:13   = Isaiah 65:19           shared  3, 1 echoes, longest 3:  hear / again / voice
+  3:19   = Jeremiah 10:19         shared  3, 2 echoes, longest 3:  i will break / he became sick / wounds
+
+====================================================================================================
+HABAKKUK  (152 links to other books)
+====================================================================================================
+  2:13   = Jeremiah 51:58         shared  6, 4 echoes, longest 3:  you have labored / people / often as
+  3:11   = Joshua 10:13           shared  3, 1 echoes, longest 3:  sun / moon / he stood
+  2:8    = Judges 7:6             shared  3, 1 echoes, longest 3:  all / remained / people
+  3:2    = Psalms 34:11           shared  3, 1 echoes, longest 3:  hear / you be afraid / yahweh
+  2:5    = Isaiah 5:14            shared  3, 2 echoes, longest 3:  breadth / sheol / self
+  2:5    = Isaiah 43:9            shared  3, 1 echoes, longest 3:  all / nations / i will gather
+  2:5    = Ezekiel 36:24          shared  3, 1 echoes, longest 3:  nations / i will gather / all
+  2:14   = Isaiah 11:9            shared  3, 1 echoes, longest 3:  fill / land / you will know
+  3:19   = 2 Samuel 22:34         shared  3, 1 echoes, longest 3:  feet / does / high places
+  3:19   = Psalms 18:33           shared  3, 1 echoes, longest 3:  feet / does / high places
+  1:13   = Numbers 11:15          shared  3, 1 echoes, longest 3:  eyes / see / evil
+  2:5    = Zechariah 12:3         shared  3, 1 echoes, longest 3:  they gathered / all / nations
+
+====================================================================================================
+ZEPHANIAH  (206 links to other books)
+====================================================================================================
+  2:15   = Isaiah 47:8            shared  6, 3 echoes, longest 6:  the inhabitants of / trust / he said / heart / the ends of / again
+  1:15   = Joel 2:2               shared  5, 5 echoes, longest 6:  day / darkness / darkness / day / cloud / thick darkness
+  1:13   = Isaiah 65:21           shared  5, 4 echoes, longest 5:  he built / the house of / the inhabitants of / plant / vineyards
+  1:18   = Ezekiel 7:19           shared  6, 4 echoes, longest 6:  gold / they were able / deliver / day / wrath / yahweh
+  1:13   = Amos 9:14              shared  5, 4 echoes, longest 5:  the inhabitants of / plant / vineyards / drink / wine
+  2:15   = Isaiah 47:10           shared  4, 2 echoes, longest 4:  he said / heart / the ends of / again
+  1:18   = Jeremiah 4:27          shared  3, 1 echoes, longest 3:  all / land / finished
+  1:2    = Genesis 2:6            shared  3, 1 echoes, longest 3:  all / before / ground
+  3:2    = Exodus 4:9             shared  3, 1 echoes, longest 3:  hear / voice / he took
+  2:2    = Deuteronomy 31:21      shared  3, 1 echoes, longest 3:  day / before / he came
+  1:8    = 1 Samuel 1:4           shared  3, 1 echoes, longest 3:  it was / day / altar
+  2:3    = Psalms 76:9            shared  3, 1 echoes, longest 3:  all / you will afflict / land
+
+====================================================================================================
+HAGGAI  (156 links to other books)
+====================================================================================================
+  2:10   = Zechariah 1:1          shared  6, 2 echoes, longest 6:  years / two / darius / it was / the word of / yahweh
+  2:10   = Zechariah 1:7          shared  6, 2 echoes, longest 6:  years / two / darius / it was / the word of / yahweh
+  1:14   = 2 Kings 22:5           shared  4, 2 echoes, longest 4:  he did / work / the house of / yahweh
+  2:14   = Isaiah 66:22           shared  4, 2 echoes, longest 4:  before / the utterance of / yahweh / therefore
+  1:2    = Zechariah 6:12         shared  4, 2 echoes, longest 5:  thus / he said / yahweh / of hosts / he said
+  2:20   = Jeremiah 1:13          shared  4, 1 echoes, longest 4:  it was / the word of / yahweh / two
+  2:20   = Jeremiah 13:3          shared  4, 1 echoes, longest 4:  it was / the word of / yahweh / two
+  1:8    = 1 Chronicles 14:1      shared  3, 2 echoes, longest 3:  wood<s> / he built / the house of
+  1:14   = Nehemiah 8:16          shared  3, 1 echoes, longest 3:  people / he came / he did
+  2:9    = Jeremiah 33:11         shared  3, 1 echoes, longest 3:  head / he said / yahweh
+  2:14   = Genesis 4:15           shared  3, 1 echoes, longest 3:  yahweh / therefore / all
+  2:13   = Leviticus 11:44        shared  3, 1 echoes, longest 3:  he will be unclean / self / all
+
+====================================================================================================
+ZECHARIAH  (577 links to other books)
+====================================================================================================
+  6:15   = Deuteronomy 28:1       shared  5, 3 echoes, longest 6:  it was / hear / hear / voice / yahweh / god
+  1:16   = Jeremiah 15:19         shared  5, 3 echoes, longest 5:  therefore / thus / he said / yahweh / return
+  13:2    = Jeremiah 30:8          shared  5, 3 echoes, longest 5:  it was / day / the utterance of / yahweh / of hosts
+  1:1    = Haggai 2:10            shared  6, 2 echoes, longest 6:  years / two / darius / it was / the word of / yahweh
+  1:7    = Haggai 2:10            shared  6, 2 echoes, longest 6:  years / two / darius / it was / the word of / yahweh
+  9:10   = Psalms 72:8            shared  4, 1 echoes, longest 5:  sea / sea / river / the ends of / land
+  13:2    = Isaiah 14:22           shared  4, 2 echoes, longest 4:  the utterance of / yahweh / of hosts / it will be cut off
+  5:5    = Genesis 31:12          shared  4, 1 echoes, longest 4:  he said / he lifted up / eyes / see
+  8:9    = 2 Chronicles 8:16      shared  4, 1 echoes, longest 4:  day / it was founded / the house of / yahweh
+  14:2    = Isaiah 13:16           shared  4, 1 echoes, longest 4:  they will be plundered / the house of / man / he lay down
+  3:9    = Isaiah 22:25           shared  4, 1 echoes, longest 4:  the utterance of / yahweh / of hosts / it will depart
+  10:10   = Hosea 11:5             shared  4, 2 echoes, longest 4:  return / land / egypt / assyria
+
+====================================================================================================
+MALACHI  (131 links to other books)
+====================================================================================================
+  4:5    = Joel 2:31              shared  6, 1 echoes, longest 6:  before / he came / day / yahweh / great / you be afraid
+  2:2    = Jeremiah 29:17         shared  4, 1 echoes, longest 4:  he said / yahweh / of hosts / he sent
+  3:7    = Zechariah 1:3          shared  4, 1 echoes, longest 4:  return / he said / yahweh / of hosts
+  3:17   = Zechariah 8:23         shared  4, 2 echoes, longest 4:  he said / yahweh / of hosts / day
+  3:5    = Jeremiah 7:9           shared  3, 2 echoes, longest 3:  adulterous / he swore / falsehood
+  2:17   = Deuteronomy 4:25       shared  3, 1 echoes, longest 3:  all / he did / evil
+  3:13   = Jeremiah 23:38         shared  3, 1 echoes, longest 4:  he said / yahweh / he said / the word of
+  3:3    = 2 Chronicles 24:14     shared  3, 1 echoes, longest 3:  gold / silver / it was
+  2:2    = Ezekiel 40:4           shared  3, 1 echoes, longest 3:  hear / he put / heart
+  3:17   = Amos 7:3               shared  3, 1 echoes, longest 3:  it was / he said / yahweh
+  4:3    = 1 Kings 5:3            shared  3, 1 echoes, longest 3:  under / hands / feet
+  1:10   = 2 Chronicles 29:7      shared  3, 1 echoes, longest 3:  also / he will shut up / doors

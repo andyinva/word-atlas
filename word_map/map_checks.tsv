@@ -1,0 +1,47 @@
+# map_checks.tsv  -  the known cases the word map must keep finding.
+# Kept by hand.  map_check.py reads it after a rebuild and says which hold.
+# Add a line whenever a study turns up something the map should never lose.
+# A line that starts with # is a note.  Columns are parted by a TAB.
+#
+# check     what it tests                                   columns after the check
+# same      two numbers are one family                      number, number
+# apart     two numbers are NOT one family                  number, number
+# run       a family is a strong run of a book              book, number, uses, by chapter (optional)
+# core      half of a run's uses stand in this stretch      book, number, from, to
+# meetings  two families meet this many times in the OT     number, number, count
+# meet      two families meet in this verse, this close     number, number, verse, words apart at most
+# link      two verses are joined by an echo                verse, verse, words shared at least
+# echo      a verse holds an echo with this family          verse, number
+#
+# The last column is a note for the reader.
+#
+# --- families
+same	H1353	H1350	ge'ullah "redemption" counts with ga'al "redeem"
+same	H4194	H4191	mavet "death" counts with mut "die"
+same	H8451	H3384B	torah counts with yarah "teach" (switch torah-with-teach)
+apart	H3384B	H3384	yarah "teach" is apart from yarah "shoot"
+apart	H7585	H7592	sheol is apart from sha'al "ask"
+apart	H127	H120	adamah "ground" is apart from adam "man"
+# --- runs
+run	Rut	H1350	23	1:- 2:1 3:7 4:15	redeem in Ruth
+core	Rut	H1350	4:4	4:8	half of Ruth's redeem stands at the gate
+run	Lev	H1350	31		redeem in Leviticus (the jubilee chapter)
+core	Lev	H1350	25:24	25:49	
+run	Isa	H1350	24		redeem in Isaiah
+run	Jol	H697	3	1:2 2:1 3:-	arbeh "locust" in Joel
+run	Jol	H3218	3	1:2 2:1 3:-	yeleq "locust" in Joel
+# --- intersections
+meetings	H1350	H4191	20	redeem with death across the Old Testament
+meet	H1350	H4191	Hos 13:14	1	"from death I will redeem them"
+meet	H1350	H4191	Rut 4:6	4	redeem with death in Ruth
+meet	H1350	H4191	Num 35:19	2	the avenger of blood
+meet	H7585	H4191	Hos 13:14	2	Sheol with death
+# --- echoes
+link	Jol 2:13	Jon 4:2	9	gracious and merciful, slow to anger ... relents of evil
+link	Jol 3:16	Amo 1:2	6	the LORD roars from Zion
+link	Jol 1:15	Isa 13:6	6	the day of the LORD is near, destruction from the Almighty
+link	Jol 2:31	Mal 4:5	6	before the great and terrible day of the LORD
+link	Jol 3:10	Isa 2:4	1	swords and plowshares (turned round: joined by the rare word only)
+link	Jol 3:10	Mic 4:3	1	swords and plowshares
+echo	Hos 13:14	H7585	the hand of Sheol (Psalm 49:15, Psalm 89:48)
+echo	Hos 13:14	H6299	ransom from death (Job 5:20)

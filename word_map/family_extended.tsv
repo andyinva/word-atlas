@@ -24,9 +24,9 @@ H349	H349A	61	0	אֵיךְ	how		H335
 H349	H349B	17	0	אֵיכָה	how; where		H335
 H349	H349C	4	0	אֵיכָ֫כָה	how		H335
 H352	H352A	156	0	אַ֫יִל	rams; ram; a ram		H193
-H352	H352B	22	0	אַ֫יִל	pillars; a pillar; pillar		H193
+H352	H352B	22	0	אַ֫יִל	pillars; a pillar; pillar	yes	H352B
 H352	H352C	5	0	אַ֫יִל	the leaders of; a leader of		H193
-H352	H352D	4	0	אַ֫יִל	the oaks; oaks; the oaks of		H193
+H352	H352D	4	0	אַ֫יִל	the oaks; oaks; the oaks of	yes	H424
 H359	H359A	4	4	אֵילַת, אֵילוֹת	elath		H359
 H359	H359B	4	4	אֵילוֹת	elath		H359
 H441	H441A	9	0	אַלּוּף	a close friend; close friend; cattles		H502
@@ -44,8 +44,8 @@ H518	H518B	150	0	[כִּי] אם	except; if		H518
 H518	H518H	109	0	אִם	if; or; whether		H518
 H518	H518I	80	0	אִם	if; or; whether		H518
 H518	H518J	17	0	אִם	if; or		H518
-H520	H520A	246	0	אַמָּה	cubits; cubit; was a cubit		H517
-H520	H520B	1	0	אַמָּה	the foundations of		H517
+H520	H520A	246	0	אַמָּה	cubits; cubit; was a cubit		H520
+H520	H520B	1	0	אַמָּה	the foundations of		H520
 H565	H565A	36	0	אִמְרָה	word; the word of; utterance		H559
 H565	H565B	1	0	אֶמְרָה	word		H559
 H581	H581A	3	0	אִנּוּן	are they; those; they		H1992
@@ -75,7 +75,7 @@ H859	H859C	61	0	אַתְּ	you; are you		H859
 H859	H859D	283	0	אַתֶּם	you; are you; will you		H859
 H859	H859E	5	0	אַתֵּן	you		H859
 H899	H899A	2	0	בֶּ֫גֶד	treachery		H898
-H899	H899B	215	0	בֶּ֫גֶד	garments; clothes; the garments of		H898
+H899	H899B	215	0	בֶּ֫גֶד	garments; clothes; the garments of	yes	H899B
 H953	H953A	65	0	בּוֹר	the pit; pit; cistern		H953
 H953	H953B	1	0	בּוֹר	the cistern of		H953
 H1004	H1004A	4	0	בֵּית	between; the house of		H1004
@@ -123,7 +123,7 @@ H1238	H1238B	8	0	בָּקַק	it will be disturbed; is about to lay waste; certa
 H1250	H1250A	13	0	בַּר	grain		H1250
 H1250	H1250B	1	0	בָּר	open		H1250
 H1254	H1254A	53	0	בָּרָא	he created; i created; who created		H1254
-H1254	H1254B	2	0	בָּרָא	fattening; he ate	yes	H1254B
+H1254	H1254B	2	0	בָּרָא	fattening; he ate	yes	H1277
 H1268	H1268A	1	1	בֵּר֫וֹתָה	berothah		H1268
 H1268	H1268B	1	1	בֵּרֹתַי	berothai		H1268
 H1304	H1304A	2	0	בָּרֶ֫קֶת	a beryl		H1299
@@ -269,11 +269,11 @@ H2235	H2235B	1	0	זֵֽרְעֹן	vegetables		H2232
 H2254	H2254A	12	0	חָבַל	you will take as pledge; hold in pledge; certainly if to take as pledge	yes	H2254A
 H2254	H2254B	12	0	חָבַל	ruin; surely to act corruptly; we have acted corruptly		H2254
 H2254	H2254C	3	0	חָבַל	he is in labor with; she was in labor with; she was in labor	yes	H2254C
-H2256	H2256A	1	0	חֶ֫בֶל	the region		H2254
+H2256	H2256A	1	0	חֶ֫בֶל	the region		H2256
 H2256	H2256B	9	0	חֵ֫בֶל	labor-pains; pains; the pains of	yes	H2254C
-H2256	H2256C	2	0	חֹבְלִים	union		H2254
-H2256	H2256D	1	0	חֶ֫בֶל	the destruction		H2254
-H2256	H2256M	49	0	חֶ֫בֶל	ropes; the region of; the cords of		H2254
+H2256	H2256C	2	0	חֹבְלִים	union		H2256
+H2256	H2256D	1	0	חֶ֫בֶל	the destruction		H2256
+H2256	H2256M	49	0	חֶ֫בֶל	ropes; the region of; the cords of		H2256
 H2258	H2258A	3	0	חֲבֹל	a pledge		H2254A
 H2258	H2258B	1	0	חֲבֹלָה	pledge		H2254A
 H2275	H2275A	62	62	חֶבְרוֹן	hebron; is hebron		H2275
@@ -503,10 +503,10 @@ H3669	H3669B	3	3	כְּנַעֲנִי	merchants; a canaanite		H3669
 H3669	H3669G	2	2	כְּנַעֲנִי	canaanite woman		H3669
 H3708	H3708A	21	0	כַּ֫עַס	the provocation of; provocation; anger		H3707
 H3708	H3708B	4	0	כַּ֫עַשׂ	vexation; grief		H3707
-H3713	H3713A	9	0	כְּפוֹר	a bowl; bowls of; the bowls of		H3722
+H3713	H3713A	9	0	כְּפוֹר	a bowl; bowls of; the bowls of		H3713
 H3713	H3713B	3	0	כְּפוֹר	frost; the frost of	yes	H3713B
-H3715	H3715A	31	0	כְּפִיר	young lions; a young lion; young lion		H3722
-H3715	H3715B	1	1	כְּפִירִים	kephirim		H3722
+H3715	H3715A	31	0	כְּפִיר	young lions; a young lion; young lion		H3715
+H3715	H3715B	1	1	כְּפִירִים	kephirim		H3715
 H3722	H3722A	101	0	כִּפֶּר	he will make atonement; make atonement; it will be atoned for		H3722
 H3722	H3722B	1	0	כָּפַר	you will cover	yes	H3724B
 H3724	H3724A	13	0	כֹּפֶר	a ransom; ransom; the ransom of		H3722
@@ -673,8 +673,8 @@ H5035	H5035A	11	0	נֵ֫בֶל	a skin of; jars of; jars	yes	H5035A
 H5035	H5035B	27	0	נֵ֫בֶל	lyres; lyre; a lyre		H5035
 H5090	H5090A	30	0	נָהַג	he drove; he will drive away; were leading		H5090
 H5090	H5090B	1	0	נָהַג	are moaning		H5090
-H5094	H5094A	1	0	נְהִיר	light		H5102
-H5094	H5094B	2	0	נְהִירוּ	illumination		H5102
+H5094	H5094A	1	0	נְהִיר	light		H5102B
+H5094	H5094B	2	0	נְהִירוּ	illumination		H5102B
 H5102	H5102A	4	0	נָהַר	they will stream; they will be radiant		H5102
 H5102	H5102B	2	0	נָהַר	they are radiant; you will be radiant	yes	H5102B
 H5115	H5115A	1	0	נָוָה	i will glorify		H5115
@@ -873,13 +873,13 @@ H5867	H5867H	1	1	עֵילָם	elam		H5867
 H5867	H5867I	1	1	עֵילָם	elam		H5867
 H5867	H5867J	1	1	עֵילָם	elam		H5867
 H5869	H5869A	467	0	עַ֫יִן	eyes; eye; the eyes of		H5869
-H5869	H5869B	3	0	עַ֫יִן	spring		H5869
+H5869	H5869B	3	0	עַ֫יִן	spring	yes	H4599
 H5869	H5869G	1	1	עַ֫יִן	the spring of		H5869
 H5869	H5869H	210	0	עַ֫יִן	the eyes of; view; eyes		H5869
 H5869	H5869I	156	0	עַ֫יִן	view; the eyes of; the appearance of		H5869
 H5869	H5869J	31	0	עַ֫יִן	eyes; the eyes of; the eye of		H5869
 H5869	H5869K	2	0	עַ֫יִן	sin; is appearance		H5869
-H5869	H5869M	17	0	עַ֫יִן	spring; the spring of; springs of		H5869
+H5869	H5869M	17	0	עַ֫יִן	spring; the spring of; springs of	yes	H4599
 H5892	H5892A	2	0	עִיר	anguish; rage		H5892
 H5892	H5892B	1085	0	עִיר	city; cities; the cities of		H5892
 H5892	H5892G	1	1	עִיר	the city		H5892
@@ -1127,7 +1127,7 @@ H7105	H7105B	5	0	קָצִיר	branches; shoots	yes	H7105B
 H7106	H7106A	1	0	קָצַע	he will scrape		H7106
 H7106	H7106B	1	0	קָצַע	set in corners		H7106
 H7110	H7110A	28	0	קֶ֫צֶף	wrath; anger; the wrath of		H7107
-H7110	H7110B	1	0	קֶ֫צֶף	a twig		H7107
+H7110	H7110B	1	0	קֶ֫צֶף	a twig	yes	H7110B
 H7114	H7114A	15	0	קָצֵר	it was short; is it short; it is too short	yes	H7114A
 H7114	H7114B	34	0	קָצַר	harvesters; harvest; you will harvest		H7114
 H7133	H7133A	80	0	קׇרְבָּן	present; offering; was the offering of		H7126

@@ -8,11 +8,11 @@ WHAT IT IS FOR
     a switch in family_switches.tsv (see step 8 in family_check.py).  This
     program turns one or more switches the other way IN A SCRATCH FOLDER,
     builds the families both ways, and reports the difference.  Nothing in
-    the proximity_test folder is changed except family_impact.txt, the
+    the word_map folder is changed except family_impact.txt, the
     report it writes.
 
 HOW TO RUN IT
-    cd ~/projects/word_atlas/proximity_test
+    cd ~/projects/word_atlas/word_map
     ~/projects/word_atlas/venv/bin/python family_impact.py qerev-apart
     ~/projects/word_atlas/venv/bin/python family_impact.py --list
     ~/projects/word_atlas/venv/bin/python family_impact.py adam-apart adamah-apart
@@ -39,7 +39,7 @@ WHAT THE REPORT SAYS
        they leave or join.  Parted, each of those places is an
        intersection on the map; joined, it is one family's run.
 
-    Part 3 and 4 read proximity_test.db, the word table that
+    Part 3 and 4 read words.db, the word table that
     word_repeat_experiment.py builds.  If it is missing they are left out.
 
 TO MAKE A CHANGE LAST
@@ -189,7 +189,7 @@ def compare(now, flipped, names, switches, lines, places, window):
 
     # ---- 3 and 4 need the word table ----------------------------------------
     if places is None:
-        out += ["", "(proximity_test.db is not there, so the books and the meetings are left out."
+        out += ["", "(words.db is not there, so the books and the meetings are left out."
                     "  Run word_repeat_experiment.py once to build it.)"]
         return out, stats
 
@@ -243,7 +243,7 @@ def main():
     ap.add_argument("--all", action="store_true",
                     help="try every switch in turn and write family_switches_report.txt and family_switches_stats.tsv")
     ap.add_argument("--window", type=int, default=10, help="words apart that still count as standing together")
-    ap.add_argument("--db", default=os.path.join(HERE, "proximity_test.db"), help="the word table")
+    ap.add_argument("--db", default=os.path.join(HERE, "words.db"), help="the word table")
     args = ap.parse_args()
 
     switches = read_switches(os.path.join(HERE, "family_switches.tsv"))

@@ -56,3 +56,16 @@ lxx.db.before*
 
 # The learned pairings of atlas_renderings.py align (about 20 MB, made afresh by align, never committed)
 renderings_cache.db
+# The word map (folder word_map, until 2026-12-15 proximity_test): the word
+# table and the map database are rebuilt in about 20 seconds by map_build.py,
+# and the map is 48 MB, so neither is committed
+proximity_test/proximity_test.db
+proximity_test/word_map.db
+word_map/proximity_test.db
+word_map/words.db
+word_map/word_map.db
+# the map's tables as plain files (about 10 MB together), written afresh by every build
+word_map/runs.tsv
+word_map/intersections.tsv
+word_map/echoes.tsv
+word_map/echo_links.tsv

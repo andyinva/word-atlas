@@ -135,7 +135,7 @@ calls in a short list for reading:
      but the outputs; family_impact.py does that into a scratch folder and
      reports what moved, so the outputs stay as they are.
 
-WHAT IT WRITES (in the proximity_test folder)
+WHAT IT WRITES (in the word_map folder)
     families.tsv           root, family, steps, chain, link words, letters,
                            meaning overlap, flags, uses in the Old Testament
     family_review.txt      what changed against lxx.db's root_families,
@@ -153,7 +153,7 @@ WHAT IT WRITES (in the proximity_test folder)
 word_repeat_experiment.py reads families.tsv when it is there.
 
 Usage:
-    cd ~/projects/word_atlas/proximity_test
+    cd ~/projects/word_atlas/word_map
     ~/projects/word_atlas/venv/bin/python family_check.py
 """
 

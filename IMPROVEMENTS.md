@@ -3361,6 +3361,93 @@ against chance would be stored, when there is a proximity.db.
    family_sorted.tsv is out of date; family_letters_only.tsv shows the
    letters-only joins that remain. The report names a family by its
    most-used member (kallah "daughter-in-law", not kalal "to complete").
+   *The runs of every book (15 Dec 2026).* runs_scan.py runs the Ruth and
+   Joel measures on all 39 books (it imports them from
+   word_repeat_experiment.py, so the two cannot drift apart) and stores
+   the result: word_map.db table runs, runs.tsv and runs_report.txt. One
+   row for each book and family used at least 3 times and above the Old
+   Testament rate: 9,760 rows. A row is marked strong at G2 10.8 or more
+   and lift 3 or more: 3,033 strong runs, 1,853 of them not names; 426
+   families are a strong run in more than one book. New columns say
+   where a run rises: core_from, core_to and core_share give the
+   shortest stretch holding half the uses. Check kept: Ruth's redeem is
+   23 uses (1:- 2:1 3:7 4:15), half of them in 4:4 to 4:8. Redeem is
+   also a strong run in Leviticus (25:24 to 25:49) and Isaiah (44:6 to
+   52:9).
+   *The intersections of every book (15 Dec 2026).* intersections_scan.py
+   reads the runs and finds, for each book, where a strong run stands
+   within 10 words of any other family (the partner need not be a run),
+   at least 3 times in at least 2 verses. A pair is kept if it is
+   surprising inside the book (seen_in book), across the Old Testament
+   (seen_in OT), or both: 13,416 intersections, 11,554 different pairs.
+   Every meeting of those pairs anywhere in the Old Testament is stored
+   in the meetings table (230,153 rows), which is the trace from a book
+   to its echoes. Files: word_map.db tables intersections and meetings,
+   intersections.tsv, intersections_report.txt. Finding to keep in
+   mind: redeem with death in Ruth is stored and traces to Hosea 13:14
+   (1 apart), but inside Ruth the two meet only 4 times in 2 verses
+   (2:20, 4:6), no more than chance for so small a book, and it ranks
+   42nd of Ruth's 48 Old Testament pairs. The count finds it; it does
+   not rank it. Half of the pair's 20 meetings are the avenger of blood
+   in Numbers 35.
+   *The echoes on the Hebrew (15 Dec 2026).* echoes_scan.py builds the
+   echoes again by word family in Hebrew word order, keeping the atlas's
+   rule (two or more books, no more than 6 verses). Two kinds: a phrase
+   of 2 to 6 content words in a row in one verse (neighbours no more
+   than 3 words apart, at least two not names; a two-word phrase must
+   beat chance 5 times; a short phrase held by a longer one in the same
+   verses is dropped), and a rare word (not a name, in 2 to 6 verses).
+   Found: 11,865 phrases, 654 rare words, 34,217 places, and 24,844
+   pairs of verses joined across books (table echo_links, the lines of
+   the network). Checks: Joel 2:13 with Jonah 4:2 (9 words shared),
+   Joel 3:16 with Amos 1:2, Joel 1:15 with Isaiah 13:6, Joel 2:31 with
+   Malachi 4:5. Limits: a phrase must keep its order, so Joel 3:10
+   (plowshares into swords) meets Isaiah 2:4 and Micah 4:3 only through
+   the rare word "plowshare"; long parallels (Kings and Chronicles) give
+   many overlapping six-word phrases; the Aramaic chapters are not
+   bridged. --verse Jol 3:10 prints every echo of one verse.
+   *One map (15 Dec 2026).* map_build.py runs the three scans in order
+   and joins them, so word_map.db (about 48 MB) holds the whole map and
+   needs no other file: tables runs, intersections, meetings, echoes,
+   echo_places, echo_links, and four new ones: members (every root and
+   its family), map_words (the Hebrew words with a place in the map,
+   marked in_run, in_meeting, in_echo), verse_map (what each verse
+   holds) and about. map_lookup.py asks it: --verse Hos 13:14, --word
+   H1350, --pair H1350 H4191, --about. Finding: 180,267 of the 242,869
+   content words (74%) have a place, in 22,926 verses: 50,952 in a run,
+   68,268 in an echo, but 139,157 in a meeting, because pairs of common
+   words (name with call) are stored with all their meetings. The map
+   is wide, not select; narrowing the meetings is a choice still open.
+   *The test list (15 Dec 2026).* map_checks.tsv is a hand-kept list of
+   known cases; map_check.py tests each against word_map.db and prints
+   ok or FAIL with what the map has instead. map_build.py now ends by
+   running it. Eight kinds of check: same, apart (families), run, core
+   (runs), meetings, meet (intersections), link, echo (echoes). 26
+   cases to start: redeem in Ruth (23, half in 4:4 to 4:8), Leviticus
+   and Isaiah; the two locust words in Joel; redeem with death (20
+   meetings, Hosea 13:14 1 apart); Joel 2:13 with Jonah 4:2 and three
+   more Joel echoes; torah with teach, sheol apart from ask. All hold.
+   A FAIL after a switch turned on purpose means the line should be
+   changed, not the map. Add a line whenever a study finds something
+   the map should never lose.
+   *Decisions of 15 Dec 2026 (Andrew).* (a) The map stays wide: every
+   meeting of a stored pair is kept; the size is no problem. (b) The
+   folder proximity_test is renamed word_map (git mv), and the word
+   table proximity_test.db is now words.db; wherever these notes say
+   proximity_test, read word_map. (c) The work is on the branch
+   word-map, which is not pushed; main was set back to what GitHub
+   has, so nothing of this is public yet. (d) No new programs: the map
+   becomes a layer of Word Atlas, as the themes and the constellations
+   are. A module atlas_map.py in the main folder will join it to the
+   program: new sections in a book's dossier, the map's tables carried
+   in the Reader's pack, a Word map menu on the Workbench (rebuild,
+   switches, checks, rating). The map sections must say they count by
+   the corrected families (Ruth's redeem is 23 there, 21 in the older
+   pages) until item 2 below is settled. (e) A rating is wanted: a
+   computed level 1 to 5 for every run, intersection, echo and verse,
+   and Andrew's own mark, kept by hand, which wins; then views of a
+   book, of the whole Old Testament and of a verse or word, each shown
+   at a chosen level. Next: the rating.
 2. **Families for the whole atlas (waiting on 1).**  Whether families.tsv,
    once reviewed, should replace root_families in lxx.db (atlas_morph.py),
    since every page that counts by family would change.
