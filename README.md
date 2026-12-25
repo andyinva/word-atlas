@@ -119,6 +119,40 @@ across every cell, the results questions, and a panel for asking
 Claude questions of the data with the reader's own API key. Hand a
 reader the `.wadb` and the Reader, and they have the findings.
 
+## What the atlas tells a translator: the briefs and the evidence file
+
+    python3 atlas_brief.py verse "Genesis 1:2"
+    python3 atlas_brief.py root H3722
+    python3 atlas_evidence.py reports/word_atlas_0.10.117_2026-10-27.wadb evidence.db
+    python3 atlas_brief.py verse "Genesis 1:2" --evidence evidence.db
+
+`atlas_brief.py` answers two questions from the tables the atlas holds:
+what can be said about this verse, and about this root. The verse brief
+gives the verse and its place on the disagreement strip; for each
+original word its form in the verse, its parsing, the lexicon, how each
+public domain translation rendered it here, its renderings across the
+Bible, the Septuagint's Greek for it, its senses, its company and weight;
+then the echoes, the quotation study's verdict and the formulas. The
+root brief gives the same for a root and lists its verses. Text by
+default, `--json` for one object.
+
+`atlas_evidence.py` writes all of it, for every verse and every root in
+the Bible, once, into `evidence.db`: a SQLite file of rows, written whole
+from a packed dataset (a new dataset means a new file), that the
+translation workbench opens read only and reads instead of asking Word
+Atlas for a brief as it goes. Everything in it concerns the source side,
+so one file serves a translation into any language, and a second pass;
+Word Atlas need not be installed where the translation is made. The
+manifest table records the dataset, the canon run and the time, for the
+workbench to keep with each decision; `schema_notes` inside the file
+describes every table and column. `--evidence` makes `atlas_brief.py`
+print a brief from that file alone, and the test suite checks that the
+text is the one the dataset gives. Writing the file takes about 35
+minutes on two processes and the file is about 470 MB; section 28i of
+the manual describes the tables, and `--size-report` measures the largest
+table written two ways. The priority rank is the workbench's own and is
+not in it.
+
 ## Credits in the data
 
 `ATTRIBUTION.md` lists every outside dataset the figures rest on, with

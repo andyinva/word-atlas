@@ -122,6 +122,26 @@ class Checker:
             return False, "the two verses are not joined"
         return row[0] >= int(shared), f"{row[0]} words shared"
 
+    def level(self, what, first, second, least):
+        """A run, a pair or a verse is rated at least this level."""
+        if what == "run":
+            row = self.db.execute("select level from runs where book = ? and family = ?",
+                                  (first, self.family(second))).fetchone()
+        elif what == "pair":
+            fa, fb = self.family(first), self.family(second)
+            row = self.db.execute(
+                "select max(level) from intersections where (family_a = ? and family_b = ?) "
+                "or (family_a = ? and family_b = ?)", (fa, fb, fb, fa)).fetchone()
+        elif what == "verse":
+            book, ch, vs = self.verse(f"{first} {second}")
+            row = self.db.execute("select level from verse_map where book = ? and chapter = ? "
+                                  "and verse = ?", (book, ch, vs)).fetchone()
+        else:
+            return False, "the kind must be run, pair or verse"
+        if not row or row[0] is None:
+            return False, "not in the map, or the map has no levels yet"
+        return row[0] >= int(least), f"level {row[0]}"
+
     def echo(self, where, number):
         book, ch, vs = self.verse(where)
         family = self.family(number)
@@ -134,7 +154,7 @@ class Checker:
 
 # how many columns each check takes before the note, least and most
 COLUMNS = {"same": (2, 2), "apart": (2, 2), "run": (3, 4), "core": (4, 4),
-           "meetings": (3, 3), "meet": (4, 4), "link": (3, 3), "echo": (2, 2)}
+           "meetings": (3, 3), "meet": (4, 4), "link": (3, 3), "echo": (2, 2), "level": (4, 4)}
 
 
 def main():

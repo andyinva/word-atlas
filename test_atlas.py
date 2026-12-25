@@ -189,7 +189,7 @@ def test_dossier(atlas, only):
     # The contents at the head point at the right lines (0.10.66)
     lines = text.split("\n")
     pointed = 0
-    for l in lines[:80]:
+    for l in lines[:600]:    # the standard head (REPORT_STANDARD.md) stands before the contents
         m = re.match(r"  line\s+(\d+),\s+\d+ lines: (.*)", l)
         if m:
             pointed += 1
@@ -1433,6 +1433,12 @@ def read(name):
         return f.read()
 
 
+def manual_path(name):
+    """A manual's place under the program folder: documentation/ if it is there, else beside the program."""
+    return os.path.join("documentation", name) if os.path.exists(
+        os.path.join(PROGRAM_DIR, "documentation", name)) else name
+
+
 WORKBENCH_SCRIPT = """
 import sys
 from PyQt6.QtWidgets import QApplication
@@ -2227,12 +2233,91 @@ def test_brief(only):
         report(name, ok, note)
 
 
+def test_evidence(only):
+    """
+    The evidence file (atlas_evidence.py, 0.10.118): a file written from the
+    dataset holds the verse brief and the root brief so completely that the
+    briefs printed from the file alone are the same as those printed from the
+    dataset.  Genesis 1:2 and Romans 3:25 (and, for the root brief, H922 and
+    G2435) are written into a small file and read back; every table and
+    column has its note; and the file opens read only.  The file written for
+    the test holds only those verses and the roots in them (the others with
+    their forms only); atlas_evidence.py writes all of the Bible.
+    """
+    import json as _json
+    import sqlite3
+    import tempfile
+    import atlas_brief as B
+    import atlas_evidence as E
+    names = ("evidence: Genesis 1:2 printed from the file is the brief printed from the dataset",
+             "evidence: Romans 3:25 the same, and the root briefs of H922 and G2435",
+             "evidence: every table and column has its note; the file opens read only and its rows add up")
+    if only and not any(only in n for n in names):
+        return
+    refs = ["Genesis 1:2", "Romans 3:25"]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "evidence.db")
+        try:
+            E.build(B.RESULTS_PATH, path, processes=1, log=lambda *_: None, verses=refs)
+            fresh = B.Brief(B.Sources())
+            from_file = E.EvidenceBrief(path)
+        except Exception:
+            report(names[0], False, traceback.format_exc().strip().splitlines()[-1])
+            return
+
+        def same(kind, what):
+            """(equal, note): the dict and the text of a brief from the dataset and from the file."""
+            a = fresh.verse(what) if kind == "verse" else fresh.root(what)
+            b = from_file.verse(what) if kind == "verse" else from_file.root(what)
+            squash = lambda d: _json.loads(_json.dumps({k: v for k, v in d.items() if k not in ("made", "read", "missing")},
+                                                      ensure_ascii=False, sort_keys=True))
+            ta = "\n".join(l for l in B.text_of(a).splitlines() if not l.startswith("Read:"))
+            tb = "\n".join(l for l in B.text_of(b).splitlines() if not l.startswith("Read:"))
+            if squash(a) != squash(b):
+                keys = [k for k in squash(a) if squash(a)[k] != squash(b).get(k)]
+                return False, f"{what}: the dicts differ in {', '.join(keys)}"
+            return ta == tb, f"{what}: {len(ta.splitlines())} lines, {len(squash(a).get('words', []))} words"
+        name = names[0]
+        if not only or only in name:
+            ok, note = same("verse", refs[0])
+            report(name, ok, note)
+        name = names[1]
+        if not only or only in name:
+            parts = [same("verse", refs[1]), same("root", "H922"), same("root", "G2435")]
+            report(name, all(ok for ok, _n in parts), "; ".join(n for _ok, n in parts))
+        name = names[2]
+        if not only or only in name:
+            db = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+            noted = {(t, c) for t, c in db.execute("SELECT table_name, column_name FROM schema_notes")}
+            missing = []
+            for (t,) in db.execute("SELECT name FROM sqlite_master WHERE type IN ('table', 'view') AND name NOT LIKE 'sqlite_%'"):
+                if (t, "") not in noted:
+                    missing.append(t)
+                for row in db.execute(f"PRAGMA table_info({t})"):
+                    if (t, row[1]) not in noted:
+                        missing.append(f"{t}.{row[1]}")
+            order = _json.loads(db.execute("SELECT value FROM manifest WHERE key = 'translation_order'").fetchone()[0])
+            widths = {len(_json.loads(r[0])) for r in db.execute("SELECT renderings FROM word_renderings_here "
+                                                                 "WHERE renderings IS NOT NULL")}
+            try:
+                db.execute("INSERT INTO manifest VALUES ('x', 'y')")
+                read_only = False
+            except sqlite3.OperationalError:
+                read_only = True
+            counts = [db.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0] for t in ("verses", "verse_words", "roots")]
+            db.close()
+            report(name, not missing and widths == {len(order)} and read_only and counts[0] == 2 and counts[2] > 14000,
+                   ", ".join(missing[:6]) or f"{len(order)} translations in a row; {counts[0]} verses, {counts[1]} words, "
+                   f"{counts[2]} roots; read only {read_only}")
+
+
 def test_housekeeping(only):
     version = atlas_pages.VERSION
     name = "housekeeping: one version everywhere"
     if not only or only in name:
         problems = []
-        manual = read("WORD_ATLAS_MANUAL.md")
+        # the manuals are kept in documentation/ (15 Dec 2026); the old place is still looked in
+        manual = read(manual_path("WORD_ATLAS_MANUAL.md"))
         m = re.search(r"^For version ([\d.]+)\.", manual, re.M)
         if not m or m.group(1) != version:
             problems.append(f"manual says {m.group(1) if m else 'nothing'}, program {version}")
@@ -2249,8 +2334,13 @@ def test_housekeeping(only):
     name = "housekeeping: no em dash in the project's files"
     if not only or only in name:
         found = []
-        for fn in sorted(os.listdir(PROGRAM_DIR)):
-            if fn.endswith((".py", ".md")) and not fn.startswith("."):
+        # the program folder, and the manuals in documentation/ (not its schemas, which are
+        # written from the databases)
+        docs = os.path.join(PROGRAM_DIR, "documentation")
+        names = sorted(os.listdir(PROGRAM_DIR)) + (
+            sorted(os.path.join("documentation", n) for n in os.listdir(docs)) if os.path.isdir(docs) else [])
+        for fn in names:
+            if fn.endswith((".py", ".md")) and not os.path.basename(fn).startswith("."):
                 text = read(fn)
                 if EM_DASH in text:
                     line = next(i + 1 for i, l in enumerate(text.splitlines()) if EM_DASH in l)
@@ -2295,6 +2385,8 @@ def main(argv):
               "a crux; Genesis 10:14 not; Daniel 4:1 merged; the four tables noted")
         print("translit: the test words; Genesis 1:2 tohu vavohu; the label with and without the original")
         print("brief: Genesis 1:2's H922 vavohu and Geneva; the echo to Jeremiah 4:23; the JSON blocks; results alone")
+        print("evidence: Genesis 1:2 and Romans 3:25 and the root briefs of H922 and G2435 printed from evidence.db are "
+              "the briefs printed from the dataset; every table and column noted; read only")
         print("housekeeping: one version everywhere; no em dash; every module compiles")
         return 0
     started = time.perf_counter()
@@ -2314,6 +2406,7 @@ def main(argv):
     test_renderings(only)
     test_translit(only)
     test_brief(only)
+    test_evidence(only)
     test_window(only)
     test_smoke(atlas, only)
     test_dossier(atlas, only)

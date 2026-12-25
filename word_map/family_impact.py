@@ -8,7 +8,7 @@ WHAT IT IS FOR
     a switch in family_switches.tsv (see step 8 in family_check.py).  This
     program turns one or more switches the other way IN A SCRATCH FOLDER,
     builds the families both ways, and reports the difference.  Nothing in
-    the word_map folder is changed except family_impact.txt, the
+    the word_map folder is changed except family_impact_report.txt, the
     report it writes.
 
 HOW TO RUN IT
@@ -58,7 +58,23 @@ import sys
 import tempfile
 from collections import Counter, defaultdict
 
+# the standard head every Word Atlas report carries; the module lives in the main folder
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import atlas_report_head as head
+
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+# the glossary and switches both of this script's reports carry
+IMPACT_TERMS = ["switch", "family", "head", "correction", "uses", "window", "meeting"]
+IMPACT_MORE = [("now, tried", "Now is the state of the switch in family_switches.tsv; tried is the other state."),
+               ("moved", "A word that belongs to a different family when the switch is turned."),
+               ("the two sides", "The words that move, and the family they move to or from.")]
+IMPACT_SWITCHES = [("NAME ...", "the switch or switches to try the other way, by name"),
+                   ("--list", "list the switches and stop"),
+                   ("--all", "try every switch in turn and write family_switches_report.txt "
+                             "and family_switches_stats.tsv"),
+                   ("--window N", "words apart that still count as standing together (10)"),
+                   ("--db FILE", "the word table (words.db)")]
 
 
 def read_switches(path):
@@ -265,21 +281,52 @@ def main():
             with tempfile.TemporaryDirectory() as flip_dir:
                 flipped = build(flip_dir, args.switch)
             text = "\n".join(compare(now, flipped, args.switch, switches, lines, places, args.window)[0]) + "\n"
-            with open(os.path.join(HERE, "family_impact.txt"), "w", encoding="utf-8") as f:
-                f.write(text)
+            top = head.ReportHead(
+                title="Family impact: what turning a switch changes",
+                script=__file__,
+                holds=["One trial: the word families were built twice, once as they stand and once "
+                       "with the named switch turned the other way, and the two were compared.  "
+                       "Nothing was changed by the trial.",
+                       "Four parts follow.  1: the words that change family.  2: the size of the "
+                       "families both ways.  3: the books where the moved words are used most.  "
+                       "4: how often the two sides stand close together in the text, which shows "
+                       "how much the map would differ.  To keep a change, set the switch in "
+                       "family_switches.tsv and build again."],
+                terms=IMPACT_TERMS, more_terms=IMPACT_MORE,
+                examples=[("family_impact.py --list", "the switches and their state"),
+                          ("family_impact.py ish-isha-apart", "try one switch the other way"),
+                          ("family_impact.py adam-apart adamah-apart", "try two together"),
+                          ("family_impact.py --all", "try every switch, with a record of each")],
+                switches=IMPACT_SWITCHES,
+                built_from=["family_check.py, run twice in scratch folders", "words.db (the word table)"])
+            path = head.report_file("family_impact", subfolder="word_map")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("\n".join(top.lines(path)) + "\n" + text)
             print(text)
-            print(f"(also written to {os.path.join(HERE, 'family_impact.txt')})")
+            print(f"(also written to {path})")
             return
 
         # ---- --all: every switch in turn, and the record kept beside them -------
         import datetime
         today = datetime.date.today().isoformat()
-        report = [f"THE SWITCHES AND WHAT EACH ONE MOVES    (built {today} by family_impact.py --all)",
-                  "",
-                  "Each block tries one switch the other way and leaves the rest as they are.",
-                  "'Now' is the state in family_switches.tsv; 'tried' is the other state.",
-                  "Change a switch in family_switches.tsv, not here: this file is rebuilt each time.",
-                  ""]
+        top = head.ReportHead(
+            title="The switches and what each one moves",
+            script=__file__,
+            holds=["The record kept beside the switches.  Each block tries one switch the other "
+                   "way, leaves the rest as they are, and sets out what would change: the words "
+                   "that move, the family sizes both ways, the books most touched, and how often "
+                   "the two sides stand close together.",
+                   "Change a switch in family_switches.tsv, not here: this file is written afresh "
+                   "each time.  The same figures, one line a switch, are in family_switches_stats.tsv."],
+            terms=IMPACT_TERMS, more_terms=IMPACT_MORE,
+            examples=[("family_impact.py --all", "try every switch and write this report"),
+                      ("family_impact.py --list", "the switches and their state"),
+                      ("family_impact.py ish-isha-apart", "one switch, written to family_impact_report.txt")],
+            switches=IMPACT_SWITCHES,
+            built_from=["family_check.py, run once for each switch in scratch folders",
+                        "words.db (the word table)"])
+        switches_path = head.report_file("family_switches", subfolder="word_map")
+        report = top.lines(switches_path) + [f"built {today}", ""]
         rows = []
         for name, (on, what) in switches.items():
             print(f"trying {name} ...", flush=True)
@@ -290,14 +337,14 @@ def main():
             rows.append([name, "on" if on else "off", len(lines.get(name, [])), stats.get("words_moved", 0),
                          stats.get("uses_moved", 0), stats.get("meetings", ""), stats.get("top_books", ""),
                          stats.get("families", ""), stats.get("first_meetings", ""), what])
-    with open(os.path.join(HERE, "family_switches_report.txt"), "w", encoding="utf-8") as f:
+    with open(switches_path, "w", encoding="utf-8") as f:
         f.write("\n".join(report) + "\n")
     with open(os.path.join(HERE, "family_switches_stats.tsv"), "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")
         w.writerow(["switch", "now", "lines", "words_moved", "uses_moved", f"meetings_within_{args.window}_words",
                     "top_books", "families_now_and_tried", "first_meetings", "what_it_does"])
         w.writerows(rows)
-    print(f"\n{len(rows)} switches tried.  Written:\n  {os.path.join(HERE, 'family_switches_report.txt')}"
+    print(f"\n{len(rows)} switches tried.  Written:\n  {switches_path}"
           f"\n  {os.path.join(HERE, 'family_switches_stats.tsv')}")
 
 

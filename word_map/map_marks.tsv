@@ -1,0 +1,17 @@
+# map_marks.tsv  -  Andrew's own ratings of parts of the word map.
+# Kept by hand.  map_rate.py reads it at every build, and a mark here
+# always wins over the level the program works out.
+#
+# mark: 5 = key, 4 = important, 3 = worth seeing, 2 = minor, 1 = slight,
+#       0 = hide it (it stays in the map but shows at no level)
+#
+# Columns are parted by a TAB.  A line that starts with # is a note.
+#
+# kind    what is marked                         first column     second column
+# run     a family in a book                     book code        Strong's number
+# pair    two families wherever they meet        Strong's number  Strong's number
+# link    two verses joined by an echo           verse            verse
+# verse   one verse                              verse            (leave empty)
+#
+# kind	first	second	mark	note
+pair	H1350	H4191	5	redeem with death: the example that set the direction (Ruth, Hosea 13:14)

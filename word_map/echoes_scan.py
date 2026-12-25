@@ -93,6 +93,9 @@ from collections import Counter, defaultdict
 # the word table, the names of families and the book list come from the
 # experiment script, unchanged
 import word_repeat_experiment as wre
+# the standard head every Word Atlas report carries (it lives in the main folder,
+# which word_repeat_experiment has already put on the path)
+import atlas_report_head as head
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -107,7 +110,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", default=os.path.join(HERE, "words.db"), help="word table (from runs_scan.py)")
     ap.add_argument("--map", default=os.path.join(HERE, "word_map.db"), help="database to add the tables to")
-    ap.add_argument("--out", default=os.path.join(HERE, "echoes_report.txt"), help="report file")
+    ap.add_argument("--out", default=head.report_file("echoes", subfolder="word_map", make=False),
+                    help="report file (reports/word_map/echoes_report.txt)")
     ap.add_argument("--show", type=int, default=12, help="verse pairs printed for each book")
     ap.add_argument("--verse", nargs=2, metavar=("BOOK", "CH:VS"),
                     help="print every echo of one verse, e.g. --verse Jol 3:10")
@@ -312,15 +316,33 @@ def main():
 
     # ---- 9. the report --------------------------------------------------------
     by_len = Counter(r[2] for r in echo_rows)
-    out = ["THE ECHOES OF THE HEBREW OLD TESTAMENT  (echoes_scan.py)",
-           f"an echo: in {MIN_BOOKS} or more books and in no more than {MAX_VERSES} verses; "
-           "by word family, in Hebrew word order",
-           f"{n_phrases} phrases (" + ", ".join(f"{by_len[n]} of {n} words" for n in LENGTHS) + ")",
-           f"{len(rare)} rare words;  {len(link_rows)} pairs of verses joined across books",
-           "",
-           "Below, for each book, the verses joined most strongly to a verse of another book.",
-           "shared = different words the two verses share in their echoes; the wording is",
-           "the longest echo between them, word by word in Hebrew order."]
+    top = head.ReportHead(
+        title="The echoes of the Hebrew Old Testament",
+        script=__file__,
+        holds=["For each book, the verses joined most strongly to a verse of another book by an "
+               "echo: a rare phrase or a rare word that both verses hold.  Each line gives the "
+               "verse, the verse it echoes, how many words the two share, and the wording of the "
+               "longest echo between them, word by word in Hebrew order.",
+               "A long parallel (Kings with Chronicles) would fill a book's list, so no more than "
+               "three links to any one other book are printed.  Every echo is in echoes.tsv, every "
+               "link in echo_links.tsv, and both in word_map.db (tables echoes, echo_places, echo_links).",
+               "A phrase must keep its word order to be found.  An echo turned round (Joel 3:10 "
+               "against Isaiah 2:4) is joined only through a rare word the two share."],
+        terms=["family", "echo", "phrase", "rare word", "echo link", "shared"],
+        more_terms=[("echoes", "How many echoes join the two verses."),
+                    ("longest", "The number of words in the longest of them.")],
+        examples=[("echoes_scan.py", "the whole Old Testament"),
+                  ("echoes_scan.py --verse Jol 3:10", "print every echo of one verse (writes no file)"),
+                  ("echoes_scan.py --show 20", "20 links a book in this report")],
+        switches=[("--verse BOOK CH:VS", "print every echo of one verse and stop"),
+                  ("--show N", "links printed for each book (12)"),
+                  ("--out FILE", "where to write this report"),
+                  ("--db FILE, --map FILE", "the word table and the map database (run runs_scan.py first)")],
+        built_from=["words.db (the word table) from runs_scan.py"])
+    out = top.lines(args.out) + [
+        f"an echo: in {MIN_BOOKS} or more books and in no more than {MAX_VERSES} verses",
+        f"{n_phrases} phrases (" + ", ".join(f"{by_len[n]} of {n} words" for n in LENGTHS) + ")",
+        f"{len(rare)} rare words;  {len(link_rows)} pairs of verses joined across books"]
     per_book = defaultdict(list)
     for r in link_rows:              # already strongest first
         per_book[r[0]].append((r, 0))
@@ -342,6 +364,7 @@ def main():
             shown += 1
             if shown >= args.show:
                 break
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)   # reports/word_map may not exist yet
     with open(args.out, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
 

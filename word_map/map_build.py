@@ -23,6 +23,9 @@ file.  It adds four tables:
                 in it and how many echoes it holds
     about       when the map was built and how big each part is
 
+It then runs map_rate.py, which gives every part of the map a level from
+1 to 5 and lays your own marks (map_marks.tsv) over them.
+
 It ends by running map_check.py, which tests the new map against the
 known cases in map_checks.tsv and lists any that no longer hold.
 
@@ -69,6 +72,8 @@ import sys
 from collections import Counter, defaultdict
 
 import word_repeat_experiment as wre
+# the Word Atlas report standard (in the main folder, which the line above put on the path)
+import atlas_report_head as head
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -232,12 +237,28 @@ def main():
     print(f"verses with a place in the map: {len(verse_rows)}")
     print(f"the map is in {args.map}")
 
+    # ---- the levels -----------------------------------------------------------------
+    # map_rate.py gives every run, intersection, echo and verse a level from 1 to 5,
+    # and lays your own marks (map_marks.tsv) over them
+    if os.path.exists(os.path.join(HERE, "map_rate.py")):
+        print("--- map_rate.py")
+        subprocess.run([sys.executable, os.path.join(HERE, "map_rate.py"), "--map", args.map])
+
     # ---- last: the known cases --------------------------------------------------
     # map_check.py tests the map against the hand-kept list map_checks.tsv,
     # so every rebuild ends by saying whether anything known was lost
     if os.path.exists(os.path.join(HERE, "map_check.py")):
         print("--- map_check.py (only the cases that fail are listed)")
         subprocess.run([sys.executable, os.path.join(HERE, "map_check.py"), "--quiet", "--map", args.map])
+
+    # ---- and the reports against the report standard ---------------------------------
+    folder = os.path.join(head.REPORTS_DIR, "word_map")      # where every word map report is written
+    reports = sorted(n for n in os.listdir(folder) if n.endswith(".txt")) if os.path.isdir(folder) else []
+    lacking = {n: head.check(os.path.join(folder, n)) for n in reports}
+    lacking = {n: p for n, p in lacking.items() if p}
+    print(f"--- report standard: {len(reports) - len(lacking)} of {len(reports)} report files conform")
+    for name, problems in lacking.items():
+        print(f"    {name}: " + "; ".join(problems))
 
 
 if __name__ == "__main__":

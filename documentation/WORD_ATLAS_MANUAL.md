@@ -1,6 +1,6 @@
 # Word Atlas: The Manual
 
-For version 0.10.117. Andrew Hopkins, with Claude.
+For version 0.10.118. Andrew Hopkins, with Claude.
 
 This is the one document for Word Atlas. It replaces the cheat sheet,
 the long README and the paper called "Tuning the Rules", and it gathers
@@ -660,6 +660,7 @@ English ones.
 | `atlas_align.py` | The word alignment shared by `atlas_renderings.py` and `Eval_data/hebrew_greek_map.py`: IBM Model 1 read both ways, the two-verse rule and the proper-name ban |
 | `atlas_translit.py` | The Hebrew or Greek word and its transliteration beside every Strong's number (section 28g): builds `lexicon_forms` in metadata.db and results.db; `SHOW_ORIGINAL` turns the display on and off |
 | `atlas_brief.py` | The verse brief and the root brief (section 28h): what the atlas can tell a translator about one verse or one root, as text or as JSON for the translation workbench |
+| `atlas_evidence.py` | The evidence file (section 28i): writes evidence.db, the verse brief and the root brief of the whole Bible as rows, from a packed dataset, for the translation workbench to read on its own; `EvidenceBrief` reads the briefs back from it |
 | `atlas_themes.py` | Themes (section 14b): `import` turns a verse list into a theme file, `load` loads every file of `themes/` into `atlas.db` with the reference check and the strip, `list` shows them; every build calls it |
 | `themes/` | The theme files, one JSON file a theme (`land_inheritance.json`); kept in git, and copied beside a labelled build |
 | `atlas_listed.py` | The cross references (OpenBible.info on the Treasury of Scripture Knowledge, from bibles.db) behind the `listed` column and footers of sections 4, 4e and 6 |
@@ -3288,6 +3289,79 @@ packed dataset's, and `--results-only` reads that file alone, as the
 Reader will. Each brief's head says which sources it read and which
 were missing.
 
+## 28i. The evidence file
+
+The translation workbench should run on its own. Everything the atlas
+gives a translator concerns the source side, the Hebrew and Greek words
+and how they have been read, and none of it depends on the language
+translated into or on which pass this is. So `atlas_evidence.py` writes
+all of it once, for every verse and every root of the Bible, into
+`evidence.db`, and the workbench opens that file read only and reads
+nothing else.
+
+```
+python3 atlas_evidence.py reports/word_atlas_0.10.117_2026-10-27.wadb evidence.db
+python3 atlas_evidence.py DATASET OUT --size-report
+python3 atlas_brief.py verse "Genesis 1:2" --evidence evidence.db
+```
+
+It reads a packed dataset (the .wadb, or its results.db) for the
+disagreement strip, the renderings tables, the word sets, the Hebrew and
+Greek forms and the sources, and, from the program's folder, the
+databases the verse brief reads besides: atlas.db, lxx.db,
+renderings_cache.db, atlas_source.db, the Hebrew to Greek map and the
+quotation readings. It reads them through `atlas_brief.py` itself: each
+verse's brief is made by the brief's own code and shredded into rows, so
+the brief and the file cannot disagree. The file is always written
+whole, in two processes (the roots in chunks and the books, each into a
+part file, merged at the end); nothing writes into it afterwards. Writing
+it from the 0.10.117 dataset took 2,073 seconds (34.5 minutes) and made
+a file of 466.8 MB.
+
+The tables, with the blocks of the verse brief they hold:
+
+| table | what it holds |
+|---|---|
+| `manifest` | the dataset's file name, program version, canon run and pack date, when the build began, this module's version, the translation order |
+| `books`, `translations` | the sixty-six books; the thirty-two translations in the one order the renderings are written in |
+| `verses` | each verse with its King James text, its original, and its place on the disagreement strip (block 1) |
+| `verse_words` | one row per original word in text order: number, the word and its spelling as it stands in the verse, parsing, the King James word, the sense here; prefixes and suffixes as columns on the word (blocks 1 and 5) |
+| `word_renderings_here` | for each content word, how each translation rendered it here, one row per word with all thirty-two renderings in one JSON array (block 2) |
+| `roots` | one row per Strong's number: forms, lexicon entry, counts in each testament, home book, hapax and rare (blocks 1 and 7) |
+| `root_renderings`, `root_kjv` | the renderings spread per root per translation, and the King James's own renderings with counts (block 3) |
+| `root_septuagint`, `verse_septuagint` | the Greek that renders each Hebrew root and the Hebrew each Greek root renders; the Greek of the Septuagint in each verse for each Hebrew word (block 4) |
+| `root_senses` | each distinct gloss of a root with its count (block 5) |
+| `root_company`, `sets`, `set_members`, `set_windows`, view `verse_sets`, `root_counts` | each root's five strongest neighbours per book and in the Bible; the constellations, frames and phrases and the places they stand; the root's count in each book (blocks 6 and 7) |
+| `verse_echoes`, `verse_quotations` | every echo between two verses in both directions; the quotation study's pairs with their Greek and Hebrew (block 8) |
+| `verse_formulas` | the set phrases of a verse that recur (block 9) |
+| `root_verses` | every verse a root occurs in, with the King James's word there |
+| `sources`, `schema_notes` | the dataset's sources table copied whole; what every table and column holds, in plain words |
+
+`word_renderings_here` is the large table. Written one row per rendering
+it would hold 7,704,374 rows and the file would be 499.7 MB; written one
+row per word (318,308 rows), all the renderings in one JSON array in the
+order of `manifest.translation_order`, it is 155.7 MB of the 466.8 MB.
+Without it the file is 291.0 MB. The sizes of the other large tables are
+in IMPROVEMENTS.md.
+
+What is not in it. The priority rank is the workbench's own table and
+belongs in its database. The atlas keeps a root's neighbours for each book
+and for the whole Bible, not for each testament, so the file has none for
+a testament. The workbench's drafts and glossary, which the brief can
+show beside a root when it is given the workbench's project.db, are the
+workbench's too.
+
+**Reading the file.** `atlas_evidence.EvidenceBrief(path)` has `verse(ref)`
+and `root(number)`, and returns the same dicts the brief makes from the
+dataset; `atlas_brief.py ... --evidence` prints them as text or JSON. The
+workbench may copy that class and use nothing else of the module. The test
+(`python3 test_atlas.py evidence`) writes a file for Genesis 1:2 and
+Romans 3:25 and checks that those two verses and the root briefs of H922
+and G2435 come out of the file as the same dict and the same text as from
+the dataset, apart from the head line that says what was read; 503 verses
+and 405 roots chosen across the whole Bible from the full file were
+compared the same way and agreed.
+
 ## 29. What the atlas cannot see
 
 A manual should say where its instrument stops. The atlas counts
@@ -5701,6 +5775,13 @@ fall when no partner changes side.
 
 **0.10.14.** Inference and share absorption within the verse's own
 language, so no Hebrew word takes an Aramaic number (a rebuild).
+
+**0.10.118.** The evidence file (section 28i): `atlas_evidence.py` writes
+evidence.db, the verse brief and the root brief for every verse and root of
+the Bible as rows, from a packed dataset, and `EvidenceBrief` and
+`atlas_brief.py --evidence` read the briefs back from it alone. The brief
+gains one key, the length of each echo's phrase (`words`), and its sets are
+ordered by keyness and then by set number. No page changes.
 
 **0.10.117.** The form the text has (section 28g): `lexicon_forms` gains
 `translit_text`, `script_text` and `attested_share`; beside a number the

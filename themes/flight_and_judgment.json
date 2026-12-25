@@ -1,0 +1,742 @@
+{
+ "schema_version": 1,
+ "theme": {
+  "id": "flight_and_judgment",
+  "name": "Judgment, flight and the Son of man coming (Ezekiel 7 and Matthew 24)",
+  "created": "2026-11-03",
+  "source_file": "found by hand with Claude, 3 Nov 2026 (Ezk 7:15-16 and Mat 24 verse lists)",
+  "require_patterns": [],
+  "companion_terms": [],
+  "notes": "Core: the verses Andrew supplied. Borderline: parallels found by the verse-level searches (English stems, Greek Strong's roots, Septuagint) and thematic parallels from Ezekiel 7; each reason says what is shared. Excluded: matches that share only generic or unrelated words, kept with the reason. Joe 2:9 found no New Testament wording match. The Ezekiel 7:15 'in the field' is Septuagint pedion, Matthew 24:18 is agros: same phrase in English, different Greek word."
+ },
+ "verses": [
+  {
+   "ref": "Ezk 7:15",
+   "book": "Ezk",
+   "chapter": 7,
+   "verse": 15,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Ezk 7:15"
+   ],
+   "texts": [
+    "The sword is without, and the pestilence and the famine within: he that is in the field shall die with the sword; and he that is in the city, famine and pestilence shall devour him."
+   ]
+  },
+  {
+   "ref": "Ezk 7:16",
+   "book": "Ezk",
+   "chapter": 7,
+   "verse": 16,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Ezk 7:16"
+   ],
+   "texts": [
+    "But they that escape of them shall escape, and shall be on the mountains like doves of the valleys, all of them mourning, every one for his iniquity."
+   ]
+  },
+  {
+   "ref": "Mat 24:18",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 18,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mat 24:18"
+   ],
+   "texts": [
+    "Neither let him which is in the field return back to take his clothes."
+   ]
+  },
+  {
+   "ref": "Luk 17:31",
+   "book": "Luk",
+   "chapter": 17,
+   "verse": 31,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Luk 17:31"
+   ],
+   "texts": [
+    "In that day, he which shall be upon the housetop, and his stuff in the house, let him not come down to take it away: and he that is in the field, let him likewise not return back."
+   ]
+  },
+  {
+   "ref": "Mat 24:43",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 43,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mat 24:43"
+   ],
+   "texts": [
+    "But know this, that if the goodman of the house had known in what watch the thief would come, he would have watched, and would not have suffered his house to be broken up."
+   ]
+  },
+  {
+   "ref": "Mat 24:44",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 44,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mat 24:44"
+   ],
+   "texts": [
+    "Therefore be ye also ready: for in such an hour as ye think not the Son of man cometh."
+   ]
+  },
+  {
+   "ref": "Joe 2:9",
+   "book": "Joe",
+   "chapter": 2,
+   "verse": 9,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Joe 2:9"
+   ],
+   "texts": [
+    "They shall run to and fro in the city; they shall run upon the wall, they shall climb up upon the houses; they shall enter in at the windows like a thief."
+   ]
+  },
+  {
+   "ref": "Mat 24:30",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 30,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mat 24:30"
+   ],
+   "texts": [
+    "And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory."
+   ]
+  },
+  {
+   "ref": "Dan 7:13",
+   "book": "Dan",
+   "chapter": 7,
+   "verse": 13,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Dan 7:13"
+   ],
+   "texts": [
+    "I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him."
+   ]
+  },
+  {
+   "ref": "Mat 26:64",
+   "book": "Mat",
+   "chapter": 26,
+   "verse": 64,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mat 26:64"
+   ],
+   "texts": [
+    "Jesus saith unto him, Thou hast said: nevertheless I say unto you, Hereafter shall ye see the Son of man sitting on the right hand of power, and coming in the clouds of heaven."
+   ]
+  },
+  {
+   "ref": "Mar 14:62",
+   "book": "Mar",
+   "chapter": 14,
+   "verse": 62,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mar 14:62"
+   ],
+   "texts": [
+    "And Jesus said, I am: and ye shall see the Son of man sitting on the right hand of power, and coming in the clouds of heaven."
+   ]
+  },
+  {
+   "ref": "Mat 24:21",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 21,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Mat 24:21"
+   ],
+   "texts": [
+    "For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be."
+   ]
+  },
+  {
+   "ref": "Joe 2:2",
+   "book": "Joe",
+   "chapter": 2,
+   "verse": 2,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Joe 2:2"
+   ],
+   "texts": [
+    "A day of darkness and of gloominess, a day of clouds and of thick darkness, as the morning spread upon the mountains: a great people and a strong; there hath not been ever the like, neither shall be any more after it, even to the years of many generations."
+   ]
+  },
+  {
+   "ref": "Dan 12:1",
+   "book": "Dan",
+   "chapter": 12,
+   "verse": 1,
+   "role": "core",
+   "reason": "",
+   "source_refs": [
+    "Dan 12:1"
+   ],
+   "texts": [
+    "And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book."
+   ]
+  },
+  {
+   "ref": "Mat 24:7",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 7,
+   "role": "borderline",
+   "reason": "famines and pestilences, as Ezk 7:15; 'pestilences' is in the Textus Receptus and Byzantine text only",
+   "source_refs": [
+    "Mat 24:7"
+   ],
+   "texts": [
+    "For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places."
+   ]
+  },
+  {
+   "ref": "Luk 21:11",
+   "book": "Luk",
+   "chapter": 21,
+   "verse": 11,
+   "role": "borderline",
+   "reason": "famines and pestilences, as Ezk 7:15 (all Greek texts)",
+   "source_refs": [
+    "Luk 21:11"
+   ],
+   "texts": [
+    "And great earthquakes shall be in divers places, and famines, and pestilences; and fearful sights and great signs shall there be from heaven."
+   ]
+  },
+  {
+   "ref": "Mat 24:16",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 16,
+   "role": "borderline",
+   "reason": "flee into the mountains, as Ezk 7:16 (the Latin of Ezk 7:16 also says 'flee')",
+   "source_refs": [
+    "Mat 24:16"
+   ],
+   "texts": [
+    "Then let them which be in Judea flee into the mountains:"
+   ]
+  },
+  {
+   "ref": "Mat 24:17",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 17,
+   "role": "borderline",
+   "reason": "on the housetop, not come down (Luk 17:31 parallel)",
+   "source_refs": [
+    "Mat 24:17"
+   ],
+   "texts": [
+    "Let him which is on the housetop not come down to take any thing out of his house:"
+   ]
+  },
+  {
+   "ref": "Mar 13:15",
+   "book": "Mar",
+   "chapter": 13,
+   "verse": 15,
+   "role": "borderline",
+   "reason": "housetop, not come down (Luk 17:31 parallel)",
+   "source_refs": [
+    "Mar 13:15"
+   ],
+   "texts": [
+    "And let him that is on the housetop not go down into the house, neither enter therein, to take any thing out of his house:"
+   ]
+  },
+  {
+   "ref": "Mar 13:16",
+   "book": "Mar",
+   "chapter": 13,
+   "verse": 16,
+   "role": "borderline",
+   "reason": "in the field, turn back to take the garment; all five rare Greek words shared with Mat 24:18",
+   "source_refs": [
+    "Mar 13:16"
+   ],
+   "texts": [
+    "And let him that is in the field not turn back again for to take up his garment."
+   ]
+  },
+  {
+   "ref": "Mat 24:40",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 40,
+   "role": "borderline",
+   "reason": "'in the field' but a taken-and-left image, not a flight warning",
+   "source_refs": [
+    "Mat 24:40"
+   ],
+   "texts": [
+    "Then shall two be in the field; the one shall be taken, and the other left."
+   ]
+  },
+  {
+   "ref": "Luk 17:36",
+   "book": "Luk",
+   "chapter": 17,
+   "verse": 36,
+   "role": "borderline",
+   "reason": "'in the field' but a taken-and-left image, not a flight warning",
+   "source_refs": [
+    "Luk 17:36"
+   ],
+   "texts": [
+    "Two men shall be in the field; the one shall be taken, and the other left."
+   ]
+  },
+  {
+   "ref": "Luk 12:39",
+   "book": "Luk",
+   "chapter": 12,
+   "verse": 39,
+   "role": "borderline",
+   "reason": "goodman of the house, the thief, broken through; five of five Greek words shared with Mat 24:43",
+   "source_refs": [
+    "Luk 12:39"
+   ],
+   "texts": [
+    "And this know, that if the goodman of the house had known what hour the thief would come, he would have watched, and not have suffered his house to be broken through."
+   ]
+  },
+  {
+   "ref": "Luk 12:40",
+   "book": "Luk",
+   "chapter": 12,
+   "verse": 40,
+   "role": "borderline",
+   "reason": "be ready, an hour ye think not; parallel to Mat 24:44",
+   "source_refs": [
+    "Luk 12:40"
+   ],
+   "texts": [
+    "Be ye therefore ready also: for the Son of man cometh at an hour when ye think not."
+   ]
+  },
+  {
+   "ref": "Rev 3:3",
+   "book": "Rev",
+   "chapter": 3,
+   "verse": 3,
+   "role": "borderline",
+   "reason": "watch, come as a thief",
+   "source_refs": [
+    "Rev 3:3"
+   ],
+   "texts": [
+    "Remember therefore how thou hast received and heard, and hold fast, and repent. If therefore thou shalt not watch, I will come on thee as a thief, and thou shalt not know what hour I will come upon thee."
+   ]
+  },
+  {
+   "ref": "Rev 16:15",
+   "book": "Rev",
+   "chapter": 16,
+   "verse": 15,
+   "role": "borderline",
+   "reason": "come as a thief, blessed is he that watcheth",
+   "source_refs": [
+    "Rev 16:15"
+   ],
+   "texts": [
+    "Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame."
+   ]
+  },
+  {
+   "ref": "Mat 6:19",
+   "book": "Mat",
+   "chapter": 6,
+   "verse": 19,
+   "role": "borderline",
+   "reason": "thief breaking through (digging through); shares thief and broken-into with Mat 24:43, different subject",
+   "source_refs": [
+    "Mat 6:19"
+   ],
+   "texts": [
+    "Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:"
+   ]
+  },
+  {
+   "ref": "Mar 13:26",
+   "book": "Mar",
+   "chapter": 13,
+   "verse": 26,
+   "role": "borderline",
+   "reason": "Son of man coming in the clouds with power and glory; parallel to Mat 24:30",
+   "source_refs": [
+    "Mar 13:26"
+   ],
+   "texts": [
+    "And then shall they see the Son of man coming in the clouds with great power and glory."
+   ]
+  },
+  {
+   "ref": "Luk 21:27",
+   "book": "Luk",
+   "chapter": 21,
+   "verse": 27,
+   "role": "borderline",
+   "reason": "Son of man coming in a cloud with power and great glory; parallel to Mat 24:30",
+   "source_refs": [
+    "Luk 21:27"
+   ],
+   "texts": [
+    "And then shall they see the Son of man coming in a cloud with power and great glory."
+   ]
+  },
+  {
+   "ref": "Rev 1:7",
+   "book": "Rev",
+   "chapter": 1,
+   "verse": 7,
+   "role": "borderline",
+   "reason": "coming with clouds, the tribes of the earth mourn (same Greek 'mourn' and 'tribes' as Mat 24:30)",
+   "source_refs": [
+    "Rev 1:7"
+   ],
+   "texts": [
+    "Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen."
+   ]
+  },
+  {
+   "ref": "Luk 22:69",
+   "book": "Luk",
+   "chapter": 22,
+   "verse": 69,
+   "role": "borderline",
+   "reason": "Son of man sit on the right hand of the power of God; parallel to Mat 26:64",
+   "source_refs": [
+    "Luk 22:69"
+   ],
+   "texts": [
+    "Hereafter shall the Son of man sit on the right hand of the power of God."
+   ]
+  },
+  {
+   "ref": "Rev 6:8",
+   "book": "Rev",
+   "chapter": 6,
+   "verse": 8,
+   "role": "borderline",
+   "reason": "sword, famine and death; the Septuagint of Ezk 7:15 has the same three",
+   "source_refs": [
+    "Rev 6:8"
+   ],
+   "texts": [
+    "And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth."
+   ]
+  },
+  {
+   "ref": "Rev 18:8",
+   "book": "Rev",
+   "chapter": 18,
+   "verse": 8,
+   "role": "borderline",
+   "reason": "death, mourning and famine in one day; ties Ezk 7 to the harlot city",
+   "source_refs": [
+    "Rev 18:8"
+   ],
+   "texts": [
+    "Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire: for strong is the Lord God who judgeth her."
+   ]
+  },
+  {
+   "ref": "Rom 8:35",
+   "book": "Rom",
+   "chapter": 8,
+   "verse": 35,
+   "role": "borderline",
+   "reason": "famine and sword together",
+   "source_refs": [
+    "Rom 8:35"
+   ],
+   "texts": [
+    "Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?"
+   ]
+  },
+  {
+   "ref": "Mat 24:6",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 6,
+   "role": "borderline",
+   "reason": "rumours of wars; compare Ezk 7:26, rumour upon rumour (thematic, no shared Greek word)",
+   "source_refs": [
+    "Mat 24:6"
+   ],
+   "texts": [
+    "And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet."
+   ]
+  },
+  {
+   "ref": "Mat 24:15",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 15,
+   "role": "borderline",
+   "reason": "abomination of desolation spoken of by Daniel",
+   "source_refs": [
+    "Mat 24:15"
+   ],
+   "texts": [
+    "When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)"
+   ]
+  },
+  {
+   "ref": "Mat 24:31",
+   "book": "Mat",
+   "chapter": 24,
+   "verse": 31,
+   "role": "borderline",
+   "reason": "trumpet; compare Ezk 7:14 (thematic; Septuagint 'trumpet' is the one shared word)",
+   "source_refs": [
+    "Mat 24:31"
+   ],
+   "texts": [
+    "And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other."
+   ]
+  },
+  {
+   "ref": "Ezk 7:12",
+   "book": "Ezk",
+   "chapter": 7,
+   "verse": 12,
+   "role": "borderline",
+   "reason": "the time is come, the day draweth near; buyer and seller (thematic parallel to Mat 24:37-39)",
+   "source_refs": [
+    "Ezk 7:12"
+   ],
+   "texts": [
+    "The time is come, the day draweth near: let not the buyer rejoice, nor the seller mourn: for wrath is upon all the multitude thereof."
+   ]
+  },
+  {
+   "ref": "Ezk 7:14",
+   "book": "Ezk",
+   "chapter": 7,
+   "verse": 14,
+   "role": "borderline",
+   "reason": "they have blown the trumpet (thematic parallel to Mat 24:31)",
+   "source_refs": [
+    "Ezk 7:14"
+   ],
+   "texts": [
+    "They have blown the trumpet, even to make all ready; but none goeth to the battle: for my wrath is upon all the multitude thereof."
+   ]
+  },
+  {
+   "ref": "Ezk 7:19",
+   "book": "Ezk",
+   "chapter": 7,
+   "verse": 19,
+   "role": "borderline",
+   "reason": "silver and gold cannot deliver in the day of wrath (thematic parallel to Mat 24:17-18, goods left behind)",
+   "source_refs": [
+    "Ezk 7:19"
+   ],
+   "texts": [
+    "They shall cast their silver in the streets, and their gold shall be removed: their silver and their gold shall not be able to deliver them in the day of the wrath of the Lord: they shall not satisfy their souls, neither fill their bowels: because it is the stumblingblock of their iniquity."
+   ]
+  },
+  {
+   "ref": "Ezk 7:26",
+   "book": "Ezk",
+   "chapter": 7,
+   "verse": 26,
+   "role": "borderline",
+   "reason": "rumour upon rumour, a vision sought of the prophet (thematic parallel to Mat 24:6, 24:11)",
+   "source_refs": [
+    "Ezk 7:26"
+   ],
+   "texts": [
+    "Mischief shall come upon mischief, and rumour shall be upon rumour; then shall they seek a vision of the prophet; but the law shall perish from the priest, and counsel from the ancients."
+   ]
+  },
+  {
+   "ref": "Ezk 26:6",
+   "book": "Ezk",
+   "chapter": 26,
+   "verse": 6,
+   "role": "borderline",
+   "reason": "daughters in the field slain by the sword; second use of the Ezk 7:15 pattern",
+   "source_refs": [
+    "Ezk 26:6"
+   ],
+   "texts": [
+    "And her daughters which are in the field shall be slain by the sword; and they shall know that I am the Lord."
+   ]
+  },
+  {
+   "ref": "Ezk 26:8",
+   "book": "Ezk",
+   "chapter": 26,
+   "verse": 8,
+   "role": "borderline",
+   "reason": "slay with the sword thy daughters in the field",
+   "source_refs": [
+    "Ezk 26:8"
+   ],
+   "texts": [
+    "He shall slay with the sword thy daughters in the field: and he shall make a fort against thee, and cast a mount against thee, and lift up the buckler against thee."
+   ]
+  },
+  {
+   "ref": "Mat 15:4",
+   "book": "Mat",
+   "chapter": 15,
+   "verse": 4,
+   "role": "excluded",
+   "reason": "matched Ezk 7:15 on 'death' only; this is the commandment 'let him die the death'",
+   "source_refs": [
+    "Mat 15:4"
+   ],
+   "texts": [
+    "For God commanded, saying, Honour thy father and mother: and, He that curseth father or mother, let him die the death."
+   ]
+  },
+  {
+   "ref": "Mar 7:10",
+   "book": "Mar",
+   "chapter": 7,
+   "verse": 10,
+   "role": "excluded",
+   "reason": "matched Ezk 7:15 on 'death' only; the same commandment as Mat 15:4",
+   "source_refs": [
+    "Mar 7:10"
+   ],
+   "texts": [
+    "For Moses said, Honour thy father and thy mother; and, Whoso curseth father or mother, let him die the death:"
+   ]
+  },
+  {
+   "ref": "2Co 7:5",
+   "book": "2Co",
+   "chapter": 7,
+   "verse": 5,
+   "role": "excluded",
+   "reason": "'without' and 'within' only, a word pair with no shared subject",
+   "source_refs": [
+    "2Co 7:5"
+   ],
+   "texts": [
+    "For, when we were come into Macedonia, our flesh had no rest, but we were troubled on every side; without were fightings, within were fears."
+   ]
+  },
+  {
+   "ref": "1Co 5:12",
+   "book": "1Co",
+   "chapter": 5,
+   "verse": 12,
+   "role": "excluded",
+   "reason": "'without' and 'within' only, a word pair with no shared subject",
+   "source_refs": [
+    "1Co 5:12"
+   ],
+   "texts": [
+    "For what have I to do to judge them also that are without? do not ye judge them that are within?"
+   ]
+  },
+  {
+   "ref": "Luk 11:40",
+   "book": "Luk",
+   "chapter": 11,
+   "verse": 40,
+   "role": "excluded",
+   "reason": "'without' and 'within' only, a word pair with no shared subject",
+   "source_refs": [
+    "Luk 11:40"
+   ],
+   "texts": [
+    "Ye fools, did not he that made that which is without make that which is within also?"
+   ]
+  },
+  {
+   "ref": "Luk 3:5",
+   "book": "Luk",
+   "chapter": 3,
+   "verse": 5,
+   "role": "excluded",
+   "reason": "mountains and valleys, but a different image (every valley filled)",
+   "source_refs": [
+    "Luk 3:5"
+   ],
+   "texts": [
+    "Every valley shall be filled, and every mountain and hill shall be brought low; and the crooked shall be made straight, and the rough ways shall be made smooth;"
+   ]
+  },
+  {
+   "ref": "2Co 11:33",
+   "book": "2Co",
+   "chapter": 11,
+   "verse": 33,
+   "role": "excluded",
+   "reason": "wall and window only; escape by a window, no shared subject with Joe 2:9",
+   "source_refs": [
+    "2Co 11:33"
+   ],
+   "texts": [
+    "And through a window in a basket was I let down by the wall, and escaped his hands."
+   ]
+  },
+  {
+   "ref": "Mat 28:18",
+   "book": "Mat",
+   "chapter": 28,
+   "verse": 18,
+   "role": "excluded",
+   "reason": "generic words only (power, heaven) matched Mat 26:64",
+   "source_refs": [
+    "Mat 28:18"
+   ],
+   "texts": [
+    "And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth."
+   ]
+  },
+  {
+   "ref": "Mat 16:1",
+   "book": "Mat",
+   "chapter": 16,
+   "verse": 1,
+   "role": "excluded",
+   "reason": "a sign from heaven; generic match to Mat 24:30",
+   "source_refs": [
+    "Mat 16:1"
+   ],
+   "texts": [
+    "The Pharisees also with the Sadducees came, and tempting desired him that he would shew them a sign from heaven."
+   ]
+  }
+ ]
+}

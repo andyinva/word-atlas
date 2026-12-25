@@ -1,0 +1,133 @@
+# Glossary of Word Atlas
+
+Written by `document_databases.py` for Word Atlas 0.10.118 on 2026-12-15. Do not edit: it is written afresh each time. The terms are kept in `atlas_report_head.py` (TERMS) and the column headings in `atlas_help.py` (COLUMN_HELP).
+
+A report's head gives each term in one short line. This file gives every term in full.
+
+## Terms
+
+- **apart**: The number of Hebrew words between two words (1 = side by side).
+- **bunching**: Whether the uses come in clusters: near +1 they are bunched together, near 0 they fall as chance would scatter them, below 0 they are spaced evenly.
+- **chain**: The steps from a word up to the head of its family, each a derivation that Strong's dictionary gives.
+- **chance**: The meetings two families would have if their uses fell at random: (uses of one) x (uses of the other) x 2 x window / (words in the text).
+- **content word**: Any word that is not a function word (and, the, to, of, not ...).
+- **core**: Where a run rises: the shortest stretch of the book that holds half of its uses, and the share of the book that stretch covers. A small share means one tight place.
+- **correction**: A hand-kept line of family_overrides.tsv that cuts a word from a family or joins it to one. A correction wins over what the dictionary says.
+- **crossroads**: A verse's score for how much of the rest of the Old Testament passes through it: the pairs of other books that meet in it and its echo links.
+- **echo**: A rare phrase or word that stands in two or more books and in no more than 6 verses of the Old Testament, counted by family and in Hebrew word order.
+- **echo link**: Two verses of different books joined by one or more echoes.
+- **expected**: The uses a book would have if it used the family at the rate of the whole Old Testament: (uses in the Old Testament) x (content words in the book) / (content words in the Old Testament).
+- **extended number**: A Strong's number with a letter (H3384B), by which STEPBible tells apart two words that share one number: yarah "teach" from yarah "shoot".
+- **family**: Related Strong's numbers counted as one word: ga'al "redeem" (H1350) with ge'ullah "redemption" (H1353). Built by family_check.py and named by its head number.
+- **G2**: How surprising a count is against what chance would give (Dunning's log-likelihood). 10.8 or more is under 1 chance in 1000; the higher, the surer.
+- **head**: The number a family is named by: the word the others are counted with.
+- **intersection**: Two families that meet in a book again and again: at least 3 meetings in at least 2 verses, and more than chance would give in the book or across the Old Testament. One of the two is a strong run of the book.
+- **level**: The rating of a part of the map, 5 (key) to 1 (slight). Your own mark in map_marks.tsv wins over the level the program works out. L5* marks a level that is your own mark.
+- **lift**: Uses divided by expected. A lift of 5 is five times the usual rate.
+- **meeting**: One use of a family standing within the window of one use of another.
+- **member**: One Strong's number of a family.
+- **name**: The name of a person, place or people. Names are counted but listed apart.
+- **phrase**: 2 to 6 content words in a row in one verse, by family.
+- **rare word**: A family, not a name, used in only 2 to 6 verses.
+- **run**: A family that one book uses far more than the Old Testament rate: redeem in Ruth.
+- **seen in**: Which test an intersection passed: book (surprising inside the book), OT (surprising across the Old Testament) or both.
+- **shared**: The different families two linked verses share in their echoes.
+- **strong run**: A run with G2 of 10.8 or more and a lift of 3 or more.
+- **Strong's number**: The number of a Hebrew word in Strong's dictionary, H1 to H8674.
+- **switch**: A choice about the word families that can be turned on or off in family_switches.tsv, to see what it changes.
+- **TAHOT**: STEPBible's Hebrew Old Testament with Strong's numbers, the text all counts are made on.
+- **uses**: How many times a word or family stands in the text named.
+- **window**: How many Hebrew words apart two words may stand and still count as close (10 unless a switch says otherwise), counted in whole Hebrew words, function words included.
+
+## Column headings of the pages
+
+- **at the seams**: How many of the refrain's chapters close or open a section of the book. A refrain found only at the seams marks the book's divisions, as 'amen and amen' closes Books I, II and III of the Psalter.
+- **bar**: A bar for the per-1000 figure, so the row can be read at a glance.
+- **Bible/1000**: How often the word occurs per 1,000 words across the whole Bible, for comparison with the column to its left.
+- **books**: Reach: how many books the word occurs in, out of the books it could reach: 39 for a Hebrew number, 27 for a Greek one, 66 for an English stem.
+- **both**: Verses with a parallel in both partner books: for a Gospel, the triple tradition.
+- **chapter**: The chapter. Double-click to open the chapter's page.
+- **chapters**: The chapters of the book the refrain appears in.
+- **chief partners (by weight)**: The two books this chapter's echoes point to most, by weight.
+- **count**: Weight: how many times the word occurs at this scale.
+- **deepest**: The chapter where the word reaches its depth.
+- **deepest at**: The chapter where the word reaches its depth. Click for the word's verses there.
+- **deepest/1000 at**: The section where the word is thickest for the section's length.
+- **Delta**: Burrows' Delta: how far apart two texts are in their habits with the small words (particles, conjunctions, prepositions, pronouns), each rate as a z-score against the New Testament's books, then the mean absolute difference. 0 would be identical; the footer's yardsticks say what two different books, and the two halves of one book, typically score.
+- **depth**: Depth: the highest keyness the word reaches in any one chapter, how thickly it piles up in its one deepest place. Reach is horizontal, depth vertical.
+- **depth/1000**: The section depth (keyness) per 1,000 words of the section: the same figure with the section's size removed, so a large part does not win by being large.
+- **echo**: A formula of three or more words found in this book and at least one other, rare enough to mean something (at most six verses Bible-wide).
+- **echoes**: How many distinct echoes are shared, or fall in the chapter.
+- **elsewhere**: The verses of other books holding the echo, with their books.
+- **formula**: A set phrase of two to five words that recurs in the text. On a Strong's build it is a run of roots, found however its words are spelled, and shown in its commonest wording here. Click for the verses holding it, in every spelling.
+- **found by**: 'roots' when the kin was found by shared Strong's numbers, within the testament; 'English' when it was found across the testaments by the English stems of the words, since a Hebrew root never matches a Greek one. An English row rests on the translators' wording.
+- **gap**: How many chapters apart the chapter and its partner are. Neighbours share phrasing because the story continues; a wide gap means the author came back to the same wording later.
+- **grade**: 'quotation' marks an echo of five or more words found in exactly two verses of the whole Bible, one here and one there: the strongest kind of evidence the table has. 'by English' marks an echo across the testaments that meets the same test by wording alone: weaker, since the translators' idiom can make it. 'cited, N roots' marks a row that is no echo at all but a pair the rabbinic library cites together in ten or more passages, whose two verses share N rare roots in any order: the readers' finding, on one word, admitted on their word.
+- **hapaxes**: The book's roots used once in the whole testament (a root of one testament never occurs in the other, so a testament hapax is a Bible hapax).
+- **hapaxes/1000**: Hapaxes per 1,000 words of the book.
+- **here**: The verses of this book holding the echo.
+- **home book**: The book that prefers this word most, by keyness against the rest of the testament.
+- **home words (count of testament)**: The six words most at home in the book, best first, each with the book's count of the word and the testament's total.
+- **in home**: How many times the word occurs in its home book.
+- **in order**: How many of those shared words come in the same order in both verses.
+- **in the rest of the Bible**: The same word's neighbors everywhere except this book, for comparison with the left-hand side.
+- **in time**: '(disputed)' means the critical dates in CRITICAL_DATES would put the partner on the other side; the footer of 4a gives both datings. Whether the partner is conventionally dated earlier, later or about the same time as this book (dates in atlas_text.py, disputed for many books).
+- **keyness**: How much more often the word appears here than the rest of the Bible would predict (log-likelihood). Above 10.8 is very unlikely by chance; a negative value means rarer here than expected.
+- **keyness (group)**: Keyness measured against the other books of this book's own kind, the baseline group metadata.db gives it (a prophet against the prophets, an epistle against the epistles), with the book left out of its own baseline. A word merely common in the kind falls; what remains sets the book apart from its peers. A row is shown only at 6.63 or above, the 1 percent line of the measure, so a short book has a short table rather than rows of words used at the kind's own rate. Change the group in the books table of metadata.db.
+- **keyness (testament)**: The same word's keyness against the rest of its testament, section 1's figure, so the two baselines can be read side by side.
+- **kin verses**: How many pairs of verses, one in each chapter, share three or more rare words.
+- **kind**: 'near' when the partner is two chapters away, which may be either. 'adjacent' when the partner is the next chapter along (the story continuing), 'doublet?' when the two are three or more chapters apart (a passage told twice, a candidate to read side by side), blank in between.
+- **KJV glosses**: The English words the King James translators used for this word, from Strong's dictionary.
+- **leading words (keyness against the rest of the book)**: The words most key to the section against the rest of the same book, with count and keyness: what this part talks about that the others do not.
+- **neighbor**: A word that falls within the window of the head word, inside the same verse, more often than chance would put it there. Double-click to open it.
+- **neither**: Verses with a parallel in neither partner: this book's own material.
+- **note**: On a refrains table: 'names' when every content word of the refrain is a proper name (Baruch the son of Neriah), a cast list rather than a formula. On a signature words table the note column carries 'local', the renderings count and 'local rendering'.
+- **obs/exp**: Observed against expected: the echoes shared, against how many would be expected from the partner's size alone. Well above 1 is the interesting case. In brackets and marked 'few' when it rests on fewer than twenty echoes: a small book with a few shared idioms always posts a high ratio.
+- **of testament**: How many times the word occurs in the whole testament.
+- **once here**: The book's roots used once in the book.
+- **once here (share)**: Those as a share of all the book's roots.
+- **original**: The Hebrew or Greek word behind the number, from Strong's dictionary.
+- **original word**: The Hebrew or Greek word behind the number, from Strong's dictionary.
+- **own roots**: The book's roots found in no other book of the testament, used once or many times: Hebrews' are about 150, the most of any book its size.
+- **own/1000**: Own roots per 1,000 words of the book.
+- **partner**: The chapter of the same book this chapter shares the most rare phrasing with.
+- **partner book**: A book this one shares echoes with. Double-click to open its page.
+- **per 100 words**: Echo weight per 100 words of the chapter, so long and short chapters compare.
+- **per 1000**: Occurrences per 1,000 words of the book, so long and short books compare.
+- **per 1000 words of partner**: Echo weight per 1,000 words of the partner book.
+- **phrases**: How many rare phrases (three or more words, in at most twelve verses of the book) the two chapters share; the weight beside it is their summed rarity.
+- **points to**: Which chapters of the partner books this chapter's echoes lead to: each chief partner's best chapter, then the next best, three in all, each carrying at least a tenth of the chapter's echo weight. A run of rising chapter numbers down the column shows the book following its partner's order; the footer states the runs.
+- **pull**: How strongly the head word draws this neighbor: how much more often they meet than chance predicts (log-likelihood). Bigger is stronger.
+- **quotation grade**: How many of the partner's echoes are quotation grade: five or more words in exactly two verses of the Bible, one here and one there. Echoes that meet the test only by English wording across the testaments are counted apart, as '+N by English'.
+- **rarest echoes (here -> there)**: The partner's three rarest echoes (summed rarity of their words), each with the verse here and the verse there; (q) marks quotation grade. One echo per verse pair. Click the row for the verses on both sides.
+- **reach**: Reach: how widely the word is spread, here as the percent of the book's chapters it occurs in.
+- **refrain**: A phrase of three or more words that recurs in three or more chapters of the book: the book's own refrain, set aside from the chapter map so it does not fill many cells at once.
+- **rest**: How many verses hold the formula in the rest of the Bible.
+- **rest/1000**: How often the word occurs per 1,000 words in the text it is compared with: the rest of its own testament for a Strong's number (a Greek word cannot occur in the Old Testament), the rest of the Bible for an English stem.
+- **root**: A root behind the typed word: its spelling and Strong's number. Double-click to open that root's page.
+- **roots/1000**: Distinct roots per 1,000 words, a type-to-token figure; falls as a book grows, so compare books of like size.
+- **run**: What a run of consecutive chapters of this row's size, cut from the testament's other books, typically gives for the rate to its left (the median over every such run). A rate well above its run figure is richness; a rate near it is size.
+- **score**: The chapter's kin score: the summed rarity of the words its verses share with verses here, raised when they come in the same order.
+- **second home**: The book that prefers the word next most, with its count there.
+- **second partner**: The next chapter of the book by shared weight, with the weight.
+- **section**: A part of the book as atlas_sections.py divides it (the five books of the Psalter, Ezekiel's four parts); edit that file to change the divisions.
+- **sections**: Which sections of the book (its main division in atlas_sections.py) the refrain's chapters fall in: 'all in' one section, or 'spans' several. A refrain that never crosses a proposed seam is evidence for the seam.
+- **shadow**: Shadow: the summed pull of all the word's neighbors at this scale, its total influence over the words around it.
+- **share**: The home book's count as a share of the testament's: 100% means the word occurs nowhere else in the testament.
+- **shared**: How many rare words the strongest pair of verses shares.
+- **spelled here as**: The English spellings this text uses for the root, commonest first, with counts.
+- **spelled in the Bible**: The English spellings the whole Bible uses for the root, commonest first, with counts.
+- **spread**: Keyness scaled by the share of chapters the word reaches, so a word that lives in one chapter scores less than one spread through the book.
+- **strongest pair**: The pair of verses (one here, one there) that scores highest.
+- **strongest shared phrase**: The shared phrase that weighs most, in its commonest wording.
+- **text**: The opening words of the verse.
+- **times**: How many times the formula occurs here, counting repeats within a verse.
+- **tokens**: Every King James word of the text, stop words included: the denominator of the function-word rates.
+- **verse**: The verse of this chapter. Click for the verse and its parallels in full.
+- **verses**: How many verses hold the formula (or, in a sharing table, how many verses the chapter has).
+- **weight**: Weight: occurrences, or for echoes the summed rarity of the words involved (a rare word weighs more than a common one).
+- **where**: The books the formula occurs in, most first.
+- **with a parallel**: How many verses of the chapter have a verse-level parallel in the other book (three content words in the same order, 30% of the shorter verse).
+- **word**: The word, as the atlas counts it: its commonest spelling, then its root. A Strong's number after the word means every spelling of that Hebrew or Greek word is counted together. Double-click to open the word's page.
+- **words**: How many words the book has in all (or how many verses hold the formula).
+- **{words shared}**: The rare words the strongest pair shares, in the order of the verse here; a set, so { } brackets.

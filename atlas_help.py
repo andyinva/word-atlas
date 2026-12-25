@@ -115,6 +115,22 @@ HELP = {
                  "cell, so partners with few echoes stay visible beside the heavy ones.  "
                  "Unticked: one scale for the whole map.",
     "splitter": "Drag here to give more room to the page or to the verse pane.",
+    "nav_filter": "Type part of a title to show only the pages whose title holds it.  "
+                  "Clear the box to see every page again.",
+    "nav_tree": "The pages you can open, by kind.  Click the arrow beside a kind or a book to "
+                "see what lies under it; click a page to open it.  A word page and a comparison "
+                "of two books are opened from the bar above, since one is typed and the other "
+                "takes two books.",
+    "view_tabs": "Two views of the page on screen.  Tables: one table for each section; click a "
+                 "row for its verses.  Page: the same page as text, as it is saved.",
+    "level_box": "The level a word map page is shown at.  Every part of the word map is rated from "
+                 "5 (key) to 1 (slight), and your own marks win over the rating.  5 shows only the "
+                 "key parts of a book; 1 shows everything.  Changing it shows the word map page on "
+                 "screen again at the new level.",
+    "jump_box": "The sections of the page.  Choose one to scroll the text to it.",
+    "wrap_check": "Ticked: long lines are folded to the width of the window.  Unticked: they run "
+                  "on and the text scrolls sideways, which keeps the columns of a table straight.",
+    "text_view": "The page as text, laid out as Save as text writes it and as the Reader shows it.",
     "tabs": "The two sides of Word Atlas.  Atlas: the pages, as tables and pictures.  Workbench: "
             "every command-line tool of the program under menus (pages and dossiers as text, the "
             "results questions, the builds, backups, tests, git, and making a USB drive that "

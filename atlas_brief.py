@@ -7,6 +7,7 @@ Two questions, answered from the tables the atlas already holds, as data:
     python3 atlas_brief.py verse "Genesis 1:2"           the verse brief, as text
     python3 atlas_brief.py root H3722                    the root brief, as text
     python3 atlas_brief.py verse "Genesis 1:2" --json    the same as one JSON object
+    python3 atlas_brief.py verse "Genesis 1:2" --evidence evidence.db    the same, from the evidence file alone
     python3 atlas_brief.py root H3722 --workbench ~/projects/translation_workbench/projects/english_literal/project.db
 
 The first reader is the translation workbench, which shows the brief
@@ -429,19 +430,23 @@ class Brief:
         return out
 
     # --- block 3: this verse in each translation --------------------------------------
-    def translation_verses(self, book, chapter, verse):
+    def translation_setup(self):
         """
-        {abbreviation: [content words] or None (lacking)} of every translation
-        holding the book, its own numbering followed, with the date order;
-        ({}, []) without atlas_source.db or the cache.
+        What translation_verses needs that does not change from verse to verse,
+        read once and kept: the open source database, the translations, which
+        book each holds, the tradition of each and the verse maps, the dates
+        and the tokenizer.  None without atlas_source.db or the cache.
         """
+        if getattr(self, "_tv", False) is not False:
+            return self._tv
         import atlas_renderings as R
         import atlas_translations as T
+        self._tv = None
         if not self.src.cache_path:
-            return {}, []
+            return None
         src_db, _path = T.open_source(None)
         if src_db is None:
-            return {}, []
+            return None
         cache = sqlite3.connect(self.src.cache_path)
         try:
             if not has_table(cache, "traditions"):
@@ -461,11 +466,29 @@ class Brief:
         if self.src.metadata is not None:
             years.update({a: y for a, y in self.src.metadata.execute(
                 "SELECT abbreviation, year FROM translation_families WHERE year IS NOT NULL")})
-        book_id = src_db.execute("SELECT id FROM books WHERE name = ?", (book,)).fetchone()
-        texts = {}
         pattern, apostrophes = R.tokenizer()
-        stop = R.stoplist()
-        for tid, abbr, _name in translations:
+        self._tv = {"db": src_db, "tradition": tradition, "holds": holds, "maps": maps, "translations": translations,
+                    "years": years, "pattern": pattern, "apostrophes": apostrophes, "stop": R.stoplist(),
+                    "books": {}}
+        return self._tv
+
+    def translation_verses(self, book, chapter, verse):
+        """
+        {abbreviation: [content words] or None (lacking)} of every translation
+        holding the book, its own numbering followed, with the date order;
+        ({}, []) without atlas_source.db or the cache.
+        """
+        import atlas_renderings as R
+        tv = self.translation_setup()
+        if tv is None:
+            return {}, []
+        src_db, tradition, holds, maps = tv["db"], tv["tradition"], tv["holds"], tv["maps"]
+        years = tv["years"]
+        if book not in tv["books"]:
+            tv["books"][book] = src_db.execute("SELECT id FROM books WHERE name = ?", (book,)).fetchone()
+        book_id = tv["books"][book]
+        texts = {}
+        for tid, abbr, _name in tv["translations"]:
             if abbr == R.BASE or (abbr, book) not in holds or book_id is None:
                 continue
             t = tradition.get((abbr, book))
@@ -483,8 +506,7 @@ class Brief:
                                      "AND ve.verse_number = ?", (tid, book_id[0], c, v)).fetchone()
                 if row and row[0].strip():
                     parts.append(row[0])
-            texts[abbr] = R.content_words(" ".join(parts), pattern, apostrophes, stop) if parts else None
-        src_db.close()
+            texts[abbr] = R.content_words(" ".join(parts), tv["pattern"], tv["apostrophes"], tv["stop"]) if parts else None
         order = sorted(texts, key=lambda a: (years.get(a) or 9999, a))
         self._years = years
         return texts, order
@@ -620,7 +642,8 @@ class Brief:
                                                                   for s, h in behind], "here": []}
 
     # --- block 6: the senses ---------------------------------------------------------------------
-    def senses(self, root, gloss_here):
+    def sense_counts(self, root):
+        """The tagged text's glosses for a root, counted: Counter({gloss: n}); None without lxx.db."""
         if self.src.lxx is None:
             return None
         corpus = "TAHOT" if root.startswith("H") else "GNT"
@@ -630,12 +653,19 @@ class Brief:
                                          "AND t.element IS NOT 'suffix'", (corpus, root)):
             counts[clean_gloss(g)] += 1
         counts.pop("", None)
+        return counts
+
+    def senses(self, root, gloss_here):
+        counts = self.sense_counts(root)
+        if counts is None:
+            return None
         return {"glosses": [[g, n] for g, n in counts.most_common(TOP_SENSES)], "distinct": len(counts),
                 "here": clean_gloss(gloss_here) if gloss_here else None}
 
     # --- block 7: company, rarity and weight --------------------------------------------------------
-    def company(self, root, book, chapter=None, verse=None):
-        out = {"book": [], "bible": [], "sets": []}
+    def company_pairs(self, root, book):
+        """The root's strongest neighbours in the book and in the Bible: {'book': [...], 'bible': [...]}."""
+        out = {"book": [], "bible": []}
         a = self.src.atlas
         if a is not None:
             forms = dict(a.execute("SELECT root, form FROM words WHERE root IN (SELECT companion FROM pairs "
@@ -645,21 +675,31 @@ class Brief:
                              else forms.get(c, c), "count": n, "pull": round(p, 1)}
                             for c, n, p in a.execute("SELECT companion, count, pull FROM pairs WHERE scope = ? AND focus = ? "
                                                      "ORDER BY pull DESC LIMIT ?", (scope, root, TOP_NEIGHBOURS))]
+        return out
+
+    def company_sets(self, root, book, chapter=None, verse=None):
+        """The sets of the book that hold the root (and, given a verse, whose places hold it)."""
         r = self.src.results
-        if has_table(r, "word_sets"):
-            run = r.execute("SELECT MAX(run_id) FROM word_sets").fetchone()[0]
-            args = [run, book, root]
-            where = ""
-            if chapter is not None:
-                # Sets whose places hold this verse
-                where = (" AND s.set_id IN (SELECT set_id FROM word_set_windows WHERE book = ? AND "
-                         "(start_chapter < ? OR (start_chapter = ? AND start_verse <= ?)) AND "
-                         "(end_chapter > ? OR (end_chapter = ? AND end_verse >= ?)))")
-                args += [book, chapter, chapter, verse, chapter, chapter, verse]
-            rows = r.execute("SELECT s.words, s.kind, s.norm, s.keyness, s.size FROM word_sets s WHERE s.run_id IS ? AND "
-                             "s.scope = ? AND s.closed = 1 AND s.set_id IN (SELECT set_id FROM word_set_members WHERE root = ?)"
-                             + where + " ORDER BY s.keyness DESC LIMIT ?", args + [TOP_SETS]).fetchall()
-            out["sets"] = [{"words": w, "kind": k, "norm": nm, "keyness": round(kn, 1), "size": sz} for w, k, nm, kn, sz in rows]
+        if not has_table(r, "word_sets"):
+            return []
+        run = r.execute("SELECT MAX(run_id) FROM word_sets").fetchone()[0]
+        args = [run, book, root]
+        where = ""
+        if chapter is not None:
+            # Sets whose places hold this verse
+            where = (" AND s.set_id IN (SELECT set_id FROM word_set_windows WHERE book = ? AND "
+                     "(start_chapter < ? OR (start_chapter = ? AND start_verse <= ?)) AND "
+                     "(end_chapter > ? OR (end_chapter = ? AND end_verse >= ?)))")
+            args += [book, chapter, chapter, verse, chapter, chapter, verse]
+        rows = r.execute("SELECT s.words, s.kind, s.norm, s.keyness, s.size FROM word_sets s WHERE s.run_id IS ? AND "
+                         "s.scope = ? AND s.closed = 1 AND s.set_id IN (SELECT set_id FROM word_set_members WHERE root = ?)"
+                         + where + " ORDER BY s.keyness DESC, s.set_id LIMIT ?", args + [TOP_SETS]).fetchall()
+        return [{"words": w, "kind": k, "norm": nm, "keyness": round(kn, 1), "size": sz} for w, k, nm, kn, sz in rows]
+
+    # --- block 7, the sets together with the pairs ---------------------------------------------------
+    def company(self, root, book, chapter=None, verse=None):
+        out = dict(self.company_pairs(root, book), sets=[])
+        out["sets"] = self.company_sets(root, book, chapter, verse)
         return out
 
     def weight(self, root, book):
@@ -724,7 +764,7 @@ class Brief:
             roots = {u for u in phrase.split() if re.match(r"^[HG]\d+$", u)}
             here_text = self.marked(ref, roots, display)
             there_text = self.marked(other, roots, display)
-            out.append({"partner": other, "phrase": display, "roots": sorted(roots),
+            out.append({"partner": other, "phrase": display, "words": n, "roots": sorted(roots),
                         "here": here_text, "there": there_text, "greek": self.greek_run(ref, other)})
         return out
 
@@ -1165,7 +1205,23 @@ def main(argv=None):
     parser.add_argument("--out", help="save to this file as well as printing")
     parser.add_argument("--results-only", action="store_true",
                         help="read results.db alone, as the Reader would from a packed dataset")
+    parser.add_argument("--evidence", help="print the brief from this evidence.db (python3 atlas_evidence.py) alone, "
+                        "with no dataset or database of the atlas open")
     args = parser.parse_args(argv)
+    if args.evidence:
+        import atlas_evidence
+        try:
+            brief = atlas_evidence.EvidenceBrief(args.evidence)
+            what = " ".join(args.what)
+            data = brief.verse(what) if args.kind == "verse" else brief.root(what)
+        except (OSError, ValueError) as e:
+            raise SystemExit(str(e))
+        text = json.dumps(data, ensure_ascii=False, indent=1) if args.json else text_of(data)
+        print(text)
+        if args.out:
+            with open(args.out, "w", encoding="utf-8") as fh:
+                fh.write(text + "\n")
+        return 0
     if args.results_only:
         src = Sources(atlas=None, lxx=None, results=args.results, cache=None, map_path=None, readings=None)
     else:

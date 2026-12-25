@@ -69,6 +69,9 @@ from collections import Counter, defaultdict
 # The measures come from the experiment script, unchanged: its word table,
 # its G2, its bunching and its way of naming a family.
 import word_repeat_experiment as wre
+# the standard head every Word Atlas report carries (it lives in the main folder,
+# which word_repeat_experiment has already put on the path)
+import atlas_report_head as head
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECT = os.path.dirname(HERE)
@@ -190,15 +193,31 @@ def write_tsv(path, rows):
 def write_report(path, rows, sizes, show, family_source):
     """The strongest runs of each book, names apart, for reading."""
     strong = [r for r in rows if r["strong"]]
-    out = ["THE RUNS OF EVERY BOOK  (runs_scan.py)",
-           f"word families from {family_source}",
-           f"{len(rows)} rows stored; {len(strong)} strong runs "
-           f"(G2 {STRONG_G2} or more and lift {STRONG_LIFT:.0f} or more); "
-           f"{sum(1 for r in strong if not r['name_kind'])} of them not names",
-           "",
-           "core = the shortest stretch holding half the uses, and how much of the book",
-           "it covers.  A small figure means the word rises in one place.",
-           "Names of persons and places are counted in the table but left out below."]
+    top = head.ReportHead(
+        title="The runs of every book",
+        script=__file__,
+        holds=["For each book of the Hebrew Old Testament, the word families the book uses far "
+               "more than the rest of the Old Testament would lead us to expect: redeem in Ruth, "
+               "locust in Joel.  Each book lists its strongest runs first, with how often the "
+               "family is used, how far that is above the usual rate, and where in the book it rises.",
+               "Names of persons and places are counted in the table but left out of this report.  "
+               "Every row, names included, is in runs.tsv and in word_map.db, table runs."],
+        terms=["family", "run", "strong run", "uses", "expected", "lift", "G2", "bunching", "core"],
+        more_terms=[("of OT", "The share of all the family's Old Testament uses that stand in this book."),
+                    ("peak", "The chapter with the most uses, and how many.")],
+        examples=[("runs_scan.py", "all 39 books"),
+                  ("runs_scan.py --books Rut Jol", "only these books"),
+                  ("runs_scan.py --show 20", "20 runs a book in this report")],
+        switches=[("--books CODE ...", "the books to scan, by TAHOT code (Gen Exo ... Mal); all 39 unless given"),
+                  ("--show N", "runs printed for each book in this report (12)"),
+                  ("--out FILE", "where to write this report"),
+                  ("--tsv FILE, --map FILE", "where to write the table as a plain file and as a database"),
+                  ("--lxx FILE, --db FILE", "the Hebrew text to read and the word table to rebuild")],
+        built_from=["lxx.db (TAHOT, the Hebrew text)", f"word families from {family_source}"])
+    out = top.lines(path) + [
+        f"{len(rows)} rows stored; {len(strong)} strong runs "
+        f"(G2 {STRONG_G2} or more and lift {STRONG_LIFT:.0f} or more); "
+        f"{sum(1 for r in strong if not r['name_kind'])} of them not names"]
     by_book = defaultdict(list)
     for r in rows:
         by_book[r["book"]].append(r)
@@ -227,7 +246,8 @@ def main():
     ap.add_argument("--db", default=os.path.join(HERE, "words.db"), help="word table to (re)build")
     ap.add_argument("--map", default=os.path.join(HERE, "word_map.db"), help="database for the runs table")
     ap.add_argument("--tsv", default=os.path.join(HERE, "runs.tsv"), help="the runs as a plain file")
-    ap.add_argument("--out", default=os.path.join(HERE, "runs_report.txt"), help="report file")
+    ap.add_argument("--out", default=head.report_file("runs", subfolder="word_map", make=False),
+                    help="report file (reports/word_map/runs_report.txt in the program folder)")
     ap.add_argument("--books", nargs="+", default=[c for c, _ in wre.BOOKS], help="TAHOT book codes")
     ap.add_argument("--show", type=int, default=12, help="runs printed for each book in the report")
     args = ap.parse_args()
@@ -256,6 +276,7 @@ def main():
 
     write_table(args.map, rows)
     write_tsv(args.tsv, rows)
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)   # reports/word_map may not exist yet
     write_report(args.out, rows, sizes, args.show, wre.FAMILY_SOURCE)
 
     strong = [r for r in rows if r["strong"]]

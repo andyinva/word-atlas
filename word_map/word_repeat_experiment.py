@@ -473,7 +473,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--lxx", default=os.path.join(PROJECT, "lxx.db"), help="lxx.db with the TAHOT text")
     ap.add_argument("--db", default=os.path.join(HERE, "words.db"), help="word table to write")
-    ap.add_argument("--out", default=os.path.join(HERE, "word_repeat_report.txt"), help="report file")
+    ap.add_argument("--out", default=os.path.join(PROJECT, "reports", "word_map", "word_repeat_report.txt"),
+                    help="report file (reports/word_map/word_repeat_report.txt in the program folder)")
     ap.add_argument("--books", nargs="+", default=["Rut", "Jol"], help="TAHOT book codes")
     ap.add_argument("--window", type=int, default=10, help="words apart that still count as close")
     ap.add_argument("--top", type=int, default=15, help="guiding words used for sections B and C")
@@ -486,11 +487,39 @@ def main():
     lex = Lexicon(db)
     words = load_content(db, keep_names=True)
 
-    out = ["WORD REPETITION AND PROXIMITY  -  experiment (word_repeat_experiment.py)",
-           f"Hebrew text: TAHOT from {os.path.basename(args.lxx)}",
-           f"{n_words} Hebrew words; {len(words)} content words; window {args.window} words",
-           f"word families from {FAMILY_SOURCE}",
-           "Every figure can be checked in words.db, table words."]
+    # the standard head every Word Atlas report carries
+    import atlas_report_head as head
+    top = head.ReportHead(
+        title="Word repetition and proximity: one or two books looked at closely",
+        script=__file__,
+        holds=["The experiment the word map grew from.  For each book asked for it prints three "
+               "sections.  A: the guiding words, the word families the book uses far more than "
+               "usual.  B: the close pairs, guiding words that stand near each other.  C: the book "
+               "in miniature, chapter by chapter.  With --pair it also lists every place in the "
+               "Old Testament where two families stand close.",
+               "runs_scan.py and intersections_scan.py make the same measures for all 39 books "
+               "and store them; this report is for looking hard at one book or one pair.  Every "
+               "figure can be checked in words.db, table words."],
+        terms=["family", "content word", "name", "uses", "expected", "lift", "G2", "bunching",
+               "window", "meeting", "chance", "apart"],
+        more_terms=[("guiding word", "A family the book uses at 3 or more times the usual rate, "
+                                     "with G2 of 10.8 or more: what the map calls a strong run.")],
+        examples=[("word_repeat_experiment.py", "Ruth and Joel"),
+                  ("word_repeat_experiment.py --books Jon Hos", "other books"),
+                  ("word_repeat_experiment.py --pair H1350:H4191", "where redeem and death stand close"),
+                  ("word_repeat_experiment.py --books Rut --window 5 --names",
+                   "a tighter window, names kept")],
+        switches=[("--books CODE ...", "the books to report, by TAHOT code (Rut Jol)"),
+                  ("--pair A:B", "two Strong's numbers; may be given more than once"),
+                  ("--window N", "words apart that still count as close (10)"),
+                  ("--top N", "guiding words used for sections B and C (15)"),
+                  ("--names", "keep names of persons and places in the counts"),
+                  ("--out FILE", "where to write this report"),
+                  ("--lxx FILE, --db FILE", "the Hebrew text to read and the word table to write")],
+        built_from=[f"{os.path.basename(args.lxx)} (TAHOT, the Hebrew text)",
+                    f"word families from {FAMILY_SOURCE}"])
+    out = top.lines(args.out) + [
+        f"{n_words} Hebrew words; {len(words)} content words; window {args.window} words"]
     for code in args.books:
         if code not in BOOK_NAME:
             print(f"unknown book code {code}")
@@ -501,6 +530,7 @@ def main():
         a, b = p.split(":")
         pair_report(db, lex, a, b, args.window, out)
 
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)   # reports/word_map may not exist yet
     with open(args.out, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
     print(f"report written to {args.out}")

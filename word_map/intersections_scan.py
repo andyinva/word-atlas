@@ -109,6 +109,9 @@ from collections import Counter, defaultdict
 # the word table, the names of families and the book list come from the
 # experiment script, unchanged
 import word_repeat_experiment as wre
+# the standard head every Word Atlas report carries (it lives in the main folder,
+# which word_repeat_experiment has already put on the path)
+import atlas_report_head as head
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -184,7 +187,8 @@ def main():
     ap.add_argument("--db", default=os.path.join(HERE, "words.db"), help="word table (from runs_scan.py)")
     ap.add_argument("--map", default=os.path.join(HERE, "word_map.db"), help="database with the runs table")
     ap.add_argument("--tsv", default=os.path.join(HERE, "intersections.tsv"), help="the table as a plain file")
-    ap.add_argument("--out", default=os.path.join(HERE, "intersections_report.txt"), help="report file")
+    ap.add_argument("--out", default=head.report_file("intersections", subfolder="word_map", make=False),
+                    help="report file (reports/word_map/intersections_report.txt)")
     ap.add_argument("--books", nargs="+", default=[c for c, _ in wre.BOOKS], help="TAHOT book codes")
     ap.add_argument("--window", type=int, default=10, help="words apart that still count as close")
     ap.add_argument("--show", type=int, default=12, help="intersections printed for each book")
@@ -335,15 +339,41 @@ def main():
             out.writerow([r[n] for n, _ in COLUMNS])
 
     # ---- 5. the report ------------------------------------------------------
-    out = ["THE INTERSECTIONS OF EVERY BOOK  (intersections_scan.py)",
-           f"close = within {args.window} Hebrew words; a run of the book meeting any other word family",
-           f"stored: at least {MIN_MEETINGS} meetings in at least {MIN_VERSES} verses, and G2 {STRONG_G2} or more",
-           "in the book (seen in: book), across the Old Testament (OT), or both",
-           f"{len(rows)} intersections; {len(pair_id)} different pairs; "
-           f"{len(meeting_rows)} meetings of those pairs in the Old Testament",
-           "",
-           "meet = meetings in the book (and the verses they stand in); expect = by chance;",
-           "OT = meetings anywhere; * = the partner is also a run of this book."]
+    top = head.ReportHead(
+        title="The intersections of every book",
+        script=__file__,
+        holds=["For each book, the pairs of word families that stand close together in it again "
+               "and again: redeem with death in Ruth.  One of the two is always a strong run of the "
+               "book; the other may be any word family.  For each pair the report gives the verses "
+               "where they meet in the book and the closest places they meet in other books.",
+               "Each book has two lists.  A: pairs that stand out inside the book.  B: pairs that "
+               "are ordinary inside the book but are a known pair across the Old Testament.  "
+               "Only the strongest of each list are printed; every pair is in intersections.tsv "
+               "and in word_map.db, table intersections, and every place they meet in table meetings.",
+               "Names of persons and places are left out as partners unless --names is given."],
+        terms=["family", "strong run", "window", "meeting", "intersection", "chance", "G2", "seen in", "apart"],
+        more_terms=[("meet N in M verses", "N meetings in the book, standing in M different verses."),
+                    ("expect", "The meetings chance would give inside the book."),
+                    ("OT", "Meetings anywhere in the Old Testament, with the chance figure and its G2."),
+                    ("*", "The partner is also a strong run of this book."),
+                    ("here, elsewhere", "The verses of the book where the pair meets, and the closest "
+                                        "meetings in other books.")],
+        examples=[("intersections_scan.py", "all 39 books"),
+                  ("intersections_scan.py --books Rut Hos", "only these books"),
+                  ("intersections_scan.py --window 5", "a tighter meaning of close"),
+                  ("intersections_scan.py --names", "let names be partners too")],
+        switches=[("--books CODE ...", "the books to scan; all 39 unless given"),
+                  ("--window N", "words apart that still count as close (10)"),
+                  ("--names", "let names of persons and places be partners"),
+                  ("--show N", "pairs printed for each list of each book (12)"),
+                  ("--out FILE, --tsv FILE", "where to write this report and the table as a plain file"),
+                  ("--db FILE, --map FILE", "the word table and the map database (run runs_scan.py first)")],
+        built_from=["words.db (the word table) and word_map.db table runs, both from runs_scan.py"])
+    out = top.lines(args.out) + [
+        f"window {args.window} words; stored: at least {MIN_MEETINGS} meetings in at least "
+        f"{MIN_VERSES} verses, and G2 {STRONG_G2} or more in the book, across the Old Testament, or both",
+        f"{len(rows)} intersections; {len(pair_id)} different pairs; "
+        f"{len(meeting_rows)} meetings of those pairs in the Old Testament"]
     grouped = defaultdict(list)
     for r in rows:
         grouped[r["book"]].append(r)
@@ -377,6 +407,7 @@ def main():
         out.append("\nB. Ordinary in the book, but a known pair across the Old Testament")
         for i, r in enumerate(across[:args.show], 1):
             show(r, i)
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)   # reports/word_map may not exist yet
     with open(args.out, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
 

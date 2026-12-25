@@ -12,6 +12,9 @@
 # meet      two families meet in this verse, this close     number, number, verse, words apart at most
 # link      two verses are joined by an echo                verse, verse, words shared at least
 # echo      a verse holds an echo with this family          verse, number
+# level     a part is rated at least this level             run, book, number, level
+#                                                           pair, number, number, level
+#                                                           verse, book, chapter:verse, level
 #
 # The last column is a note for the reader.
 #
@@ -45,3 +48,9 @@ link	Jol 3:10	Isa 2:4	1	swords and plowshares (turned round: joined by the rare 
 link	Jol 3:10	Mic 4:3	1	swords and plowshares
 echo	Hos 13:14	H7585	the hand of Sheol (Psalm 49:15, Psalm 89:48)
 echo	Hos 13:14	H6299	ransom from death (Job 5:20)
+# --- levels
+level	run	Rut	H1350	5	redeem is a key run of Ruth
+level	pair	H1350	H4191	5	redeem with death is marked key (map_marks.tsv)
+level	run	Jol	H3218	5	yeleq "locust" is a key run of Joel
+level	verse	Jon	4:2	5	Jonah 4:2 is a crossroads (Joel 2:13, Exodus 34:6)
+level	verse	Hos	13:14	4	Hosea 13:14 is a crossroads

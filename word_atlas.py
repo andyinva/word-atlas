@@ -53,7 +53,7 @@ from PyQt6.QtWidgets import (QApplication, QCheckBox, QComboBox, QFrame, QHBoxLa
                              QLineEdit, QMainWindow, QMessageBox, QPushButton,
                              QScrollArea, QSpinBox, QSplitter, QTabWidget, QTableWidget,
                              QTableWidgetItem, QTextEdit, QVBoxLayout, QWidget,
-                             QHeaderView, QAbstractItemView)
+                             QHeaderView, QAbstractItemView, QPlainTextEdit, QTreeWidget, QTreeWidgetItem)
 
 # The modules are imported by name, not their contents, so that a
 # rebuild can reload them after the rules in atlas_text.py have changed
@@ -61,6 +61,7 @@ import atlas_ask
 import atlas_help
 import atlas_pages
 import atlas_query
+import atlas_map
 import atlas_sections
 import atlas_themes
 import atlas_text
@@ -1205,7 +1206,81 @@ class WordAtlasWindow(QMainWindow):
         vl.addWidget(self.verse_pane)
         split.addWidget(verse_box)
         split.setSizes([600, 220])
-        root.addWidget(split)
+
+        # ---- the body: the list of pages on the left, the page on the right ----
+        # The layout of the Reader (15 Dec 2026): a list to pick a page from, and
+        # the page shown two ways under tabs.  "Tables" is the view the window
+        # always had (click a row for its verses); "Page" is the same page as
+        # text, as it is saved and as the Reader shows it.
+        self.nav_filter = QLineEdit()
+        self.nav_filter.setPlaceholderText("filter pages by title")
+        self.nav_filter.setClearButtonEnabled(True)
+        self.nav_filter.setProperty("help", "nav_filter")
+        self.nav_filter.textChanged.connect(self.filter_nav)
+        self.nav_tree = QTreeWidget()
+        self.nav_tree.setHeaderHidden(True)
+        self.nav_tree.setProperty("help", "nav_tree")
+        self.nav_tree.itemExpanded.connect(self.fill_nav_item)
+        self.nav_tree.itemClicked.connect(self.nav_clicked)
+        nav = QWidget()
+        nl = QVBoxLayout(nav)
+        nl.setContentsMargins(0, 0, 0, 0)
+        nl.setSpacing(4)
+        nl.addWidget(self.nav_filter)
+        # the level a word map page is shown at: 5 shows only the key parts, 1 everything
+        self.level_box = QComboBox()
+        self.level_box.setProperty("help", "level_box")
+        for level, words in ((5, "key parts only"), (4, "important and up"), (3, "worth seeing and up"),
+                             (2, "minor and up"), (1, "everything")):
+            self.level_box.addItem(f"{level}: {words}", level)
+        self.level_box.setCurrentIndex(1)
+        self.level_box.currentIndexChanged.connect(self.level_changed)
+        level_row = QHBoxLayout()
+        level_row.addWidget(QLabel("Word map level:"))
+        level_row.addWidget(self.level_box, 1)
+        nl.addLayout(level_row)
+        nl.addWidget(self.nav_tree)
+
+        # the Page tab: jump to a section, wrap or not, and the text
+        self.jump_box = QComboBox()
+        self.jump_box.setProperty("help", "jump_box")
+        self.jump_box.activated.connect(self.jump_to_section)
+        self.wrap_check = QCheckBox("Wrap long lines")
+        self.wrap_check.setProperty("help", "wrap_check")
+        self.wrap_check.toggled.connect(self.set_text_wrap)
+        self.text_view = QPlainTextEdit()
+        self.text_view.setReadOnly(True)
+        self.text_view.setProperty("help", "text_view")
+        mono = QFont("DejaVu Sans Mono", 10)
+        mono.setStyleHint(QFont.StyleHint.Monospace)       # any fixed-width face where DejaVu is missing
+        self.text_view.setFont(mono)
+        self.text_view.setLineWrapMode(QPlainTextEdit.LineWrapMode.NoWrap)
+        self.text_view.setPlainText("Choose a page from the list on the left.")
+        text_tab = QWidget()
+        tl = QVBoxLayout(text_tab)
+        tl.setContentsMargins(0, 6, 0, 0)
+        tl.setSpacing(4)
+        jump_row = QHBoxLayout()
+        jump_row.addWidget(QLabel("Jump to section:"))
+        jump_row.addWidget(self.jump_box, 1)
+        jump_row.addWidget(self.wrap_check)
+        tl.addLayout(jump_row)
+        tl.addWidget(self.text_view)
+
+        self.view_tabs = QTabWidget()
+        self.view_tabs.setProperty("help", "view_tabs")
+        self.view_tabs.addTab(split, "Tables")
+        self.view_tabs.addTab(text_tab, "Page")
+        self.view_tabs.currentChanged.connect(self.view_tab_changed)
+
+        body = QSplitter(Qt.Orientation.Horizontal)
+        body.addWidget(nav)
+        body.addWidget(self.view_tabs)
+        body.setStretchFactor(0, 0)
+        body.setStretchFactor(1, 1)
+        body.setSizes([300, 900])
+        root.addWidget(body, 1)          # the body takes all the height the bars do not need
+        self.fill_nav()
 
         self.update_chapter_range(self.book_box.currentText())
         self.update_controls(self.kind_box.currentText())
@@ -1216,6 +1291,176 @@ class WordAtlasWindow(QMainWindow):
         self.help_btn.toggled.connect(self.help_mode.set_active)
         QShortcut(QKeySequence("F1"), self, activated=lambda: self.help_btn.toggle())
         return central
+
+    # -- the list of pages on the left (the Reader's layout) ---------------------------
+
+    # The kinds the list offers, in the Reader's order.  Word and Compare are
+    # not listed: a word is typed and a comparison takes two books, so both
+    # stay with the bar above.
+    NAV_KINDS = ("Book", "Chapter", "Kin", "Section", "Passage", "Theme", "Testament", "Word map")
+
+    def fill_nav(self):
+        """Fill the list with the kinds of page; what lies under a kind is filled when it is opened."""
+        self.nav_tree.clear()
+        for kind in self.NAV_KINDS:
+            top = QTreeWidgetItem([kind])
+            top.setData(0, Qt.ItemDataRole.UserRole, ("kind", kind))
+            # a placeholder child, so the kind shows an arrow; fill_nav_item replaces it
+            top.addChild(QTreeWidgetItem(["..."]))
+            self.nav_tree.addTopLevelItem(top)
+        # the books stand open, as in the Reader
+        self.nav_tree.topLevelItem(0).setExpanded(True)
+
+    def nav_leaf(self, parent, label, kind, book, chapter, word):
+        """Add a line that opens a page when clicked."""
+        item = QTreeWidgetItem([label])
+        item.setData(0, Qt.ItemDataRole.UserRole, ("page", kind, book, chapter, word))
+        parent.addChild(item)
+        return item
+
+    def nav_branch(self, parent, label, kind, book):
+        """Add a book under Chapter, Kin or Section: its own lines are filled when it is opened."""
+        item = QTreeWidgetItem([label])
+        item.setData(0, Qt.ItemDataRole.UserRole, ("book", kind, book))
+        item.addChild(QTreeWidgetItem(["..."]))
+        parent.addChild(item)
+        return item
+
+    def fill_nav_item(self, item):
+        """Put the real lines under a kind or a book the first time it is opened."""
+        tag = item.data(0, Qt.ItemDataRole.UserRole)
+        if not tag or item.childCount() != 1 or item.child(0).data(0, Qt.ItemDataRole.UserRole):
+            return                                   # already filled, or nothing to fill
+        item.takeChild(0)
+        books = self.atlas.books
+        if tag[0] == "kind":
+            kind = tag[1]
+            if kind == "Book":
+                for book in books:
+                    self.nav_leaf(item, f"Book page [{book}]", "Book", book, 1, "")
+            elif kind in ("Chapter", "Kin"):
+                for book in books:
+                    self.nav_branch(item, book, kind, book)
+            elif kind == "Section":
+                n_of = {b: self.atlas.book_info[b]["chapters"] for b in books}
+                for book in books:
+                    has = any(secs for _, secs in atlas_sections.divisions_of(book, n_of[book])) \
+                        or atlas_sections.cross_sections_of_book(book, n_of)
+                    if has:
+                        self.nav_branch(item, book, kind, book)
+            elif kind == "Passage":
+                for name in self.atlas.passages():
+                    self.nav_leaf(item, name, "Passage", books[0], 1, name)
+            elif kind == "Theme":
+                for tid, name in atlas_pages.theme_list(self.atlas).items():
+                    self.nav_leaf(item, name, "Theme", books[0], 1, tid)
+            elif kind == "Testament":
+                for i in range(self.testament_box.count()):
+                    name = self.testament_box.itemText(i)
+                    self.nav_leaf(item, f"Testament page [{name}]", "Testament", name, 1, "")
+            elif kind == "Word map":
+                # the word map of each book of the Hebrew Old Testament (atlas_map.py);
+                # the level it opens at is the one chosen in the Level box above the list
+                if atlas_map.available():
+                    for book in atlas_map.BOOK_NAMES:
+                        if book in books:
+                            self.nav_leaf(item, f"Word map [{book}]", "Word map", book, 0, "")
+                else:
+                    item.addChild(QTreeWidgetItem(["(not built: run word_map/map_build.py)"]))
+        elif tag[0] == "book":
+            _, kind, book = tag
+            n_chapters = self.atlas.book_info[book]["chapters"]
+            if kind in ("Chapter", "Kin"):
+                for chapter in range(1, n_chapters + 1):
+                    title = "Chapter page" if kind == "Chapter" else "Kin of"
+                    self.nav_leaf(item, f"{title} [{book} {chapter}]", kind, book, chapter, "")
+            else:
+                for division, secs in atlas_sections.divisions_of(book, n_chapters):
+                    for name, chapters, is_rest in secs:
+                        self.nav_leaf(item, f"{name}  ({atlas_sections.span_text(chapters)})", "Section", book, 1, name)
+                n_of = {b: self.atlas.book_info[b]["chapters"] for b in books}
+                for group, division, name, parts in atlas_sections.cross_sections_of_book(book, n_of):
+                    self.nav_leaf(item, f"{name}  ({atlas_sections.parts_text(parts)})", "Section", book, 1, name)
+        if item.childCount() == 0:
+            item.addChild(QTreeWidgetItem(["(none)"]))
+
+    def nav_clicked(self, item, column=0):
+        """A line of the list was clicked: open its page."""
+        tag = item.data(0, Qt.ItemDataRole.UserRole)
+        if not tag or tag[0] != "page":
+            return
+        _, kind, book, chapter, word = tag
+        if kind == "Word map":
+            chapter = self.level_box.currentData()     # the level rides in the chapter slot
+        self.open_page(kind, book, chapter, word)
+
+    def level_changed(self, index):
+        """The Level box was changed: show the word map page on screen again at the new level."""
+        if self.history and 0 <= self.history_index < len(self.history):
+            kind, book, chapter, word = self.history[self.history_index]
+            if kind == "Word map":
+                self.open_page(kind, book, self.level_box.currentData(), word)
+
+    def filter_nav(self, text):
+        """Show only the lines whose title holds the typed text (and the kinds and books above them)."""
+        wanted = text.strip().lower()
+
+        def show(item):
+            shown_child = False
+            for i in range(item.childCount()):
+                shown_child = show(item.child(i)) or shown_child
+            mine = not wanted or wanted in item.text(0).lower()
+            item.setHidden(not (mine or shown_child))
+            return mine or shown_child
+        for i in range(self.nav_tree.topLevelItemCount()):
+            top = self.nav_tree.topLevelItem(i)
+            if wanted:
+                # a kind must be filled before its lines can be searched
+                self.fill_nav_item(top)
+            show(top)
+            if wanted and not top.isHidden():
+                top.setExpanded(True)
+
+    # -- the Page tab: the page as text ------------------------------------------------
+
+    def refresh_text_page(self):
+        """Lay the page on screen out as text for the Page tab, and list its sections to jump to."""
+        report = getattr(self, "report", None)
+        if report is None or self.view_tabs.currentIndex() != 1:
+            self.text_stale = report is not None      # laid out when the tab is next shown
+            return
+        self.text_stale = False
+        self.text_view.setPlainText(atlas_query.render(report, self.atlas))
+        self.jump_box.clear()
+        for sec in report.sections:
+            self.jump_box.addItem(sec.title)
+
+    def view_tab_changed(self, index):
+        """The Page tab was opened: lay the text out now if a new page came since."""
+        if index == 1 and getattr(self, "text_stale", False):
+            self.refresh_text_page()
+
+    def jump_to_section(self, index):
+        """Scroll the text to the section chosen in the Jump box."""
+        title = self.jump_box.itemText(index)
+        doc = self.text_view.document()
+        block = doc.begin()
+        while block.isValid():
+            # a section's title stands on a line of its own, with a line of = under it
+            if block.text() == title and block.next().text().startswith("="):
+                cursor = self.text_view.textCursor()
+                cursor.setPosition(block.position())
+                self.text_view.setTextCursor(cursor)
+                # bring the title to the top of the box rather than the bottom
+                bar = self.text_view.verticalScrollBar()
+                bar.setValue(block.blockNumber())
+                return
+            block = block.next()
+
+    def set_text_wrap(self, on):
+        """Wrap long lines of the text, or let them run and scroll sideways."""
+        self.text_view.setLineWrapMode(QPlainTextEdit.LineWrapMode.WidgetWidth if on
+                                       else QPlainTextEdit.LineWrapMode.NoWrap)
 
     # -- top bar behaviour ------------------------------------------------------------
 
@@ -1338,6 +1583,9 @@ class WordAtlasWindow(QMainWindow):
                 report = atlas_pages.passage_page(self.atlas, word)
             elif kind == "Theme":
                 report = atlas_pages.theme_page(self.atlas, word)
+            elif kind == "Word map":
+                # the level rides in the chapter slot (nav_clicked)
+                report = atlas_map.book_page(book, chapter or 4)
             else:
                 report = atlas_pages.kin_page(self.atlas, book, chapter)
         except ValueError as e:
@@ -1349,6 +1597,7 @@ class WordAtlasWindow(QMainWindow):
         self.page_view.show_report(report)
         self.report = report
         self.save_btn.setEnabled(True)
+        self.refresh_text_page()         # the same page as text, for the Page tab
         self.verse_header.setText("Verses  (click a row above; double-click a word or chapter to turn to its page)")
         self.verse_pane.clear()
         n = len(report.sections)

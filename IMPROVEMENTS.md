@@ -3447,7 +3447,163 @@ against chance would be stored, when there is a proximity.db.
    computed level 1 to 5 for every run, intersection, echo and verse,
    and Andrew's own mark, kept by hand, which wins; then views of a
    book, of the whole Old Testament and of a verse or word, each shown
-   at a chosen level. Next: the rating.
+   at a chosen level.
+   *The rating (15 Dec 2026).* map_rate.py gives every part of the map
+   three columns: computed (worked out), mark (Andrew's, from the
+   hand-kept map_marks.tsv) and level (the mark if there is one, else
+   computed). 5 is key, 1 slight, a mark of 0 hides. Runs are ranked
+   within their own book by G2 (names among names); intersections
+   within their book by G2 in the book, G2 across the Old Testament and
+   verses; for both, level 5 is the top 5 in 100 of the book and at
+   least its top two. Echoes are rated by rule from length and rarity;
+   echo links across the Old Testament by weight. A verse has a
+   crossroads score: the levels of the pairs meeting in it that belong
+   to another book, plus twice the level of each echo link; verses are
+   ranked within their book. map_build.py runs it before the checks.
+   map_lookup.py shows the level on every line (L5, and L5* for a
+   mark), takes --level N, and has --book Rut for a book at one level.
+   First mark: redeem with death, 5. Result: 199 runs, 666
+   intersections and 1,127 verses at level 5. Ruth's key runs are
+   redeem and mother-in-law; Jonah 4:2 tops Jonah; Hosea 13:14 is
+   level 4. Weak point: a verse's score can rest on echoes of common
+   words (Ruth 1:1 with Exodus 18:6, "man, two, son"), so the verse
+   level is rough and is where marks will matter most. map_check.py
+   has a new check, level; 31 cases hold. Next: atlas_map.py, joining
+   the map to the dossier, the pack and the Workbench.
+   *The report standard (15 Dec 2026, Andrew).* Every report file: (1)
+   has the word report in its name; (2) names at its head the program
+   file that wrote it and explains what the file holds; (3) has a
+   glossary of its terms; (4) lists examples of how to run it, with
+   switches. Written down in REPORT_STANDARD.md. One module,
+   atlas_report_head.py in the main folder, makes every head
+   (ReportHead), holds the shared glossary (TERMS, so a term is worded
+   once), makes the file name (report_path) and checks a file (check;
+   also `python atlas_report_head.py FILES`). All the word map's
+   reports now conform: runs, intersections, echoes, family review,
+   family impact, switches, word repeat. Two were renamed:
+   family_review.txt to family_review_report.txt and family_impact.txt
+   to family_impact_report.txt. map_lookup.py --report saves an answer
+   as a standard report (map_book_Rut_report.txt). map_build.py ends
+   by counting the reports that conform. The main program was read
+   but NOT changed: reports/ holds 837 files, one with report in its
+   name; heads and names are made in few places (atlas_report.py
+   render and save, atlas_query.py, run_heat.py, atlas_renderings.py,
+   atlas_sets.py, atlas_brief.py), but dossier line numbers, the
+   Reader's page names, 13 places in test_atlas.py and the manual all
+   depend on them. Three questions for Andrew are at the end of
+   REPORT_STANDARD.md. Also asked for: a fresh look at the interface
+   of both programs when the map is joined to them.
+   *The standard in the main program, first part (15 Dec 2026).*
+   Andrew's answers: names end in _report; old files are deleted and
+   built again; a dossier has one full head at the top only; one
+   reports folder with a subfolder for each kind; the Reader follows
+   the same rules. Done and checked on a copy: pages and dossiers.
+   atlas_report.save writes reports/<kind>/<name>_report.txt with the
+   standard head (standard_head, PAGE_KINDS, page_glossary; the
+   glossary is the page terms plus the meaning of each column heading,
+   read out of atlas_help.py's COLUMN_HELP without importing Qt);
+   atlas_query.dossier puts the standard head before the dossier's own
+   head, so the page list still points at the right lines; a page's
+   name in results.db is unchanged, so the Reader's dataset is not
+   touched. test_atlas.py's dossier test now looks for the page list
+   in the first 600 lines, not 80. The word map's reports moved to
+   reports/word_map. reports_tidy.py deletes old-named page and
+   dossier files (it lists first). Not yet done: heat, renderings,
+   constellations, results questions, briefs, and the Reader; see
+   REPORT_STANDARD.md. The quick tests gave the same results before
+   and after on the copy, which lacks atlas_source.db and results.db,
+   so test_atlas.py must still be run on the real program. Also wanted
+   (Andrew, 15 Dec): the Word Atlas window made more like the Reader,
+   whose layout he prefers.
+   *A documentation folder and a schema for every database (15 Dec
+   2026, Andrew).* Wanted: a documentation folder beside reports, a
+   schema for all databases, and every database the two programs need
+   kept inside their own folders. document_databases.py (main folder,
+   standard library only, opens every file read only) finds every
+   database under word_atlas and word_atlas_reader, the newest .wadb
+   pack included, and writes documentation/DATABASES.md (the list:
+   what each holds, which program, what writes it, its size) and
+   documentation/schemas/NAME_schema.md (tables with row counts,
+   columns with type and meaning, indexes, the SQL). Meanings come
+   from a database's own schema_notes table where it has one
+   (results.db) and from TABLE_NOTES in the script otherwise; most
+   columns of the other databases have no note yet. DATABASES.md ends
+   with the databases the code names OUTSIDE the two folders: Bible
+   Search Lite's bibles.db (needed only to make atlas_source.db) and
+   the translation workbench's project.db (an optional line in a
+   brief). Still to do: column notes for atlas.db, lxx.db, metadata.db
+   and word_map.db, best kept as a schema_notes table in each.
+   *The window on the Reader's layout, first step (15 Dec 2026).*
+   Andrew prefers the Reader's screen. Added to the Atlas tab, with
+   nothing removed: on the left a filter box and a list of pages by
+   kind (Book, Chapter, Kin, Section, Passage, Theme, Testament; a
+   kind or a book is filled when first opened; a click opens the
+   page); on the right two tabs, Tables (the view the window always
+   had, with the verse pane) and Page (the same page as text, with a
+   Jump to section box and Wrap long lines, laid out when the tab is
+   shown). Word and Compare stay with the top bar. New in
+   word_atlas.py: fill_nav, fill_nav_item, nav_clicked, filter_nav,
+   refresh_text_page, jump_to_section, set_text_wrap; six help notes
+   in atlas_help.py. Seen off screen on a copy (pictures sent); the
+   quick tests and the window tests gave the same results before and
+   after there. Not yet: the top bars are unchanged (the maintenance
+   buttons could move to a menu, as in the Reader), and Search,
+   Results, Ask Claude, Heat, Themes and Constellations tabs.
+   *Report head made compact; version on every report; manuals to
+   documentation (15 Dec 2026, Andrew).* On his PC the quick tests
+   passed 92 of 92 with the page list and the new report names, and
+   document_databases.py documented 24 databases. Then asked: every
+   report carries the date and time and the version of Word Atlas;
+   the head fits one screen; all manuals live in documentation/ (not
+   needed for the Reader). Done: the head is run together and folded
+   to 118 columns, 32 lines at most (rule 5 of the standard); its
+   second line gives report file, program file, Word Atlas version
+   (read from atlas_pages.py without importing it) and date and time;
+   the glossary gives each term's first sentence and, where it will
+   not fit, stops and points to documentation/GLOSSARY.md, which
+   document_databases.py now writes in full from TERMS and
+   COLUMN_HELP. Heads measured on a copy: 24 to 31 lines for the word
+   map's reports, 32 for a dossier. test_atlas.py finds the manual in
+   documentation/ or beside the program, and the em dash test reads
+   documentation/ too. The manuals are moved by git mv (Andrew's
+   step): the two manuals, the cheat sheet, How Word Atlas Grew (both),
+   the metadata, normalization and heat strip guides, and
+   REPORT_STANDARD.md. README.md, IMPROVEMENTS.md, ATTRIBUTION.md and
+   LICENSE stay beside the program (GitHub, the tests and
+   atlas_report.py read them there). Open: atlas_usb.py carries only
+   top-level files, so a USB drive will not carry the manuals from
+   documentation/ until program_files is taught the folder.
+   *The word map in the window (15 Dec 2026).* atlas_map.py (main
+   folder, reads word_map/word_map.db only) makes a page of the usual
+   kind, a Report with Sections, for one book at one level: M1 Runs,
+   M2 Intersections, M3 Crossroads verses, M4 Echoes to other books;
+   every row carries its verses (King James references), so a click
+   shows them in the verse pane. The page's notes say it counts the
+   Hebrew by the corrected families, so a figure can differ from a
+   book page. In the window: a new kind, Word map, at the foot of the
+   page list with the 39 books under it, and a Word map level box
+   above the list (5 key parts only ... 1 everything; opens at 4);
+   changing the level shows the page again. Save as text writes
+   reports/map/map_ruth_level4_report.txt to the standard. Command
+   line: python atlas_map.py Ruth --level 3. A map page appears in
+   about a second (a book page takes about 20). Word map is not in the
+   top bar's Page box, so Go does not open one. Seen off screen on a
+   copy: Ruth at level 4 gives 2 runs, 11 intersections, 12 crossroads
+   verses, 3 echo links; the redeem and death row (5*) shows Ruth
+   2:20, 4:6, then Hosea 13:14. Window and housekeeping tests as
+   before. Not yet: the map in the Reader (it needs the map's tables
+   in the pack), a map page for a verse, a word or a pair, and the
+   pictures (book bands, the 39 by 39 grid).
+   *The word map in the dossier (15 Dec 2026).* Andrew means to begin
+   looking at complete sets, without rushing. atlas_query.dossier now
+   adds the word map page of the book (atlas_map.book_page, level 3
+   and up, DOSSIER_MAP_LEVEL) after the testament rows, for a book of
+   the Hebrew Old Testament when the map is built; the Contents line
+   says so and the page list points to it. It goes into the text only,
+   not into results.db, since the Reader does not know this kind of
+   page yet. New Testament dossiers are unchanged. On a copy: Ruth's
+   brief dossier gains a page of 134 lines (5 runs, 26 intersections,
+   29 crossroads verses, 34 echo links); the Jude dossier test passes.
 2. **Families for the whole atlas (waiting on 1).**  Whether families.tsv,
    once reviewed, should replace root_families in lxx.db (atlas_morph.py),
    since every page that counts by family would change.

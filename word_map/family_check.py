@@ -64,7 +64,7 @@ calls in a short list for reading:
         "build" 0.00.
 
      The first step that passes neither stops the chain.  The stops are
-     listed in family_review.txt, the near misses first worth a look.
+     listed in family_review_report.txt, the near misses first worth a look.
      Words that pass on letters alone while sharing no meaning at all
      (na'ar "youth" and na'ar "yell", sheol and sha'al "ask") are listed
      too: the same letters can be two different roots, and only reading
@@ -88,7 +88,7 @@ calls in a short list for reading:
      standing near each other would look like two families meeting.  So
      after the chains are followed, every head is checked: a head must be
      its own head.  Where it is not, one of three things is done, and
-     each is listed in section 6 of family_review.txt:
+     each is listed in section 6 of family_review_report.txt:
 
      a. A PAIR THAT NAME EACH OTHER.  Strong's often derives a verb from
         its noun and the noun from the verb (kohen "priest" and kahan
@@ -138,7 +138,7 @@ calls in a short list for reading:
 WHAT IT WRITES (in the word_map folder)
     families.tsv           root, family, steps, chain, link words, letters,
                            meaning overlap, flags, uses in the Old Testament
-    family_review.txt      what changed against lxx.db's root_families,
+    family_review_report.txt      what changed against lxx.db's root_families,
                            the broken links, the stopped chains and the
                            letters-only joins and the heads settled by
                            step 6, most used first, for reading
@@ -163,7 +163,12 @@ import math
 import os
 import re
 import sqlite3
+import sys
 from collections import Counter, defaultdict
+
+# the standard head every Word Atlas report carries; the module lives in the main folder
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import atlas_report_head as head
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECT = os.path.dirname(HERE)
@@ -638,7 +643,43 @@ def main():
     lost = [r for r in joined if r["family"] == r["root"]]
     broken_used = sorted([b for b in broken if b[0] in uses], key=lambda b: -uses[b[0]])
 
-    out = ["FAMILY CHECK  -  family_check.py",
+    top = head.ReportHead(
+        title="Family check: what the word families are built from, and what to look at",
+        script=__file__,
+        holds=["The record of one building of the Hebrew word families.  It says how many families "
+               "there are and then lists, in six numbered sections, the words whose family was "
+               "decided in a way worth a second look, the most used first.  It is the place to "
+               "find a word that has been joined to the wrong family or left out of the right one.",
+               "1: words joined or moved against the older families of lxx.db.  2: words taken out "
+               "of a family.  3: links broken because the letters do not agree.  4: chains that "
+               "stop part way.  5: words joined on their letters alone.  6: what the rule of one "
+               "family, one head changed.",
+               "A fault found here is mended by a line in family_overrides.tsv, never by changing "
+               "this file, which is written afresh each time.  The families themselves are in "
+               "families.tsv."],
+        terms=["family", "head", "member", "Strong's number", "extended number", "chain",
+               "correction", "switch", "uses", "TAHOT"],
+        more_terms=[("root letters", "The consonants of a Hebrew word.  A word is kept in a family only "
+                                     "if its letters agree with the head's, or its meaning is close."),
+                    ("near miss", "A link the meaning test all but accepted: worth a look."),
+                    ("one family, one head", "No family head may itself be filed under another family. "
+                                             " Where it was, the two are joined or the head is cut loose.")],
+        examples=[("family_check.py", "build the families and write this report"),
+                  ("family_check.py --flip ish-isha-apart --out /tmp/trial",
+                   "try one switch the other way, in another folder"),
+                  ("family_impact.py ish-isha-apart", "the same trial, with what it changes set out")],
+        switches=[("--flip NAME", "turn one switch of family_switches.tsv the other way for this run; "
+                                  "may be given more than once"),
+                  ("--out FOLDER", "where to write the files (this folder unless given)"),
+                  ("--lxx FILE", "the database with the TAHOT Hebrew text"),
+                  ("--strongs FILE", "Strong's Hebrew dictionary (Open Scriptures)")],
+        built_from=["Strong's Hebrew dictionary (strongs3-master)", "lxx.db (TAHOT, the Hebrew text)",
+                    "family_overrides.tsv (your corrections) and family_switches.tsv (your switches)"])
+    # A real build (written to this folder) sends its report to the one reports folder;
+    # a trial build (--out a scratch folder) keeps its report with the trial
+    review_path = (head.report_file("family_review", subfolder="word_map")
+                   if os.path.abspath(args.out) == HERE else os.path.join(args.out, "family_review_report.txt"))
+    out = top.lines(review_path) + [
            f"Hebrew numbers used in the TAHOT text: {len(rows)}",
            f"in a family with another number: {sum(1 for r in rows if r['steps'] > 0)}",
            f"families: {len({r['family'] for r in rows})}",
@@ -715,10 +756,11 @@ def main():
                 hebrew = form_lemma[form].most_common(1)[0][0] if form_lemma[form] else ""
                 f.write(f"{base}\t{form}\t{forms[form]}\t{form_names[form]}\t{hebrew}\t{english}\t"
                         f"{'yes' if form in split_forms else ''}\t{fam_of.get(unit, unit)}\n")
-    with open(os.path.join(args.out, "family_review.txt"), "w", encoding="utf-8") as f:
+    with open(review_path, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
 
-    print(f"families.tsv and family_review.txt written to {args.out}")
+    print(f"families.tsv written to {args.out}")
+    print(f"report written to {review_path}")
     print(f"joined or moved {len(gained)}, taken out {len(lost)}, broken by letters {len(broken_used)}, "
           f"chains stopped {len(stopped_used)}, letters alone {len(lo)}, corrections {len(overrides)}")
     print(f"one family, one head: {len(pairs_joined)} pairs joined, {len(heads_kept)} heads kept, "

@@ -42,7 +42,9 @@ import os
 import re
 import sys
 
+import atlas_map
 import atlas_report
+import atlas_report_head
 from atlas_ask import AskError, parse
 from atlas_pages import (Atlas, book_page, chapter_page, chief_partners, compare_page, kin_page,
                          passage_page, section_page, testament_page, theme_page, word_page)
@@ -58,6 +60,8 @@ def render(report, atlas=None):
 trim = atlas_report.trim
 save = atlas_report.save
 
+
+DOSSIER_MAP_LEVEL = 3    # the level the word map is shown at in a dossier: 3 (worth seeing) and up
 
 TIMING = False      # --time: print the seconds each section of each page took
 
@@ -220,15 +224,24 @@ def dossier(atlas, book_name, brief=False, writer=None, run_id=None):
                 + f"; the {n_chapters} chapter pages"
                 + (" (trimmed to leading words, signature words, formulas, synopsis and kin)" if brief else "")
                 + "; the word pages of the ten most key signature words.")
+    # The word map of the book (atlas_map.py): for a book of the Hebrew Old
+    # Testament, when the map has been built.  A dossier is the full record of
+    # a book, so the map is shown at level 3 (worth seeing) and up.
+    with_map = book in atlas_map.CODE_OF and atlas_map.available()
+    if with_map:
+        head[-1] = head[-1][:-1] + (f"; and the word map of the book at level {DOSSIER_MAP_LEVEL} and up "
+                                    "(its runs, intersections, crossroads verses and echoes, counted on the Hebrew).")
     # Every page is kept with its title, so that the head can list the
     # pages by the line each begins on once all are laid out
     pages = []                      # (title, rendered text)
+    reports = []                    # the same pages as Report objects, for the head's glossary
 
-    def add(report):
+    def add(report, to_results=True):
         pages.append((atlas_report.plain_title(report, atlas.settings["translation"]), render(report)))
+        reports.append(report)
         # With a results writer, the same report goes to the results
         # database as rows (--results)
-        if writer is not None:
+        if writer is not None and to_results:
             writer.write(report, run_id)
 
     report = book_page(atlas, book)
@@ -236,6 +249,11 @@ def dossier(atlas, book_name, brief=False, writer=None, run_id=None):
     # The book's slice of its testament page: its home words, its row of
     # the home map, and the words whose home (or second home) it is
     add(testament_slice(atlas, book))
+    # The word map of the book, after the pages about the book as a whole.
+    # It goes into the dossier's text only, not into results.db: the Reader
+    # does not know this kind of page yet, and its dataset is left as it was.
+    if with_map:
+        add(atlas_map.book_page(book, DOSSIER_MAP_LEVEL), to_results=False)
     # The book against each of its two chief partners, chapter against
     # chapter: the companion to 4b and the synopsis
     for partner in partners:
@@ -286,11 +304,13 @@ def dossier(atlas, book_name, brief=False, writer=None, run_id=None):
             continue
     # The head, the page list by line and the pages, laid out by the
     # reporting module
-    text = atlas_report.dossier_text(head, pages)
+    # The report standard: one full head at the top of the dossier and none
+    # on the pages inside it.  The standard head goes in front of the
+    # dossier's own head lines, so the page list still counts its lines right
     name = f"dossier_{book.lower().replace(' ', '_')}" + ("_brief" if brief else "")
-    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reports")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, name + ".txt")
+    path = atlas_report_head.report_file(name)
+    head = atlas_report.standard_head(name, head[0].replace("WORD ATLAS  -  ", ""), path, reports, atlas) + head
+    text = atlas_report.dossier_text(head, pages)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
     return path
