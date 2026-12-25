@@ -3362,6 +3362,89 @@ the dataset, apart from the head line that says what was read; 503 verses
 and 405 roots chosen across the whole Bible from the full file were
 compared the same way and agreed.
 
+## 28j. The word map, and two ways of counting
+
+The word map is a second way of reading the Hebrew Old Testament, kept
+in the word_map folder and joined to the program as a page of its own.
+It asks three things of a book: what it repeats (a run, as redeem
+through Ruth), what stands together in it again and again (an
+intersection, as redeem with death), and where its words meet other
+books (an echo, as Joel 2:13 with Jonah 4:2, or Ruth's redeem and death
+meeting again at Hosea 13:14). In the window it is the kind Word map at
+the foot of the page list, one page for each of the 39 books, shown at
+a chosen level from 5 (key parts only) to 1 (everything); on the
+command line it is `python atlas_map.py Ruth --level 3`; in a Hebrew
+book's dossier it is a page of its own after the pages about the book.
+
+Because the map counts in its own way, the same word can carry two
+numbers. Redeem (ga'al, H1350) in Ruth is 21 on the book page and 23 on
+the map page. A reader who sees both has a right to ask which is right,
+so this section says where each comes from.
+
+**Where the two counts come from.**
+
+| | The book pages and the rest | The word map |
+|---|---|---|
+| Text counted | The King James, with its Strong's tags | The Hebrew itself (TAHOT) |
+| Word order | English | Hebrew |
+| Word families | The older families (lxx.db) | The corrected families of the family review (word_map/families.tsv) |
+| Covers | The whole Bible | The Old Testament so far |
+
+**Why they differ.** Neither count is a mistake; each answers a
+slightly different question. Two things can make them part.
+
+- *The families.* This is the larger cause, and the whole of it for
+  redeem in Ruth. The family review read the word families link by link
+  and found words wrongly joined (bread with war, year with change,
+  silver with long for) and words wrongly left apart. One of the latter
+  is ge'ullah, "redemption" (H1353), which Strong's derives from ga'al
+  but the older families left on its own. Ruth uses it twice, at
+  4:6 and 4:7. The book page counts ga'al alone, 21 times; the map
+  counts the family, ga'al with ge'ullah, 23 times. The Hebrew holds 21
+  uses of ga'al itself, the same as the book page: the text plays no
+  part in this difference.
+- *The text.* The book pages see a Hebrew word through the King James
+  and its tags, in English order; the map sees every word of the Hebrew
+  in Hebrew order. For most words the two agree. Where they do not, the
+  difference is usually a word the translators rendered with more or
+  fewer English words, or one the tagging left unmarked. Distances
+  differ more than counts: "within 10 words" on the map means 10 Hebrew
+  words, not 10 English ones.
+
+The questions differ too. The book pages ask how a word stands out in
+its book and across the Bible, in the English and, in their Hebrew and
+Greek sections (1c, 7d, 1e, 4e and the rest), in the original. The map
+asks what a Hebrew book repeats, what stands together in it, and where
+it meets other books.
+
+**How the two are kept.**
+
+- *Both are kept.* The book pages were not changed when the map came,
+  so nothing already studied or cited has moved.
+- *Each says what it is.* Every map page says in its notes that it
+  counts the Hebrew by the corrected families and that a figure may
+  differ a little from the same word on a book page.
+- *They sit side by side, not blended.* In a dossier the map is its own
+  page, with its own heading, after the pages about the book. No table
+  mixes the two counts.
+- *Every figure can be traced.* A click on any row of a map page shows
+  the verses behind it, so a difference can be followed down to the
+  occurrences themselves.
+- *A check guards the known cases.* word_map/map_checks.tsv holds redeem
+  in Ruth at 23, among 31 such cases; the map is tested against them
+  every time it is rebuilt, so a later change cannot move one unnoticed.
+
+**What remains open.** Whether the corrected families should replace
+the older ones throughout Word Atlas. If they do, the two counts will
+draw closer, though they will still not always agree, since one counts
+through the English and the other the Hebrew. Every page that counts by family would change, which
+is why this waits until the family review is finished.
+
+In short: the two counts are two views of the same Scripture, one
+through the English and one through the Hebrew, each by its own
+families. They are kept apart, labelled and traceable, so that a
+difference between them is information and not confusion.
+
 ## 29. What the atlas cannot see
 
 A manual should say where its instrument stops. The atlas counts

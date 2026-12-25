@@ -242,11 +242,13 @@ def main():
 
     # ---- 2. every meeting of those pairs in the whole Old Testament ---------
     # One walk through the Old Testament, looking forward within the window,
-    # keeping a meeting only when its pair is one of the stored pairs.
+    # keeping a meeting only when its pair is one of the stored pairs.  The
+    # walk stops at a book's end: the last words of Judges and the first of
+    # Ruth stand side by side only in the numbering of the word table.
     ot_meet = defaultdict(list)          # pair key -> [(word_no first family, word_no second, apart)]
-    for i, (no_i, _, _, _, fam_i, _) in enumerate(words):
+    for i, (no_i, book_i, _, _, fam_i, _) in enumerate(words):
         j = i + 1
-        while j < len(words) and words[j][0] - no_i <= args.window:
+        while j < len(words) and words[j][0] - no_i <= args.window and words[j][1] == book_i:
             no_j, fam_j = words[j][0], words[j][4]
             j += 1
             if fam_i == fam_j or no_i == no_j:

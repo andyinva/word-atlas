@@ -3435,8 +3435,9 @@ against chance would be stored, when there is a proximity.db.
    folder proximity_test is renamed word_map (git mv), and the word
    table proximity_test.db is now words.db; wherever these notes say
    proximity_test, read word_map. (c) The work is on the branch
-   word-map, which is not pushed; main was set back to what GitHub
-   has, so nothing of this is public yet. (d) No new programs: the map
+   word-map; main was set back to what GitHub has. Pushed 25 Dec
+   2026 (commits b47063b and 082ec5e), so the branch is public on
+   GitHub; it is not yet merged into main. (d) No new programs: the map
    becomes a layer of Word Atlas, as the themes and the constellations
    are. A module atlas_map.py in the main folder will join it to the
    program: new sections in a book's dossier, the map's tables carried
@@ -3572,7 +3573,12 @@ against chance would be stored, when there is a proximity.db.
    LICENSE stay beside the program (GitHub, the tests and
    atlas_report.py read them there). Open: atlas_usb.py carries only
    top-level files, so a USB drive will not carry the manuals from
-   documentation/ until program_files is taught the folder.
+   documentation/ until program_files is taught the folder. *Done 25
+   Dec 2026:* atlas_files takes the files of ATLAS_PROGRAM_FOLDERS
+   (documentation/, at any depth: the manuals and schemas/), and the
+   drive's installer already copies subfolders; a drive carries 109
+   files (was 74). The USB guard now checks that the manual and a
+   schema reach the drive and that the manual is installed.
    *The word map in the window (15 Dec 2026).* atlas_map.py (main
    folder, reads word_map/word_map.db only) makes a page of the usual
    kind, a Report with Sections, for one book at one level: M1 Runs,
@@ -3615,7 +3621,37 @@ against chance would be stored, when there is a proximity.db.
    Hosea 13:14, without a pair having to be named.
 5. **A proper test for pairs.**  Replace the plain "chance" figure with a
    test (Poisson or G2) and try several windows: 5 and 10 words, the
-   verse, the chapter.
+   verse, the chapter.  The G2 is in (map_rate, intersections_scan).
+   *The windows compared (25 Dec 2026).* window_compare.py runs the
+   map's pairs search on Ruth, Joel, Jonah, Hosea and Isaiah with word
+   windows of 3, 5, 10, 15 and 20 words and with three units in place
+   of a window (same verse, same chapter, a 10-verse stretch moving a
+   verse at a time, the constellations' unit), on the same word table,
+   families and rules. Report: reports/word_map/window_compare_report.txt;
+   every pair and method in word_map/window_compare.tsv. Self-check: at
+   10 words it gives the map's stored intersections exactly in all five
+   books (a meeting is filed under the verse of the run's word, which
+   decides the 2-verse floor). Pairs kept (Ruth / Isaiah): 3 words 15 /
+   187, 5 words 26 / 274, 10 words 72 / 468, 15 words 101 / 673, 20 words
+   125 / 934, verse 18 / 169, chapter 5 / 318, stretch 31 / 356. Each
+   step of the window keeps about half to two thirds of the pairs of
+   the next (agreement with 10 words 0.13 to 0.68); the units agree with
+   10 words far less (0.00 to 0.32), so the two kinds find mostly
+   different pairs. Word windows alone find tight sayings in one or two
+   verses (Isaiah 28:10 line upon line, 12 meetings in 2 verses, which a
+   unit floor of 3 units misses); units alone find words spread through
+   a passage (Hosea: tirosh and yayin, rafa "heal" and chala "be sick").
+   Redeem with death: kept at 10, 15 and 20 words (by the OT test: 20,
+   33, 47 meetings against 7.7, 11.6, 15.5), never at 3 or 5 words or by
+   any unit. The stretches overlap, so their G2 is worked on counts
+   divided by 10; without that the stretch kept 9,316 pairs in Isaiah.
+   The constellations' keyness is worked on the overlapping counts and
+   is likely inflated in the same way: of Isaiah's 1,235 stored
+   constellation pairs only 184 can be asked about here (1,027 have no
+   strong run, 19 pair a run with a name, 5 fall in one family), and 64
+   of those are found. Open: whether the map should keep 10 words, add a
+   second window, or add the verse as a second test; whether the
+   constellations' keyness should be corrected for the overlap.
 6. **Common words.**  Section B leaves out words under a lift of 3 (amar
    "said" stood near everything).  Check whether a stop list or a
    weighting does better.
@@ -3628,6 +3664,64 @@ against chance would be stored, when there is a proximity.db.
    (the rule of 2026-10-20).
 10. **English (later).**  The same measures on the King James and then the
     other translations, once the Hebrew is settled.
+    *The translations as witnesses to the map's pairs: a trial (25 Dec
+    2026).* variants_trial.py holds the stored intersections of Ruth and
+    Hosea against the English translations, using Andrew's variant
+    databases in ~/projects/echo_forward_translation (read only):
+    variants_public.db for every difference from the King James (22
+    translations, the Brenton Septuagint BST and the CPD among them) and
+    database/variants.db for the Strong's number on each King James word
+    (same word positions; all 10,139 replacements and deletions of the
+    two books checked against them). Each meeting verse of each pair, in
+    each translation that has the book (renderings_cache.db
+    translation_books), is judged: holds (both words kept, or reworded
+    with a known rendering: renderings_cache pairings, the variants'
+    synonyms table, and renderings learned from the variants themselves,
+    "the grave" to Sheol or Hades), unclear, loses (deleted), rewritten
+    (80 in 100 of the verse replaced, usually other verse numbering);
+    each word is judged in its own verse, since a meeting can cross a
+    verse break. Report: reports/word_map/variants_trial_report.txt;
+    every judgement in word_map/variants_trial.tsv. Result: 95 in 100 of
+    the judgements hold in both books; 22 of Ruth's 72 pairs and 13 of
+    Hosea's 52 hold in every translation and verse. The least firm are
+    pairs in verses the translators recast (Ruth 2:16, glean and
+    handfuls; Hosea 4:14). Redeem with death holds in all 23 at Hosea
+    13:14 and in 20 of 22 at Ruth 4:5-6; Sheol with death in all 23 at
+    Hosea 13:14 (BST: Hades). The Septuagint departs at a pair's words
+    in 33 pair verses of Ruth and 75 of Hosea (50 of them whole verses,
+    the Greek numbering), with real readings among them: BST has no
+    "and dwelt with her mother in law" at Ruth 2:23, reads oil for corn
+    at Hosea 7:14. Words added where the King James has none were traced
+    to a likely family (225 suggested pairs in Ruth, 259 in Hosea), but
+    most are translators' expansions ("new" beside new wine, "wounds"
+    beside heal); those added by BST alone are worth a look, as they
+    show the Septuagint's pluses (Ruth 1:14 Orpah "returned to her
+    people", 1:6 "two" daughters-in-law, 2:21 "to her mother-in-law").
+    Verdict so far: the translations confirm the Hebrew pairs and do not
+    find new ones; the Septuagint is the one witness with readings of
+    its own. Found on the way: the map's walk through the Old Testament
+    does not stop at a book's end, so 2 meetings join the end of Ruth to
+    1 Samuel 1:1 (left out here; to settle in intersections_scan.py).
+    Andrew decided 25 Dec 2026 to pass on the English translations and
+    the variants as a line of work; the Septuagint is to be translated
+    afresh after the Echo-Forward Translation (notes:
+    ~/projects/echo_forward_translation/LXX_TRANSLATION_NOTES.md).
+    *Meetings kept within one book (25 Dec 2026).* The Old Testament
+    walk of intersections_scan.py now stops at a book's end, and so do
+    window_compare.py and word_repeat_experiment.py (close_meetings
+    takes the book of each word). Words of two books stood side by side
+    only in the word table's numbering: 59 of 230,153 meetings crossed a
+    book (Ezekiel to Daniel 7, Judges to Ruth 6, Daniel to Hosea 4,
+    Ecclesiastes to Proverbs 4 ...). Meetings across a chapter break
+    (2,234) stay: a passage runs on across a chapter division. Map
+    rebuilt: 13,414 intersections (was 13,416), 230,056 meetings. Two
+    pairs passed only by the cross-book meetings and are gone: ohel
+    "tent" with nasa "set out" in Numbers (OT G2 12.1 to under 10.8)
+    and hevel "vanity" with asa "do" in Ecclesiastes (11.0). 73 pairs
+    lost a meeting or a few; 12 intersection levels and 32 verse levels
+    moved by a step; no run changed. All 31 checks hold; redeem with
+    death still meets 20 times; window_compare.py's self-check still
+    matches the map in all five books.
 11. **Ties to earlier work.**  Constellations (sets of words that travel
     together), the structure trial (inclusio and chiasm), the Sense-roots
     idea, and Scripture Motifs: see what each can take from or give to

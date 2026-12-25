@@ -1531,7 +1531,9 @@ def test_usb(only):
         manifest = atlas_usb.build(drive, options, PROGRAM_DIR, None, log=lines.append)
         root = atlas_usb.drive_root(drive)
         for need in ("install.py", "Install-Windows.bat", "install-linux.sh", "README.txt", "usb_manifest.json",
-                     "programs/word_atlas/word_atlas.py", "programs/word_atlas/atlas_workbench.py"):
+                     "programs/word_atlas/word_atlas.py", "programs/word_atlas/atlas_workbench.py",
+                     "programs/word_atlas/documentation/WORD_ATLAS_MANUAL.md",
+                     "programs/word_atlas/documentation/schemas/words_schema.md"):
             if not os.path.exists(os.path.join(root, *need.split("/"))):
                 problems.append(f"{need} not on the drive")
         if manifest.get("atlas", {}).get("version") != atlas_pages.VERSION:
@@ -1575,7 +1577,8 @@ def test_usb(only):
                               "--yes", "--no-shortcuts", "--no-pyqt"], capture_output=True, text=True, env=env, timeout=300)
         if out.returncode != 0:
             problems.append(f"the installer ended with {out.returncode}: {(out.stdout.strip().splitlines() or [''])[-1][:100]}")
-        for need in ("word_atlas/word_atlas.py", "word_atlas/metadata.db", "start_word_atlas.pyw", "installed.json"):
+        for need in ("word_atlas/word_atlas.py", "word_atlas/metadata.db", "start_word_atlas.pyw", "installed.json",
+                     "word_atlas/documentation/WORD_ATLAS_MANUAL.md"):
             if not os.path.exists(os.path.join(dest, *need.split("/"))):
                 problems.append(f"{need} not installed")
         # Installing again changes nothing, and a file edited since is left alone

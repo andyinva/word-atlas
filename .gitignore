@@ -69,6 +69,8 @@ word_map/runs.tsv
 word_map/intersections.tsv
 word_map/echoes.tsv
 word_map/echo_links.tsv
+word_map/window_compare.tsv
+word_map/variants_trial.tsv
 # answers saved by  map_lookup.py ... --report  (made on request, one for each question asked)
 word_map/map_book_*_report.txt
 word_map/map_verse_*_report.txt

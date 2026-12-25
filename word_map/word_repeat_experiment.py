@@ -354,7 +354,7 @@ def book_report(code, words, lex, window, top, out, keep_names=False):
     pair_rows = []
     for i, fa in enumerate(guiding):
         for fb in guiding[i + 1:]:
-            meets = close_meetings(all_pos[fa], all_pos[fb], window)
+            meets = close_meetings(all_pos[fa], all_pos[fb], window, book_of=where)
             here = [m for m in meets if where[m[0]][0] == code]
             if not here:
                 continue
@@ -409,12 +409,14 @@ def book_report(code, words, lex, window, top, out, keep_names=False):
     return guiding
 
 
-def close_meetings(pos_a, pos_b, window):
+def close_meetings(pos_a, pos_b, window, book_of=None):
     """Every (position of a, position of b, distance) with the two within the window.
 
     Both lists are sorted, so this walks them together rather than trying
     every pair: the quick way any proximity question can be answered from
-    the word table without storing all pairs in advance.
+    the word table without storing all pairs in advance.  book_of, a
+    {word_no: book} (or {word_no: (book, ...)}), keeps the two in one book:
+    words of two books stand side by side only in the word table's numbering.
     """
     meets = []
     j = 0
@@ -423,10 +425,17 @@ def close_meetings(pos_a, pos_b, window):
             j += 1
         k = j
         while k < len(pos_b) and pos_b[k] <= a + window:
-            if pos_b[k] != a:
+            if pos_b[k] != a and (book_of is None or same_book(book_of, a, pos_b[k])):
                 meets.append((a, pos_b[k], abs(pos_b[k] - a)))
             k += 1
     return meets
+
+
+def same_book(book_of, a, b):
+    """Whether two word numbers stand in one book; book_of maps a word number to its book,
+    or to a tuple that starts with the book."""
+    x, y = book_of[a], book_of[b]
+    return (x[0] if isinstance(x, tuple) else x) == (y[0] if isinstance(y, tuple) else y)
 
 
 # ---------------------------------------------------------------------------
@@ -445,7 +454,7 @@ def pair_report(db, lex, root_a, root_b, window, out):
         pos[family].append(word_no)
         where[word_no] = (book, ch, vs)
     total = db.execute("select max(word_no) from words").fetchone()[0]
-    meets = close_meetings(pos[fa], pos[fb], window)
+    meets = close_meetings(pos[fa], pos[fb], window, book_of=where)
     # one line per verse pair, keeping the closest meeting
     best = {}
     for a, b, d in meets:
