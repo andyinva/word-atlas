@@ -1,0 +1,136 @@
+Revelation 5 against the Old Testament, by the Greek route and the Hebrew route
+404 verses of Revelation; 29,864 Septuagint windows and 23,183 Hebrew windows of 3 verses; read in 3.4 seconds
+Equivalents: 2,115 Greek roots given Hebrew roots, from 22,644 paired verses (saved as greek_hebrew_equivalents.tsv)
+Columns: mark; place by the Greek route (G) and the Hebrew route (H); order (kept/shared); the King James passage;
+the passage in its own text; shared roots (for the Hebrew route, the Greek root >the Hebrew root it was read as)
+mark = which route found it within 10 places.  A star marks a find listed for that verse.
+
+Rev 5:1  And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals.
+    both G4  H1   2/4   1 Kings 21:6-10              1Ki 21:8-10            'seal' G4973>H2368, 'book' G975>H5612, 'written' G1125>H3789, 'sitting' G2521>H3427
+    LXX  G1  H11  3/4   2 Chronicles 18:16-20        2Chr 18:18-20          'i saw' εἴδω G1492, 'throne' θρόνος G2362, 'sitting' κάθημαι G2521, 'right' δεξιός G1188
+    both G2  H9   2/4   2 Kings 15:10-12             2Kgs 15:10-12          'book' βιβλίον G975, 'throne' θρόνος G2362, 'sitting' κάθημαι G2521, 'written' γράφω G1125
+    HEB  G20 H2   3/5   Deuteronomy 17:18-20         Deu 17:18-20           'right' G1188>H3225, 'throne' G2362>H3678, 'book' G975>H5612, 'written' G1125>H3789, 'sitting' G2521>H3427
+    LXX  G3  H-   2/2   Psalms 47:6-8                Ps 46:7-9              'throne' θρόνος G2362, 'sitting' κάθημαι G2521
+    HEB  G-  H3   2/2   Ezekiel 41:3-5               Ezk 41:3-5             'within' G2081>H6441, 'seven' G2033>H7651
+
+Rev 5:2  And I saw a strong angel proclaiming with a loud voice, Who is worthy to open the book, and to loose the seals thereof?
+    LXX  G1  H-   2/4   (no King James verse)        BelTh 1:16-18          'seal' σφραγίς G4973, 'opened' ἀνοίγω G455, 'a voice' φωνή G5456, 'great' μέγας G3173
+    HEB  G-  H1   2/3   2 Samuel 22:32-34            2Sa 22:32-34           'having released' G3089>H5425, 'worthy' G514>H7737, 'mighty' G2478>H410
+    LXX  G2  H-   2/3   Isaiah 37:13-15              Isa 37:13-15           'book' βιβλίον G975, 'opened' ἀνοίγω G455, 'angel' ἄγγελος G32
+    HEB  G-  H2   3/4   Exodus 28:35-37              Exo 28:35-37           'seal' G4973>H2368, 'opened' G455>H6605, 'having released' G3089>H6605, 'a voice' G5456>H6963
+    LXX  G3  H-   2/2   (no King James verse)        1Esdr 9:44-46          'having released' λύω G3089, 'book' βιβλίον G975
+    HEB  G-  H3   2/3   Job 41:14-16                 Job 41:14-16           'seal' G4973>H2368, 'opened' G455>H6605, 'having released' G3089>H6605
+
+Rev 5:3  And no man in heaven, nor in earth, neither under the earth, was able to open the book, neither to look thereon.
+    LXX  G1  H12  1/2   Isaiah 37:13-16              Isa 37:13-15           'book' βιβλίον G975, 'opened' ἀνοίγω G455
+    HEB  G-  H1   1/3   1 Kings 8:28-30              1Ki 8:28-30            'opened' G455>H6605, 'to see' G991>H6437, 'heaven' G3772>H8064
+    LXX  G2  H18  1/3   Ezekiel 44:1-3               Ezek 44:1-3            'to see' βλέπω G991, 'opened' ἀνοίγω G455, 'no [one]' οὐδείς G3762
+    HEB  G-  H2   1/2   Numbers 22:38-40             Num 22:38-40           'no [one]' G3762>H3972, 'was able' G1410>H3201
+    LXX  G3  H-   1/3   Exodus 4:11-13               Exod 4:11-13           'to see' βλέπω G991, 'opened' ἀνοίγω G455, 'was able' δύναμαι G1410
+    HEB  G-  H3   1/3   Judges 19:26-28              Jdg 19:26-28           'opened' G455>H6605, 'to see' G991>H6437, 'no [one]' G3762>H369
+
+Rev 5:4  And I wept much, because no man was found worthy to open and to read the book, neither to look thereon.
+    LXX  G1  H19  1/2   2 Kings 22:8-12              2Kgs 22:10-12          'reading' ἀναγινώσκω G314, 'book' βιβλίον G975
+    HEB  G-  H1   2/4   Exodus 2:6-8                 Exo 2:6-8              'weeping' G2799>H1058, 'opened' G455>H6605, 'reading' G314>H7121, 'to see' G991>H7200
+    LXX  G2  H-   2/3   (no King James verse)        Bar 1:3-5              'reading' ἀναγινώσκω G314, 'weeping' κλαίω G2799, 'book' βιβλίον G975
+    HEB  G-  H2   3/5   Esther 5:13-6:1              Est 5:13-6:1           'worthy' G514>H7737, 'book' G975>H5612, 'reading' G314>H7121, 'no [one]' G3762>H369, 'to see' G991>H7200
+    LXX  G3  H15  1/2   2 Chronicles 34:16-20        2Chr 34:18-20          'reading' ἀναγινώσκω G314, 'book' βιβλίον G975
+    HEB  G-  H3   2/2   Psalms 89:18-20              Psa 89:18-20           'worthy' G514>H7737, 'was found' G2147>H4672
+
+Rev 5:5  And one of the elders saith unto me, Weep not: behold, the Lion of the tribe of Juda, the Root of David, hath prevailed to open the book, and to loose the seven seals thereof.
+    both G2  H1   1/3   Psalms 105:20-22             Psa 105:20-22          'having released' G3089>H5425, 'opened' G455>H6605, 'elders' G4245>H2205
+    LXX  G1  H-   2/3   (no King James verse)        Jdt 6:13-15            'having released' λύω G3089, 'root' ῥίζα G4491, '[the] tribe' φυλή G5443
+    HEB  G-  H2   2/3   Job 41:14-16                 Job 41:14-16           'seal' G4973>H2368, 'opened' G455>H6605, 'having released' G3089>H6605
+    both G3  H6   3/4   1 Kings 21:6-10              1Kgs 20:6-8            'seal' σφραγίς G4973, 'book' βιβλίον G975, 'elders' πρεσβύτερος G4245, 'saying:' λέγω G3004
+    HEB  G-  H3   1/3   Exodus 28:11-13              Exo 28:11-13           'seal' G4973>H2368, 'opened' G455>H6605, 'having released' G3089>H6605
+    LXX  G4  H-   1/2   (no King James verse)        BelTh 1:16-18          'seal' σφραγίς G4973, 'opened' ἀνοίγω G455
+
+Rev 5:6  And I beheld, and, lo, in the midst of the throne and of the four beasts, and in the midst of the elders, stood a Lamb as it had been slain, having seven horns and seven eyes, which are the seven Spirits of God sent forth into all the earth.
+    both G1  H1   4/6   Ezekiel 1:18-21              Ezek 1:18-20           'living creatures' ζῷον G2226, 'four' τέσσαρες G5064, 'spirit' πνεῦμα G4151, 'eyes' ὀφθαλμός G3788, 'having' ἔχω G2192, 'earth' γῆ G1093
+    HEB  G11 H2   3/4   Zechariah 1:18-20            Zec 1:18-20            'horns' G2768>H7161, 'four' G5064>H702, 'eyes' G3788>H5869, 'i saw' G1492>H7200
+    LXX  G2  H12  3/6   Daniel 8:20-22               DanTh 8:20-22          'horns' κέρας G2768, 'four' τέσσαρες G5064, 'eyes' ὀφθαλμός G3788, '[the] midst' μέσος G3319, 'standing' ἵστημι G2476, 'having' ἔχω G2192
+    both G4  H3   5/7   2 Kings 10:3-5               2Ki 10:3-5             'throne' G2362>H3678, 'elders' G4245>H2205, 'standing' G2476>H5975, 'having sent' G649>H7971, 'eyes' G3788>H5869, 'i saw' G1492>H7200
+    both G3  H5   1/4   Ezekiel 1:15-17              Ezek 1:15-17           'living creatures' ζῷον G2226, 'four' τέσσαρες G5064, 'having' ἔχω G2192, 'earth' γῆ G1093
+    HEB  G25 H4   3/7   1 Kings 1:48-50              1Ki 1:48-50            'horns' G2768>H7161, 'throne' G2362>H3678, 'eyes' G3788>H5869, 'i saw' G1492>H7200, 'standing' G2476>H6965, 'god' G2316>H430
+
+Rev 5:7  And he came and took the book out of the right hand of him that sat upon the throne.
+    LXX  G1  H-   2/2   Psalms 47:6-8                Ps 46:7-9              'throne' θρόνος G2362, 'sitting' κάθημαι G2521
+    HEB  G-  H1   2/4   Deuteronomy 17:18-20         Deu 17:18-20           'right' G1188>H3225, 'throne' G2362>H3678, 'book' G975>H5612, 'sitting' G2521>H3427
+    both G3  H2   2/3   1 Kings 22:19-21             1Ki 22:19-21           'right' G1188>H3225, 'throne' G2362>H3678, 'sitting' G2521>H3427
+    both G2  H4   2/3   2 Chronicles 18:16-20        2Chr 18:18-20          'throne' θρόνος G2362, 'sitting' κάθημαι G2521, 'right' δεξιός G1188
+    HEB  G17 H3   3/4   1 Kings 2:17-20              1Ki 2:18-20            'right' G1188>H3225, 'throne' G2362>H3678, 'sitting' G2521>H3427, 'i am coming' G2064>H935
+    both G4  H10  3/3   2 Kings 15:10-12             2Kgs 15:10-12          'book' βιβλίον G975, 'throne' θρόνος G2362, 'sitting' κάθημαι G2521
+
+Rev 5:8  And when he had taken the book, the four beasts and four and twenty elders fell down before the Lamb, having every one of them harps, and golden vials full of odours, which are the prayers of saints.
+    both G1  H1   3/5   Numbers 7:84-86              Num 7:84-86            'bowl' φιάλη G5357, 'incense' θυμίαμα G2368, 'golden' χρύσεος G5552, 'twenty' εἴκοσι G1501, 'holy' ἅγιος G40
+    HEB  G15 H2   3/4   Numbers 7:13-15              Num 7:13-15            'bowl' G5357>H4219, 'incense' G2368>H7004, 'golden' G5552>H2091, 'holy' G40>H6944
+    LXX  G2  H-   2/4   Exodus 37:29-38:4            Exod 38:23-25          'bowl' φιάλη G5357, 'incense' θυμίαμα G2368, 'four' τέσσαρες G5064, 'holy' ἅγιος G40
+    LXX  G3  H18  3/4   1 Chronicles 28:16-19        1Chr 28:17-19          'bowl' φιάλη G5357, 'incense' θυμίαμα G2368, 'golden' χρύσεος G5552, 'each' ἕκαστος G1538
+    LXX  G6  H-   4/4   Genesis 37:24-26             Gen 37:24-26           'being full' γέμω G1073, 'incense' θυμίαμα G2368, 'having' ἔχω G2192, 'have received' λαμβάνω G2983
+
+Rev 5:9  And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation;
+  * both G1  H1   4/6   Psalms 96:1-3                Ps 95:1-3              'new' καινός G2537, 'they are singing' ᾄδω G103, 'song' ᾠδή G5603, 'nations' ἔθνος G1484, 'peoples' λαός G2992, 'all' πᾶς G3956
+    both G2  H8   2/4   Psalms 144:8-10              Ps 143:8-10            'new' καινός G2537, 'they are singing' ᾄδω G103, 'song' ᾠδή G5603, 'god' θεός G2316
+    LXX  G4  H-   2/4   1 Chronicles 21:23-25        1Chr 21:23-25          'to buy' ἀγοράζω G59, 'worthy' ἄξιος G514, 'have received' λαμβάνω G2983, 'all' πᾶς G3956
+    both G5  H5   2/3   Genesis 41:56-42:1           Gen 41:56-42:1         'to buy' ἀγοράζω G59, 'opened' ἀνοίγω G455, 'all' πᾶς G3956
+    LXX  G7  H-   3/4   Isaiah 37:13-15              Isa 37:13-15           'book' βιβλίον G975, 'opened' ἀνοίγω G455, 'have received' λαμβάνω G2983, 'saying:' λέγω G3004
+    LXX  G8  H-   1/3   Genesis 10:3-5               Gen 10:3-5             'tongue' γλῶσσα G1100, '[the] tribe' φυλή G5443, 'nations' ἔθνος G1484
+
+Rev 5:10  And hast made us unto our God kings and priests: and we shall reign on the earth.
+    both G8  H1   2/3   1 Samuel 24:18-20            1Sa 24:18-20           'kingdom' G932>H4467, 'they will reign' G936>H4427, 'to make' G4160>H6213
+    LXX  G1  H-   1/2   Joshua 13:10-12              JoshB 13:10-12         'they will reign' βασιλεύω G936, 'kingdom' βασιλεία G932
+    both G2  H6   2/2   1 Chronicles 11:8-10         1Chr 11:8-10           'they will reign' βασιλεύω G936, 'kingdom' βασιλεία G932
+    HEB  G-  H2   2/3   1 Chronicles 28:4-6          1Ch 28:4-6             'kingdom' G932>H4438, 'they will reign' G936>H4427, 'god' G2316>H430
+    LXX  G3  H-   4/4   (no King James verse)        1Macc 1:14-16          'they will reign' βασιλεύω G936, 'kingdom' βασιλεία G932, 'to make' ποιέω G4160, 'earth' γῆ G1093
+    HEB  G13 H4   2/3   2 Chronicles 21:4-6          2Ch 21:4-6             'kingdom' G932>H4467, 'they will reign' G936>H4427, 'to make' G4160>H6213
+
+Rev 5:11  And I beheld, and I heard the voice of many angels round about the throne and the beasts and the elders: and the number of them was ten thousand times ten thousand, and thousands of thousands;
+    both G1  H1   2/4   Psalms 103:18-21             Ps 102:18-20           'throne' θρόνος G2362, 'angel' ἄγγελος G32, 'a voice' φωνή G5456, 'i heard' ἀκούω G191
+    LXX  G2  H-   2/3   2 Chronicles 18:18-20        2Chr 18:18-20          'i saw' εἴδω G1492, 'throne' θρόνος G2362, 'i heard' ἀκούω G191
+    HEB  G-  H2   3/4   Joshua 23:1-3                Jos 23:1-3             'elders' G4245>H2205, 'around' G2945>H5439, 'many' G4183>H7227, 'i saw' G1492>H7200
+    both G7  H3   3/3   2 Kings 10:3-5               2Ki 10:3-5             'throne' G2362>H3678, 'elders' G4245>H2205, 'i saw' G1492>H7200
+    LXX  G3  H-   2/3   (no King James verse)        Sir 43:25-27           'living creatures' ζῷον G2226, 'angel' ἄγγελος G32, 'many' πολύς G4183
+    HEB  G24 H4   3/5   1 Chronicles 21:14-16        1Ch 21:14-16           'elders' G4245>H2205, 'thousand' G5505>H505, 'angel' G32>H4397, 'many' G4183>H7227, 'i saw' G1492>H7200
+
+Rev 5:12  Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.
+    both G9  H1   3/3   Proverbs 3:14-17             Pro 3:15-17            'worthy' G514>H7737, 'riches' G4149>H6239, 'glory' G1391>H3519
+    LXX  G1  H21  3/3   Psalms 49:5-8                Ps 48:7-9              'honor' τιμή G5092, 'riches' πλοῦτος G4149, 'power' δύναμις G1411
+    both G10 H2   3/4   Psalms 21:4-6                Psa 21:4-6             'worthy' G514>H7737, 'blessing' G2129>H1293, 'glory' G1391>H3519, 'great' G3173>H1419
+    LXX  G2  H-   4/6   Daniel 4:29-31               DanTh 4:29-31          'honor' τιμή G5092, 'strength' ἰσχύς G2479, 'glory' δόξα G1391, 'a voice' φωνή G5456, 'great' μέγας G3173, 'saying:' λέγω G3004
+    LXX  G3  H-   1/3   (no King James verse)        4Macc 11:5-9           'worthy' ἄξιος G514, 'honor' τιμή G5092, 'saying:' λέγω G3004
+    HEB  G-  H3   2/3   Job 28:12-14                 Job 28:12-14           'honor' G5092>H6187, 'wisdom' G4678>H2451, 'saying:' G3004>H559
+
+Rev 5:13  And every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them, heard I saying, Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne, and unto the Lamb for ever and ever.
+    LXX  G1  H-   2/5   Daniel 4:29-31               DanTh 4:29-31          'dominion' κράτος G2904, 'honor' τιμή G5092, 'glory' δόξα G1391, 'heaven' οὐρανός G3772, 'saying:' λέγω G3004
+    HEB  G-  H1   2/4   Job 28:12-14                 Job 28:12-14           'honor' G5092>H6187, 'sea' G2281>H3220, 'earth' G1093>H776, 'saying:' G3004>H559
+    LXX  G2  H-   2/2   (no King James verse)        Sir 36:14-16           'creature' κτίσμα G2938, 'blessing' εὐλογία G2129
+    HEB  G-  H2   2/3   Psalms 24:5-7                Psa 24:5-7             'blessing' G2129>H1293, 'glory' G1391>H3519, 'ages' G165>H5769
+    HEB  G21 H3   2/3   Psalms 28:9-29:2             Psa 28:9-29:1          'dominion' G2904>H5797, 'glory' G1391>H3519, 'ages' G165>H5769
+    HEB  G-  H4   4/6   1 Chronicles 28:5-7          1Ch 28:5-7             'throne' G2362>H3678, 'ages' G165>H5769, 'dominion' G2904>H2388, 'sitting' G2521>H3427, 'all' G3956>H3605, 'saying:' G3004>H559
+
+Rev 5:14  And the four beasts said, Amen. And the four and twenty elders fell down and worshipped him that liveth for ever and ever.
+    HEB  G23 H1   3/5   Genesis 43:26-28             Gen 43:26-28           'elders' G4245>H2205, 'they will worship' G4352>H7812, 'living creatures' G2226>H2416, 'living' G2198>H2416, 'saying:' G3004>H559
+    LXX  G1  H-   2/2   Nehemiah 8:5-7               2Esdr 18:5-7           'amen.' ἀμήν G281, 'they will worship' προσκυνέω G4352
+    LXX  G2  H-   1/2   1 Chronicles 16:36-38        1Chr 16:36-38          'amen.' ἀμήν G281, 'ages' αἰών G165
+    HEB  G-  H2   2/4   Ezekiel 20:2-4               Ezk 20:2-4             'elders' G4245>H2205, 'living creatures' G2226>H2416, 'living' G2198>H2416, 'saying:' G3004>H5002
+    LXX  G3  H-   1/2   (no King James verse)        4Macc 18:22-24         'amen.' ἀμήν G281, 'ages' αἰών G165
+    HEB  G-  H3   4/5   1 Kings 1:29-31              1Ki 1:29-31            'they will worship' G4352>H7812, 'living' G2198>H2421, 'ages' G165>H5769, 'living creatures' G2226>H2416, 'saying:' G3004>H559
+
+==============================================================================
+Checked against the list: 9 allusions listed for this chapter
+For each: the best place the listed passage reached by the Greek route and by the Hebrew route, looking down 30
+
+  not found            Rev 5:1        Ezek 2:9-10; Isa 29:11; Dan 12:4
+  not found            Rev 5:5        Gen 49:9-10
+  not found            Rev 5:5        Isa 11:1, 10
+  not found            Rev 5:6        Isa 53:7; Exod 12:3-6
+  not found            Rev 5:6        Zech 4:10; 3:9
+  Greek -   Hebrew 15  Rev 5:8        Ps 141:2
+                       at verse 8: Psalms 141:1-2
+  Greek 1   Hebrew 1   Rev 5:9        Ps 33:3; 96:1; 98:1; Isa 42:10
+                       at verse 9: Psalms 96:1-3
+  not found            Rev 5:10       Exod 19:6
+  not found            Rev 5:11       Dan 7:10
+
+Of 9 listed: 1 came first by one route or the other, 1 in the first five, 2 in the first 30, 7 not found.
+Within 10 places: 1 by the Greek route, 1 by the Hebrew route; 0 by the Greek route alone, 0 by the Hebrew route alone.

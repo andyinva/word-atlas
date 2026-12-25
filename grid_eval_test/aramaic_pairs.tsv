@@ -1,0 +1,637 @@
+aramaic	aramaic_word	aramaic_english	times	hebrew	hebrew_word	hebrew_english	grade	joined
+H4430	מֶלֶךְ	king	181	H4428	מֶלֶךְ	king	direct	yes
+H426	אֱלָהּ	god	95	H430	אֱלֹהִים	god	hand	yes
+H4437	מַלְכוּ	kingdom	57	H4438	מַלְכוּת	kingdom	direct	yes
+H1841	דָּנִיֵּאל	daniel	52	H1840	דָנִיֵּאל	daniel	direct	yes
+H3046	יְדַע	known	48	H3045	יָדַע	know	direct	yes
+H1005	בַּיִת	house	44	H1004	בַּיִת	house	direct	yes
+H8065	שָׁמַיִן	heaven	38	H8064	שָׁמַיִם	heaven	direct	yes
+H6925	קֳדָם	before	33	H6924	קֶדֶם	east	direct	yes
+H5020	נְבוּכַדְנֶצַּר	nebuchadnezzar	31	H5019	נְבוּכַדְנֶאצַּר	nebuchadrezzar	direct	yes
+H5648	עֲבַד	do	31	H5647	עָבַד	serve	direct	yes
+H6591	פְּשַׁר	interpretation	31	H6623	פִּתְרוֹן	interpretation	hand	yes
+H560	אֲמַר	commanded	30	H559	אָמַר	saying	direct	yes
+H2370	חֲזָא	saw	30	H2372	חָזָה	see	direct	yes
+H6032	עֲנָה	answered	30	H6030	עָנָה	answered	direct	yes
+H3052	יְהַב	given	29	H3051	יָהַב	give	direct	yes
+H7761	שׂוּם	made	27	H7760	שׂוּם	put	direct	yes
+H606	אֱנָשׁ	men	26	H582	אֱנוֹשׁ	men	direct	yes
+H3390	יְרוּשָׁלֵם	jerusalem	26	H3389	יְרוּשָׁלַ͏ִם	jerusalem	direct	yes
+H858	אָתָה	brought	25	H857	אָתָה	come	direct	yes
+H895	בַּבֶל	babylon	25	H894	בָּבֶל	babylon	direct	yes
+H4406	מִלָּה	thing	24	H4405	מִלָּה	words	direct	yes
+H1722	דְּהַב	gold	23	H2091	זָהָב	gold	direct	yes
+H1124	בְּנָא	builded	22	H1129	בָּנָה	built	direct	yes
+H2493	חֵלֶם	dream	22	H2472	חֲלוֹם	dream	hand	yes
+H2942	טְעֵם	decree	22				none	no
+H772	אֲרַע	earth	21	H776	אֶרֶץ	land	direct	yes
+H6966	קוּם	set	21	H6965	קוּם	arise	direct	yes
+H8133	שְׁנָא	changed	21	H8132	שָׁנָא	changed	direct	yes
+H1400	גְּבַר	men	20	H1399	גְּבַר	man	direct	yes
+H2423	חֵיוָא	beasts	20	H2416	חַי	life	hand	yes
+H5957	עָלַם	ever	20	H5769	עוֹלָם	ever	direct	yes
+H6523	פַּרְזֶל	iron	20	H1270	בַּרְזֶל	iron	direct	yes
+H7912	שְׁכַח	found	18	H7911	שָׁכַח	forget	direct	yes
+H3028	יַד	hand	17	H3027	יָד	hand	direct	yes
+H5135	נוּר	fiery	17	H5216	נִיר	lamps	root	no
+H6755	צֶלֶם	image	17	H6754	צֶלֶם	images	direct	yes
+H3118	יוֹם	days	16	H3117	יוֹם	day	direct	yes
+H5308	נְפַל	down	16	H5307	נָפַל	fall	direct	yes
+H1868	דָּֽרְיָוֵשׁ	darius	15	H1867	דָּֽרְיָוֵשׁ	darius	direct	yes
+H5103	נְהַר	river	15	H5104	נָהָר	river	hand	yes
+H5972	עַם	people	15	H5971	עַם	people	direct	yes
+H1882	דָּת	law	14	H1881	דָּת	decree	direct	yes
+H2324	חֲוָא	shew	14	H2331	חָוָה	shew	direct	yes
+H2445	חַכִּים	wise	14	H2450	חָכָם	wise	hand	yes
+H4336	מֵישַׁךְ	meshach	14	H4335	מֵישַׁךְ	meshach	hand	yes
+H5665	עֲבֵד נְגוֹא	abed-nego	14	H5664	עֲבֵד נְגוֹ	abed-nego	hand	yes
+H5675	עֲבַר	side	14	H5676	עֵבֶר	side	direct	yes
+H7162	קֶרֶן	horns	14	H7161	קֶרֶן	horns	direct	yes
+H7217	רֵאשׁ	head	14	H7218	רֹאשׁ	head	direct	yes
+H7229	רַב	great	14	H7227	רַב	many	direct	yes
+H7690	שַׂגִּיא	much	14	H7689	שַׂגִּיא	great	direct	yes
+H7715	שַׁדְרַךְ	shadrach	14	H7714	שַׁדְרַךְ	shadrach	direct	yes
+H7972	שְׁלַח	sent	14	H7971	שָׁלַח	sent	direct	yes
+H7985	שׇׁלְטָן	dominion	14				none	no
+H1965	הֵיכַל	temple	13	H1964	הֵיכָל	temple	direct	yes
+H3702	כְּסַף	silver	13	H3701	כֶּסֶף	silver	direct	yes
+H5732	עִדָּן	time	13	H5708	עֵד	filthy	root	no
+H1156	בְּעָא	sought	12	H1158	בָּעָה	enquire	direct	yes
+H2376	חֵזֵו	visions	12	H2377	חָזוֹן	vision	hand	yes
+H3792	כְּתָב	writing	12	H3791	כָּתָב	writing	direct	yes
+H5457	סְגִד	worship	12	H5456	סָגַד	down	direct	yes
+H5705	עַד	till	12	H5704	עַד	long	direct	yes
+H7412	רְמָה	cast	12	H7411	רָמָה	beguiled	direct	yes
+H8036	שֻׁם	name	12	H8034	שֵׁם	name	direct	yes
+H870	אֲתַר	after	11	H871	אֲתָרִים	spies	root	no
+H927	בְּהַל	troubled	11	H926	בָּהַל	troubled	direct	yes
+H1855	דְּקַק	pieces	11	H1854	דָּקַק	small	direct	yes
+H2166	זְמָן	time	11	H2165	זְמָן	time	direct	yes
+H3606	כֹּל	whole	11	H3605	כֹּל	whatsoever	direct	yes
+H4083	מְדִינָה	province	11	H4082	מְדִינָה	provinces	direct	yes
+H4481	מִן	part	11	H4480	מִן	since	direct	yes
+H5312	נְפַק	forth	11				none	no
+H6922	קַדִּישׁ	saints	11	H6918	קָדוֹשׁ	holy	direct	yes
+H7123	קְרָא	read	11	H7121	קָרָא	called	direct	yes
+H7308	רוּחַ	spirit	11	H7307	רוּחַ	spirit	direct	yes
+H7606	שְׁאָר	rest	11	H7605	שְׁאָר	remnant	direct	yes
+H8532	תְּלָת	three	11	H7969	שָׁלוֹשׁ	three	direct	yes
+H236	אֲזַל	went	10	H235	אָזַל	gone	direct	yes
+H744	אַרְיֵה	lions	10	H738	אֲרִי	lion	direct	yes
+H861	אַתּוּן	furnace	10	H784	אֵשׁ	fire	root	no
+H1123	בֵּן	children	10	H1121	בֵּן	son	direct	yes
+H1358	גֹּב	den	10	H1461	גּוּב	husbandmen	root	no
+H1459	גַּו	midst	10	H1460	גֵּו	back	direct	yes
+H3062	יְהוּדָאִי	jews	10	H3064	יְהוּדִי	jews	hand	yes
+H5943	עִלַּי	high	10	H5942	עִלִּי	upper	direct	yes
+H6347	פֶּחָה	governor	10	H6346	פֶּחָה	governor	direct	yes
+H6399	פְּלַח	serve	10	H6398	פָּלַח	shred	direct	yes
+H7990	שַׁלִּיט	ruleth	10	H7989	שַׁלִּיט	governor	direct	yes
+H2	אַב	father	9	H1	אָב	father	direct	yes
+H324	אֲחַשְׁדַּרְפַּן	princes	9	H323	אֲחַשְׁדַּרְפַּן	lieutenants	direct	yes
+H989	בְּטֵל	cause	9	H988	בָּטֵל	cease	direct	yes
+H1541	גְּלָה	revealeth	9	H1540	גָּלָה	captive	direct	yes
+H2635	חֲסַף	clay	9	H2636	חַסְפַּס	thing	root	no
+H3202	יְכֵל	able	9	H3201	יָכֹל	able	hand	yes
+H3652	כֵּן	thus	9	H3651	כֵּן	true	direct	yes
+H3790	כְּתַב	wrote	9	H3789	כָּתַב	written	direct	yes
+H5174	נְחָשׁ	brass	9	H5154	נְחוּשָׁה	brass	direct	yes
+H5709	עֲדָא	away	9	H5710	עָדָה	decked	direct	yes
+H7127	קְרֵב	near	9	H7126	קָרַב	offer	direct	yes
+H7149	קִרְיָא	city	9	H7151	קִרְיָה	city	direct	yes
+H7328	רָז	secret	9				none	no
+H7804	שְׁזַב	deliver	9	H5800	עָזַב	forsaken	direct	yes
+H8086	שְׁמַע	hear	9	H8085	שָׁמַע	heard	direct	yes
+H8421	תּוּב	returned	9	H7725	שׁוּב	again	direct	yes
+H69	אֶבֶן	stone	8	H68	אֶבֶן	stones	direct	yes
+H524	אֻמָּה	nations	8	H523	אֻמַּה	people	direct	yes
+H703	אַרְבַּע	four	8	H702	אַרְבַּע	four	direct	yes
+H1096	בֵּלְטְשַׁאצַּר	belteshazzar	8	H1095	בֵּלְטְשַׁאצַּר	belteshazzar	direct	yes
+H1247	בַּר	son	8	H1121	בֵּן	son	direct	yes
+H1251	בַּר	field	8	H1250	בָּר	corn	direct	yes
+H2452	חׇכְמָה	wisdom	8	H2451	חׇכְמָה	wisdom	direct	yes
+H3345	יְקַד	burning	8	H3344	יָקַד	burning	direct	yes
+H3479	יִשְׂרָאֵל	israel	8	H3478	יִשְׂרָאֵל	israel	direct	yes
+H3493	יַתִּיר	excellent	8	H3492	יַתִּיר	jattir	direct	yes
+H3549	כָּהֵן	priests	8	H3548	כֹּהֵן	priest	direct	yes
+H3567	כּוֹרֶשׁ	cyrus	8	H3566	כּוֹרֶשׁ	cyrus	direct	yes
+H3779	כַּשְׂדַּי	chaldeans	8	H3778	כַּשְׂדִּי	chaldeans	direct	yes
+H3969	מְאָה	hundred	8	H3967	מֵאָה	hundred	direct	yes
+H4291	מְטָא	came	8	H4672	מָצָא	found	direct	yes
+H5954	עֲלַל	came	8	H5953	עָלַל	glean	direct	yes
+H7260	רַבְרַב	great	8				none	no
+H7261	רַבְרְבָן	lords	8				none	no
+H7	אֲבַד	destroy	7	H6	אָבַד	perish	direct	yes
+H317	אׇחֳרִי	another	7				none	no
+H629	אׇסְפַּרְנָא	speedily	7				none	no
+H633	אֱסָר	decree	7	H632	אֱסָר	bond	direct	yes
+H1113	בֵּלְשַׁאצַּר	belshazzar	7	H1112	בֵּלְשַׁאצַּר	belshazzar	direct	yes
+H1753	דּוּר	dwell	7	H1752	דּוּר	dwell	direct	yes
+H2417	חַי	living	7				none	no
+H2429	חַיִל	aloud	7	H2428	חַיִל	army	direct	yes
+H3061	יְהוּד	judah	7	H3063	יְהוּדָה	judah	root	no
+H3367	יְקָר	glory	7	H3366	יְקָר	honour	direct	yes
+H3675	כְּנָת	companions	7	H3674	כְּנָת	companions	direct	yes
+H3825	לְבַב	heart	7	H3824	לֵבָב	heart	direct	yes
+H3961	לִשָּׁן	languages	7	H3956	לָשׁוֹן	tongue	direct	yes
+H3984	מָאן	vessels	7	H579	אָנָה	deliver	root	no
+H5415	נְתַן	giveth	7	H5414	נָתַן	give	direct	yes
+H5649	עֲבַד	servants	7				none	no
+H6992	קְטַל	slain	7	H6991	קָטַל	slay	direct	yes
+H7032	קָל	sound	7	H6963	קוֹל	voice	direct	yes
+H7236	רְבָה	grown	7	H7235	רָבָה	multiply	direct	yes
+H7271	רְגַל	feet	7	H7272	רֶגֶל	feet	direct	yes
+H7560	רְשַׁם	signed	7	H7559	רָשַׁם	noted	direct	yes
+H7981	שְׁלֵט	ruler	7	H7980	שָׁלַט	rule	direct	yes
+H8140	שְׁנָה	year	7	H8141	שָׁנֶה	years	direct	yes
+H8450	תּוֹר	oxen	7				none	no
+H321	אׇחֳרָן	other	6				none	no
+H363	אִילָן	tree	6	H356	אֵילוֹן	elon	direct	yes
+H826	אַשָּׁף	astrologers	6	H825	אַשָּׁף	astrologers	direct	yes
+H1763	דְּחַל	dreadful	6	H2119	זָחַל	serpents	direct	yes
+H2122	זִיו	countenance	6	H2099	זִו	zif	direct	yes
+H2255	חֲבַל	destroyed	6	H2254	חָבַל	pledge	direct	yes
+H2298	חַד	first	6	H2297	חַד		direct	yes
+H2562	חֲמַר	wine	6	H2561	חֶמֶר	pure	direct	yes
+H3809	לָא	without	6	H3808	לֹא	without	direct	yes
+H4479	מָן	whomsoever	6				none	no
+H4903	מִשְׁכַּב	bed	6	H4904	מִשְׁכָּב	bed	direct	yes
+H5613	סָפֵר	scribe	6	H5608	סָפַר	scribe	root	no
+H5673	עֲבִידָה	work	6				none	no
+H5922	עַל	about	6	H5921	עַל	beside	direct	yes
+H6433	פֻּם	mouth	6				none	no
+H6540	פָּרַס	persians	6	H6539	פָּרַס	persia	direct	yes
+H6600	פִּתְגָּם	answer	6	H6599	פִּתְגָּם	decree	direct	yes
+H6903	קְבֵל	before	6	H6905	קָבָל	before	direct	yes
+H7244	רְבִיעַי	fourth	6	H7243	רְבִיעִי	fourth	direct	yes
+H7476	רַעְיוֹן	thoughts	6	H7475	רַעְיוֹן	vexation	direct	yes
+H7593	שְׁאֵל	asked	6	H7592	שָׁאַל	asked	direct	yes
+H7655	שִׁבְעָה	seven	6	H7651	שֶׁבַע	seven	direct	yes
+H8271	שְׁרֵא	began	6	H8293	שֵׁרוּת		root	no
+H399	אֲכַל	devour	5	H398	אָכַל	eat	direct	yes
+H636	אָע	timber	5	H6086	עֵץ	wood	direct	yes
+H1240	בְּקַר	search	5	H1239	בָּקַר	enquire	direct	yes
+H1289	בְּרַךְ	blessed	5	H1288	בָרַךְ	blessed	direct	yes
+H1655	גֶּשֶׁם	body	5	H1653	גֶּשֶׁם	rain	direct	yes
+H1780	דִּין	judgment	5	H1779	דִּין	judgment	direct	yes
+H1934	הָוָא	pass	5	H1933	הָוָא		direct	yes
+H2170	זְמָר	musick	5	H2167	זָמַר	praises	root	no
+H2418	חֲיָא	live	5	H2421	חָיָה	live	direct	yes
+H2749	חַרְטֹם	magicians	5	H2748	חַרְטֹם	magicians	direct	yes
+H2920	טַל	dew	5	H2919	טַל	dew	direct	yes
+H3330	יַצִּיב	true	5				none	no
+H3488	יְתִב	set	5	H3427	יָשַׁב	dwell	direct	yes
+H3861	לָהֵן	except	5	H3860	לָהֵן		direct	yes
+H3916	לֵילְיָא	night	5	H3815	לָאֵל	lael	direct	yes
+H4076	מָדַי	medes	5	H4074	מָדַי	medes	direct	yes
+H4483	מְנָא	set	5	H4487	מָנָה	number	direct	yes
+H5182	נְחַת	down	5	H5181	נָחַת	down	direct	yes
+H5460	סְגַן	governors	5	H5461	סָגָן	rulers	direct	yes
+H5491	סוֹף	end	5	H5490	סוֹף	end	direct	yes
+H5609	סְפַר	book	5	H5612	סֵפֶר	book	hand	yes
+H5632	סָרֵךְ	presidents	5				none	no
+H5870	עַיִן	eyes	5	H5869	עַיִן	eyes	direct	yes
+H6647	צְבַע	wet	5	H6648	צֶבַע	colours	root	no
+H7238	רְבוּ	majesty	5	H7235	רָבָה	multiply	root	no
+H7314	רוּם	height	5				none	no
+H7624	שְׁבַח	praised	5	H7623	שָׁבַח	praise	direct	yes
+H7662	שְׁבַק	leave	5				none	no
+H7868	שִׂיב	elders	5	H7867	שִׂיב	grayheaded	direct	yes
+H8001	שְׁלָם	peace	5	H7965	שָׁלוֹם	peace	direct	yes
+H8160	שָׁעָה	hour	5	H8159	שָׁעָה	respect	root	no
+H8355	שְׁתָה	drank	5	H8354	שָׁתָה	drink	direct	yes
+H8624	תַּקִּיף	strong	5	H8623	תַּקִּיף	mightier	direct	yes
+H8631	תְּקֵף	strong	5	H8630	תָּקַף	prevail	direct	yes
+H506	אֲלַף	thousand	4	H505	אֶלֶף	thousand	direct	yes
+H521	אַמָּה	cubits	4	H520	אַמָּה	cubits	direct	yes
+H1505	גְּזַר	soothsayers	4	H1504	גָּזַר	off	direct	yes
+H1547	גָּלוּת	captivity	4	H1546	גָּלוּת	captivity	direct	yes
+H1836	דֵּן	thus	4				none	no
+H1859	דָּר	generation	4	H1755	דּוֹר	generations	direct	yes
+H1907	הַדָּבָר	counsellors	4				none	no
+H2178	זַן	kinds	4	H2177	זַן	kinds	direct	yes
+H2499	חֲלַף	pass	4	H2498	חָלַף	changed	direct	yes
+H2597	חֲנֻכָּא	dedication	4	H2598	חֲנֻכָּה	dedication	direct	yes
+H2941	טַעַם	commandment	4				none	no
+H2957	טְרַד	drive	4	H2956	טָרַד	continual	direct	yes
+H3660	כְּנֵמָא	thus	4	H3644	כְּמוֹ	worth	direct	yes
+H3706	כְּעֶנֶת	time	4				none	no
+H3729	כְּפַת	bound	4				none	no
+H3879	לֵוִי	levites	4	H3880	לִוְיָה	ornament	direct	yes
+H4061	מִדָּה	toll	4	H4060	מִדָּה	measure	direct	yes
+H4070	מְדוֹר	dwelling	4				none	no
+H4223	מְחָא	smote	4	H4222	מָחָא	clap	direct	yes
+H4449	מְלַל	spake	4	H4448	מָלַל	utter	direct	yes
+H4486	מַנְדַּע	knowledge	4	H4093	מַדָּע	knowledge	direct	yes
+H4756	מָרֵא	lord	4	H4754	מָרָא	filthy	root	no
+H4953	מַשְׁרוֹקִי	flute	4	H8319	שָׁרַק	hiss	root	no
+H5029	נְבִיא	prophets	4	H5030	נָבִיא	prophet	direct	yes
+H5069	נְדַב	freewill	4	H5068	נָדַב	willingly	direct	yes
+H5142	נְזַק	endamage	4				none	no
+H5376	נְשָׂא	insurrection	4	H5375	נָשָׂא	bear	direct	yes
+H5443	סַבְּכָא	sackbut	4	H5440	סָבַךְ	about	root	no
+H5946	עֶלְיוֹן	high	4	H5945	עֶלְיוֹן	high	direct	yes
+H6056	עֲנַף	branches	4	H6057	עָנָף	boughs	direct	yes
+H6236	עֲשַׂר	ten	4	H6235	עֶשֶׂר	ten	direct	yes
+H6460	פְּסַנְטֵרִין	psaltery	4				none	no
+H6744	צְלַח	prospered	4	H6743	צָלַח	prosper	direct	yes
+H6853	צְפַר	fowls	4	H6833	צִפּוֹר	bird	direct	yes
+H7030	קִיתָרֹס	harp	4				none	no
+H8124	שִׁמְשַׁי	shimshai	4				none	no
+H8361	שִׁתִּין	threescore	4	H8346	שִׁשִּׁים	threescore	direct	yes
+H8648	תְּרֵין	twelve	4	H8147	שְׁנַיִם	two	direct	yes
+H4	אֵב	fruit	3	H3	אֵב	greenness	direct	yes
+H104	אִגְּרָא	letter	3				none	no
+H228	אֲזָא	heat	3				none	no
+H311	אַחַר	hereafter	3	H310	אַחַר	after	direct	yes
+H540	אֲמַן	sure	3	H539	אָמַן	believed	direct	yes
+H563	אִמַּר	lambs	3				none	no
+H613	אֱסוּר	band	3	H612	אֵסוּר	bands	direct	yes
+H671	אֲפַרְסְכַי	apharsachites	3				none	no
+H677	אֶצְבַּע	toes	3	H676	אֶצְבַּע	finger	direct	yes
+H711	אַרְגְּוָן	scarlet	3	H710	אַרְגְּוָן	purple	direct	yes
+H787	אֹשׁ	foundations	3				none	no
+H852	אָת	signs	3	H226	אוֹת	sign	direct	yes
+H1093	בְּלוֹ	tribute	3	H1086	בָּלָה	old	root	no
+H1169	בְּעֵל	chancellor	3	H1167	בַּעַל	men	direct	yes
+H1321	בְּשַׁר	flesh	3	H1320	בָּשָׂר	flesh	direct	yes
+H1414	גְּדַד	down	3	H1413	גָּדַד	cut	direct	yes
+H1596	גְּנַז	treasure	3	H1595	גֶּנֶז	treasuries	direct	yes
+H1611	גַּף	wings	3	H1610	גַּף		direct	yes
+H1798	דְּכַר	rams	3	H2145	זָכָר	male	direct	yes
+H1799	דִּכְרוֹן	records	3	H2146	זִכְרוֹן	memorial	direct	yes
+H1922	הֲדַר	honoured	3	H1921	הָדַר	honour	direct	yes
+H1923	הֲדַר	honour	3				none	no
+H1946	הוּךְ	came	3	H1980	הָלַךְ	went	direct	yes
+H1981	הֲלַךְ	walking	3	H1980	הָלַךְ	went	direct	yes
+H1983	הֲלָךְ	custom	3				none	no
+H2002	הַמְנִיךְ	chain	3				none	no
+H2257	חֲבַל	hurt	3				none	no
+H2269	חֲבַר	fellows	3	H2266	חָבַר	together	root	no
+H2508	חֲלָק	portion	3	H2505	חָלַק	divided	root	no
+H2939	טְעַם	eat	3	H2938	טָעַם	taste	direct	yes
+H2987	יְבַל	brought	3	H2986	יָבַל	brought	direct	yes
+H3272	יְעַט	counsellors	3	H3289	יָעַץ	counsel	direct	yes
+H3673	כָּנַשׁ	together	3	H3664	כָּנַס	together	direct	yes
+H3764	כׇּרְסֵא	throne	3	H3678	כִּסֵּא	throne	direct	yes
+H3848	לְבַשׁ	clothed	3	H3847	לָבַשׁ	clothed	direct	yes
+H3904	לְחֵנָה	concubines	3				none	no
+H4484	מְנֵא	mene	3				none	no
+H4978	מַתְּנָא	gifts	3	H4979	מַתָּנָה	gifts	direct	yes
+H5094	נְהִיר	light	3	H5105	נְהָרָה	light	direct	yes
+H5122	נְוָלוּ	dunghill	3				none	no
+H5338	נְצַל	deliver	3	H5337	נָצַל	deliver	direct	yes
+H5407	נִשְׁתְּוָן	letter	3	H5406	נִשְׁתְּוָן	letter	direct	yes
+H5481	סוּמְפּוֹנְיָה	dulcimer	3				none	no
+H5831	עֶזְרָא	ezra	3	H5830	עֶזְרָא	ezra	direct	yes
+H5894	עִיר	watcher	3	H5782	עוּר	awake	root	no
+H5931	עִלָּה	occasion	3	H5927	עָלָה	offered	root	no
+H6074	עֳפִי	leaves	3	H6073	עֳפֶא	branches	direct	yes
+H6136	עִקַּר	stump	3				none	no
+H6151	עֲרַב	mixed	3	H6148	עָרַב	surety	direct	yes
+H6268	עַתִּיק	ancient	3	H6267	עַתִּיק	ancient	direct	yes
+H6537	פְּרַס	upharsin	3	H6536	פָּרַס	divideth	direct	yes
+H6573	פַּרְשֶׁגֶן	copy	3	H6572	פַּרְשֶׁגֶן	copy	direct	yes
+H6676	צַוַּאר	neck	3	H6677	צַוָּאר	neck	direct	yes
+H6902	קְבַל	receive	3	H6901	קָבַל	received	direct	yes
+H6933	קַדְמַי	first	3	H6923	קָדַם	prevented	root	no
+H7001	קְטַר	doubts	3	H7000	קָטַר	joined	root	no
+H7118	קְצָת	end	3	H7117	קְצָת	end	direct	yes
+H7284	רְגַשׁ	assembled	3	H7283	רָגַשׁ	rage	direct	yes
+H7680	שְׂגָא	multiplied	3	H7679	שָׂגָא	increaseth	direct	yes
+H7695	שֵׁגָל	wives	3	H7694	שֵׁגָל	queen	direct	yes
+H7792	שׁוּר	walls	3	H7791	שׁוּר	wall	direct	yes
+H7844	שְׁחַת	fault	3	H7843	שָׁחַת	destroy	direct	yes
+H7924	שׇׂכְלְתָנוּ	understanding	3				none	no
+H7960	שָׁלוּ	fail	3	H7952	שָׁלָה	deceive	root	no
+H8000	שְׁלַם	finished	3	H7999	שָׁלַם	pay	direct	yes
+H8128	שֵׁן	teeth	3	H8127	שֵׁן	teeth	direct	yes
+H8177	שְׂעַר	hair	3	H8181	שֵׂעָר	hair	direct	yes
+H8214	שְׁפַל	abase	3	H8213	שָׁפֵל	low	direct	yes
+H8232	שְׁפַר	good	3	H8231	שָׁפַר	goodly	direct	yes
+H8330	שֹׁרֶשׁ	roots	3	H8328	שֶׁרֶשׁ	root	direct	yes
+H8540	תְּמַהּ	wonders	3	H8539	תָּמַהּ	wonder	root	no
+H8625	תְּקַל	tekel	3	H8254	שָׁקַל	weighed	direct	yes
+H148	אֲדַרְגָּזֵר	judges	2	H142	אָדַר	glorious	root	no
+H230	אֲזָד	gone	2				none	no
+H600	אֲנַף	face	2	H639	אַף	anger	direct	yes
+H735	אֹרַח	ways	2	H734	אֹרַח	way	direct	yes
+H846	אֻשַּׁרְנָא	wall	2	H833	אָשַׁר	blessed	root	no
+H849	אֶשְׁתַּדּוּר	sedition	2				none	no
+H1159	בָּעוּ	petition	2				none	no
+H1325	בַּת	baths	2	H1324	בַּת	baths	direct	yes
+H1411	גְּדָבָר	treasurers	2	H1489	גִּזְבָּר	treasurer	direct	yes
+H1510	גְּזֵרָה	decree	2				none	no
+H1560	גְּלָל	great	2	H1556	גָּלַל	rolled	root	no
+H1668	דָּא	another	2	H2088	זֶה	other	direct	yes
+H1701	דִּבְרָה	sakes	2	H1700	דִּבְרָה	cause	direct	yes
+H1768	דִּי	forasmuch	2				none	no
+H1883	דֶּתֶא	grass	2	H1877	דֶּשֶׁא	grass	direct	yes
+H1884	דְּתָבָר	counsellors	2				none	no
+H1917	הַדָּם	pieces	2	H1916	הֲדֹם	footstool	root	no
+H2006	הֵן	whether	2	H2005	הֵן		direct	yes
+H2112	זוּעַ	trembled	2	H2111	זוּעַ	moved	direct	yes
+H2379	חֲזוֹת	sight	2				none	no
+H2528	חֱמָא	fury	2	H2534	חֵמָה	fury	direct	yes
+H2591	חִנְטָא	wheat	2	H2406	חִטָּה	wheat	direct	yes
+H2604	חֲנַן	mercy	2	H2603	חָנַן	mercy	direct	yes
+H2631	חֲסַן	possess	2	H2630	חָסַן		direct	yes
+H2632	חֵסֶן	power	2				none	no
+H2685	חֲצַף	hasty	2				none	no
+H2906	טוּר	mountain	2	H6697	צוּר	rock	direct	yes
+H2917	טִין	miry	2	H2916	טִיט	mire	root	no
+H2953	טְפַר	nails	2	H6852	צָפַר	early	root	no
+H3029	יְדָא	thank	2	H3034	יָדָה	praise	direct	yes
+H3221	יָם	sea	2	H3220	יָם	sea	direct	yes
+H3358	יַקִּיר	noble	2	H3357	יַקִּיר	dear	direct	yes
+H3393	יְרַח	month	2	H3391	יֶרַח	month	direct	yes
+H3546	כְּהַל	able	2				none	no
+H3797	כְּתַל	walls	2	H3796	כֹּתֶל	wall	direct	yes
+H3831	לְבוּשׁ	garments	2	H3830	לְבוּשׁ	apparel	direct	yes
+H3983	מֵאמַר	appointment	2	H3982	מַאֲמַר	commandment	direct	yes
+H4203	מָזוֹן	meat	2	H4202	מָזוֹן	meat	direct	yes
+H4391	מְלָא	filled	2	H4390	מָלֵא	filled	direct	yes
+H4398	מַלְאַךְ	angel	2	H4397	מֲלְאָךְ	angel	direct	yes
+H4416	מְלַח	salt	2				none	no
+H4433	מַלְכָּא	queen	2	H4436	מַלְכָּה	queen	direct	yes
+H4504	מִנְחָה	offerings	2	H4503	מִנְחָה	offering	direct	yes
+H4779	מָרָד	rebellious	2	H4775	מָרַד	rebelled	root	no
+H4887	מְשַׁח	oil	2	H4886	מָשַׁח	anointed	root	no
+H5023	נְבִזְבָּה	rewards	2				none	no
+H5073	נִדְבָּךְ	rows	2				none	no
+H5208	נִיחוֹחַ	savours	2	H5207	נִיחוֹחַ	sweet	direct	yes
+H5232	נְכַס	goods	2	H5233	נֶכֶס	wealth	direct	yes
+H5313	נִפְקָא	expenses	2				none	no
+H5403	נְשַׁר	eagles	2	H5404	נֶשֶׁר	eagle	direct	yes
+H5487	סוּף	consume	2	H5486	סוּף	consume	direct	yes
+H5622	סַרְבַּל	coats	2				none	no
+H5642	סְתַר	destroyed	2	H5641	סָתַר	hide	direct	yes
+H5776	עוֹף	fowls	2	H5775	עוֹף	fowls	direct	yes
+H5824	עִזְקָא	signet	2	H5823	עָזַק	fenced	root	no
+H6447	פַּס	part	2	H6461	פָּסַס		root	no
+H6590	פְּשַׁר	interpreting	2	H6622	פָּתַר	interpret	direct	yes
+H6606	פְּתַח	open	2	H6605	פָּתַח	opened	direct	yes
+H6613	פְּתַי	breadth	2	H6601	פָּתָה	entice	root	no
+H6739	צְלָא	pray	2	H6760	צָלַע	halted	direct	yes
+H6928	קַדְמָה	ago	2	H6927	קַדְמָה	estate	direct	yes
+H7010	קְיָם	statute	2				none	no
+H7011	קַיָּם	sure	2				none	no
+H7170	קְרַץ	accused	2	H7171	קֶרֶץ	destruction	direct	yes
+H7187	קְשׁוֹט	truth	2	H7189	קֹשֶׁט	truth	direct	yes
+H7240	רִבּוֹ	thousand	2	H7239	רִבּוֹ	thousand	direct	yes
+H7265	רְגַז	provoked	2	H7264	רָגַז	tremble	direct	yes
+H7299	רֵו	form	2	H7200	רָאָה	see	root	no
+H7490	רְעַע	breaketh	2	H7489	רָעַע	evil	direct	yes
+H7512	רְפַס	stamped	2	H7511	רָפַס	submit	direct	yes
+H7631	שְׂבִיב	flame	2	H7632	שָׁבִיב	spark	direct	yes
+H7739	שְׁוָה	made	2	H7737	שָׁוָה	laid	direct	yes
+H7932	שְׁכַן	dwell	2	H7931	שָׁכַן	dwell	direct	yes
+H7983	שִׁלְטוֹן	power	2				none	no
+H7984	שִׁלְטוֹן	rulers	2				none	no
+H8115	שׇׁמְרַיִן	samaria	2	H8111	שֹׁמְרוֹן	samaria	direct	yes
+H8209	שַׁפִּיר	fair	2	H8208	שָׁפִיר	saphir	root	no
+H8340	שֵׁשְׁבַּצַּר	sheshbazzar	2	H8339	שֵׁשְׁבַּצַּר	sheshbazzar	direct	yes
+H8353	שֵׁת	sixth	2	H8337	שֵׁשׁ	six	direct	yes
+H8411	תְּדִירָא	continually	2				none	no
+H8523	תְּלִיתַי	third	2				none	no
+H8531	תְּלַת	third	2				none	no
+H8533	תְּלָתִין	thirty	2				none	no
+H8614	תִּפְתַּי	sheriffs	2				none	no
+H8651	תְּרַע	gate	2	H8179	שַׁעַר	gate	direct	yes
+H116	אֱדַיִן	time	1				none	no
+H144	אֲדָר	adar	1	H143	אֲדָר	adar	direct	yes
+H147	אִדַּר	threshingfloors	1	H142	אָדַר	glorious	root	no
+H149	אַדְרַזְדָּא	diligently	1				none	no
+H153	אֶדְרָע	force	1	H2220	זְרוֹעַ	arm	direct	yes
+H252	אַח	brethren	1	H251	אָח	brethren	direct	yes
+H263	אַחֲוָה	shewing	1	H262	אַחְוָה	declaration	direct	yes
+H280	אֲחִידָה	sentences	1	H2420	חִידָה	riddle	direct	yes
+H318	אׇחֳרֵין	last	1				none	no
+H320	אַחֲרִית	latter	1	H319	אַחֲרִית	end	direct	yes
+H574	אֵמְתָּנִי	terrible	1	H4975	מֹתֶן	loins	root	no
+H598	אֲנַס	troubleth	1	H597	אָנַס	compel	direct	yes
+H670	אֲפָרְסַי	apharsites	1				none	no
+H674	אַפְּתֹם	revenue	1				none	no
+H749	אֲרַךְ	meet	1	H748	אָרַךְ	prolong	direct	yes
+H754	אַרְכָּא	lengthening	1				none	no
+H755	אַרְכֻבָה	knees	1	H7392	רָכַב	ride	root	no
+H756	אַרְכְּוַי	archevites	1				none	no
+H773	אַרְעִית	bottom	1				none	no
+H778	אֲרַק	earth	1				none	no
+H785	אֵשׁ	flame	1	H784	אֵשׁ	fire	direct	yes
+H873	בִּאוּשׁ	bad	1				none	no
+H888	בְּאֵשׁ	displeased	1	H887	בָּאַשׁ	stink	direct	yes
+H896	בַּבְלִי	babylonians	1				none	no
+H921	בְּדַר	scatter	1				none	no
+H924	בְּהִילוּ	haste	1				none	no
+H956	בּוּת	night	1				none	no
+H999	בִּינָה	understanding	1	H998	בִּינָה	understanding	direct	yes
+H1001	בִּירָא	palace	1	H1002	בִּירָה	palace	direct	yes
+H1079	בָּל	heart	1				none	no
+H1147	בִּנְיָן	building	1	H1146	בִּנְיָן	building	direct	yes
+H1149	בְּנַס	angry	1				none	no
+H1236	בִּקְעָא	plain	1	H1237	בִּקְעָה	valley	direct	yes
+H1291	בֶּרֶךְ	knees	1	H1290	בֶּרֶךְ	knees	direct	yes
+H1297	בְּרַם	nevertheless	1				none	no
+H1355	גַּב	back	1	H1354	גַב	place	direct	yes
+H1401	גִּבָּר	mighty	1				none	no
+H1467	גֵּוָה	pride	1	H1466	גֵּוָה	pride	direct	yes
+H1490	גִּזְבָּר	treasurers	1	H1489	גִּזְבָּר	treasurer	direct	yes
+H1519	גִּיחַ	strove	1	H1518	גִּיחַ	forth	direct	yes
+H1528	גִּיר	plaister	1	H1615	גִּר	chalkstones	direct	yes
+H1535	גַּלְגַּל	wheels	1	H1534	גַּלְגַּל	wheels	direct	yes
+H1585	גְּמַר	perfect	1	H1584	גָּמַר	end	direct	yes
+H1635	גֶּרֶם	bones	1	H1634	גֶּרֶם	bones	direct	yes
+H1678	דֹּב	bear	1	H1677	דֹּב	bear	direct	yes
+H1684	דְּבַח	offered	1	H2076	זָבַח	sacrifice	direct	yes
+H1685	דְּבַח	sacrifices	1				none	no
+H1693	דְּבַק	cleave	1	H1692	דָּבַק	cleave	direct	yes
+H1723	דַּהֲוָא	dehavites	1				none	no
+H1751	דּוּק	pieces	1	H1854	דָּקַק	small	direct	yes
+H1757	דּוּרָא	dura	1				none	no
+H1759	דּוּשׁ	down	1	H1758	דּוּשׁ	thresh	direct	yes
+H1761	דַּחֲוָה	instruments	1				none	no
+H1778	דִּין	judge	1	H1777	דִּין	judge	direct	yes
+H1782	דַּיָּן	judges	1	H1781	דַּיָּן	judge	direct	yes
+H1784	דִּינַי	dinaites	1				none	no
+H1815	דְּלַק	burning	1	H1814	דָּלַק	pursued	direct	yes
+H1872	דְּרַע	arms	1	H2220	זְרוֹעַ	arm	direct	yes
+H1994	הִמּוֹ	men	1	H1992	הֵם	process	direct	yes
+H2031	הַרְהֹר	thoughts	1	H2029	הָרָה	conceived	root	no
+H2084	זְבַן	gain	1				none	no
+H2095	זְהַר	heed	1	H2094	זָהַר	warn	direct	yes
+H2103	זוּד	pride	1	H2102	זוּד	proudly	direct	yes
+H2110	זוּן	fed	1	H2109	זוּן	fed	direct	yes
+H2136	זָכוּ	innocency	1	H2135	זָכָה	clean	root	no
+H2164	זְמַן	prepared	1	H2163	זָמַן	appointed	direct	yes
+H2171	זַמָּר	singers	1	H2167	זָמַר	praises	root	no
+H2192	זְעֵיר	little	1	H2191	זְעֵיר	little	direct	yes
+H2200	זְעִק	cried	1	H2199	זָעַק	cried	direct	yes
+H2217	זְרֻבָּבֶל	zerubbabel	1	H2216	זְרֻבָּבֶל	zerubbabel	direct	yes
+H2234	זְרַע	seed	1	H2233	זֶרַע	seed	direct	yes
+H2248	חֲבוּלָה	hurt	1				none	no
+H2273	חַבְרָה	fellows	1				none	no
+H2305	חֶדְוָה	joy	1	H2304	חֶדְוָה	gladness	direct	yes
+H2306	חֲדִי	breast	1	H2373	חָזֶה	breast	direct	yes
+H2323	חֲדָת	new	1	H2319	חָדָשׁ	new	direct	yes
+H2338	חוּט	joined	1				none	no
+H2358	חִוָּר	white	1	H2357	חָוַר	pale	root	no
+H2402	חַטָּאָה	offering	1	H2401	חֲטָאָה	sin	direct	yes
+H2408	חֲטִי	sins	1	H2398	חָטָא	sinned	root	no
+H2627	חַסִּיר	wanting	1	H2637	חָסֵר	lack	root	no
+H2718	חֲרַב	destroyed	1	H2717	חָרַב	waste	root	no
+H2761	חֲרַךְ	singed	1				none	no
+H2783	חֲרַץ	loins	1	H2782	חָרַץ	determined	root	no
+H2804	חֲשַׁב	reputed	1	H2803	חָשַׁב	counted	direct	yes
+H2816	חֲשׁוֹךְ	darkness	1	H2821	חָשַׁךְ	darkened	root	no
+H2818	חֲשַׁח	careful	1	H2363	חוּשׁ	haste	root	no
+H2827	חֲשַׁל	subdueth	1	H2826	חָשַׁל	feeble	root	no
+H2857	חֲתַם	sealed	1	H2856	חָתַם	sealed	root	no
+H2877	טַבָּח	guard	1	H2876	טַבָּח	guard	direct	yes
+H2908	טְוָת	fasting	1	H2901	טָוָה	spin	root	no
+H2927	טְלַל	shadow	1	H2926	טָלַל	covered	direct	yes
+H2967	טַרְפְּלַי	tarpelites	1				none	no
+H3007	יַבֶּשֶׁת	earth	1	H3006	יַבֶּשֶׁת	dry	direct	yes
+H3026	יְגַר שַׂהֲדוּתָא	jegar-sahadutha	1	H7717	שָׂהֵד	record	root	no
+H3191	יְטַב	good	1	H3190	יָטַב	well	direct	yes
+H3255	יְסַף	added	1	H3254	יָסַף	again	direct	yes
+H3319	יְצָא	finished	1	H3318	יָצָא	forth	direct	yes
+H3321	יְצַב	truth	1	H3320	יָצַב	stand	direct	yes
+H3346	יְקֵדָא	burning	1				none	no
+H3410	יַרְכָא	thighs	1	H3411	יְרֵכָה	sides	direct	yes
+H3443	יֵשׁוּעַ	jeshua	1	H3442	יֵשׁוּעַ	jeshua	direct	yes
+H3538	כְּדַב	lying	1	H3576	כָּזַב	lie	root	no
+H3542	כָּה	hitherto	1	H3541	כֹּה	yonder	direct	yes
+H3551	כַּו	windows	1	H3854	לַהַג	study	root	no
+H3604	כִּכֵּר	talents	1	H3603	כִּכָּר	talents	direct	yes
+H3635	כְּלַל	finished	1	H3634	כָּלַל	perfected	direct	yes
+H3735	כָּרָא	grieved	1	H3738	כָּרָה	digged	direct	yes
+H3737	כַּרְבְּלָא	hats	1	H3736	כַּרְבֵּל	clothed	root	no
+H3744	כָּרוֹז	herald	1				none	no
+H3745	כְּרַז	proclamation	1				none	no
+H3821	לֵב	heart	1	H3820	לֵב	heart	direct	yes
+H3900	לְחֶם	feast	1	H3899	לֶחֶם	bread	direct	yes
+H3977	מֹאזֵן	balances	1	H3976	מֹאזֵן	balances	direct	yes
+H4040	מְגִלָּה	roll	1	H4039	מְגִלָּה	roll	direct	yes
+H4049	מְגַר	destroy	1	H4048	מָגַר	cast	direct	yes
+H4056	מַדְבַּח	altar	1				none	no
+H4077	מָדַי	median	1	H4075	מָדַי	mede	direct	yes
+H4101	מָה	whatsoever	1	H4100	מָה	whereby	direct	yes
+H4193	מוֹת	death	1	H4194	מָוֶת	death	direct	yes
+H4255	מַחְלְקָה	courses	1	H4256	מַחֲלֹקֶת	course	direct	yes
+H4333	מִישָׁאֵל	mishael	1	H4332	מִישָׁאֵל	mishael	direct	yes
+H4415	מְלַח	maintenance	1	H4414	מָלַח	tempered	direct	yes
+H4431	מְלַךְ	counsel	1	H4427	מָלַךְ	reigned	root	no
+H4510	מִנְיָן	number	1				none	no
+H4567	מַעְבָד	works	1	H4566	מַעְבָּד	works	direct	yes
+H4577	מְעָה	belly	1	H4578	מֵעֶה	bowels	direct	yes
+H4606	מֵעָל	down	1				none	no
+H4776	מְרַד	rebellion	1	H4775	מָרַד	rebelled	root	no
+H4804	מְרַט	plucked	1	H4803	מָרַט	furbished	direct	yes
+H4873	מֹשֶׁה	moses	1	H4872	מֹשֶׁה	moses	direct	yes
+H4907	מִשְׁכַּן	habitation	1	H4908	מִשְׁכָּן	tabernacle	direct	yes
+H4961	מִשְׁתֶּה	banquet	1	H4960	מִשְׁתֶּה	feast	direct	yes
+H5013	נְבָא	prophesied	1	H5012	נָבָא	prophesy	direct	yes
+H5017	נְבוּאָה	prophesying	1	H5016	נְבוּאָה	prophecy	direct	yes
+H5043	נֶבְרְשָׁא	candlestick	1				none	no
+H5047	נְגַד	issued	1	H5046	נָגַד	told	direct	yes
+H5053	נֹגַהּ	morning	1	H5051	נֹגַהּ	brightness	direct	yes
+H5075	נְדַד	went	1	H5074	נָדַד	fled	direct	yes
+H5085	נִדְנֶה	body	1	H5084	נָדָן	sheath	direct	yes
+H5111	נוּד	away	1	H5116	נָוֶה	habitation	direct	yes
+H5202	נְטַר	kept	1	H5201	נָטַר	keep	direct	yes
+H5245	נְמַר	leopard	1	H5246	נָמֵר	leopard	direct	yes
+H5256	נְסַח	down	1	H5255	נָסַח	plucked	direct	yes
+H5260	נְסַךְ	offer	1	H5258	נָסַךְ	poured	direct	yes
+H5261	נְסַךְ	offerings	1	H5262	נֶסֶךְ	offerings	direct	yes
+H5267	נְסַק	take	1	H5266	נָסַק		direct	yes
+H5326	נִצְבָּה	strength	1	H5324	נָצַב	stood	root	no
+H5330	נְצַח	preferred	1	H5329	נָצַח	forward	direct	yes
+H5343	נְקֵא	pure	1	H5352	נָקָה	unpunished	root	no
+H5368	נְקַשׁ	smote	1	H5367	נָקַשׁ	snared	direct	yes
+H5389	נָשִׁין	wives	1				none	no
+H5396	נִשְׁמָא	breath	1	H5397	נְשָׁמָה	breath	direct	yes
+H5412	נְתִין	nethinims	1	H5411	נָתִין	nethinims	direct	yes
+H5426	נְתַר	off	1	H5425	נָתַר	leap	direct	yes
+H5446	סְבַל	laid	1	H5445	סָבַל	carry	direct	yes
+H5452	סְבַר	think	1				none	no
+H5463	סְגַר	shut	1	H5462	סָגַר	shut	direct	yes
+H5559	סְלִק	came	1				none	no
+H5583	סְעַד	helping	1	H5582	סָעַד	comfort	direct	yes
+H5758	עִוְיָא	iniquities	1	H5753	עָוָה	iniquity	root	no
+H5784	עוּר	chaff	1				none	no
+H5796	עֵז	goats	1	H5795	עֵז	goats	direct	yes
+H5839	עֲזַרְיָה	azariah	1	H5838	עֲזַרְיָה	azariah	direct	yes
+H5843	עֵטָא	counsel	1				none	no
+H5928	עֲלָה	offerings	1	H5930	עֹלָה	offering	direct	yes
+H5962	עַלְמִי	elamites	1	H5867	עֵילָם	elam	root	no
+H5967	עֲלַע	ribs	1	H6763	צֵלָע	side	direct	yes
+H5994	עֲמִיק	deep	1	H6012	עָמֵק	strange	direct	yes
+H6015	עֲמַר	wool	1	H6785	צֶמֶר	wool	direct	yes
+H6033	עֲנָה	poor	1	H6031	עָנָה	afflict	direct	yes
+H6050	עֲנַן	clouds	1	H6051	עָנָן	cloud	direct	yes
+H6065	עֲנַשׁ	confiscation	1	H6066	עֹנֶשׁ	tribute	direct	yes
+H6088	עֲצַב	lamentable	1	H6087	עָצַב	grieved	direct	yes
+H6132	עֲקַר	roots	1	H6131	עָקַר	houghed	direct	yes
+H6146	עָר	enemies	1	H6145	עָר	cities	direct	yes
+H6167	עֲרָד	asses	1	H6171	עָרוֹד	ass	direct	yes
+H6173	עַרְוָה	dishonour	1	H6172	עֶרְוָה	nakedness	direct	yes
+H6243	עֶשְׂרִין	twenty	1	H6242	עֶשְׂרִים	twenty	direct	yes
+H6246	עֲשִׁת	thought	1	H6245	עָשַׁת	shine	direct	yes
+H6263	עֲתִיד	ready	1	H6264	עָתִיד	ready	direct	yes
+H6353	פֶּחָר	potters	1				none	no
+H6361	פַּטִּישׁ	hosen	1	H6360	פַּטִּישׁ	hammer	root	no
+H6386	פְּלַג	divided	1	H6385	פָּלַג	divided	direct	yes
+H6387	פְּלַג	dividing	1				none	no
+H6392	פְּלֻגָּה	divisions	1	H6391	פְּלֻגָּה	divisions	direct	yes
+H6402	פׇּלְחָן	service	1				none	no
+H6543	פַּרְסִי	persian	1	H6542	פַּרְסִי	persian	direct	yes
+H6562	פְּרַק	off	1	H6561	פָּרַק	break	direct	yes
+H6568	פְּרַשׁ	plainly	1	H6567	פָּרָשׁ	shewed	direct	yes
+H6640	צְבוּ	purpose	1				none	no
+H6656	צְדָא	true	1	H6658	צָדָה	wait	root	no
+H6665	צִדְקָה	righteousness	1	H6666	צְדָקָה	righteousness	direct	yes
+H7007	קַיִט	summer	1	H7019	קַיִץ	summer	direct	yes
+H7066	קְנָא	buy	1	H7069	קָנָה	buy	direct	yes
+H7108	קְצַף	furious	1	H7107	קָצַף	wroth	direct	yes
+H7109	קְצַף	wrath	1				none	no
+H7113	קְצַץ	off	1	H7112	קָצַץ	off	direct	yes
+H7129	קְרָב	war	1	H7128	קְרָב	battle	direct	yes
+H7266	רְגַז	rage	1				none	no
+H7313	רוּם	extol	1	H7311	רוּם	exalted	direct	yes
+H7352	רַחִיק	far	1	H7350	רָחוֹק	off	direct	yes
+H7359	רְחֵם	mercies	1	H7356	רַחַם	mercies	direct	yes
+H7365	רְחַץ	trusted	1	H7364	רָחַץ	wash	direct	yes
+H7382	רֵיחַ	smell	1	H7381	רֵיחַ	savour	direct	yes
+H7470	רְעוּת	pleasure	1	H7469	רְעוּת	vexation	direct	yes
+H7487	רַעֲנַן	flourishing	1	H7488	רַעֲנָן	green	direct	yes
+H7595	שְׁאֵלָא	demand	1				none	no
+H7598	שְׁאַלְתִּיאֵל	shealtiel	1	H7597	שְׁאַלְתִּיאֵל	shealtiel	direct	yes
+H7625	שְׁבַט	tribes	1	H7626	שֵׁבֶט	tribes	direct	yes
+H7672	שְׁבַשׁ	astonied	1	H7660	שָׁבַץ	set	direct	yes
+H7712	שְׁדַר	laboured	1				none	no
+H7801	שׁוּשַׁנְכִי	susanchites	1				none	no
+H7859	שְׁטַר	side	1				none	no
+H7920	שְׂכַל	considered	1	H7919	שָׂכַל	wise	direct	yes
+H7954	שְׁלָה	rest	1	H7951	שָׁלָה	prosper	direct	yes
+H7955	שָׁלָה	amiss	1	H7952	שָׁלָה	deceive	root	no
+H7963	שְׁלֵוָה	tranquillity	1	H7962	שַׁלְוָה	prosperity	direct	yes
+H8046	שְׁמַד	consume	1	H8045	שָׁמַד	destroyed	direct	yes
+H8075	שְׁמַם	astonied	1	H8074	שָׁמֵם	desolate	direct	yes
+H8120	שְׁמַשׁ	ministered	1				none	no
+H8122	שֶׁמֶשׁ	sun	1	H8121	שֶׁמֶשׁ	sun	direct	yes
+H8131	שְׂנֵא	hate	1	H8130	שָׂנֵא	hate	direct	yes
+H8139	שְׁנָה	sleep	1	H8142	שֵׁנָה	sleep	direct	yes
+H8200	שְׁפַט	magistrates	1	H8199	שָׁפַט	judge	direct	yes
+H8215	שְׁפַל	basest	1				none	no
+H8238	שְׁפַרְפַר	early	1				none	no
+H8243	שָׁק	legs	1	H7785	שׁוֹק	shoulder	direct	yes
+H8332	שְׁרֹשׁוּ	banishment	1	H8327	שָׁרַשׁ	root	root	no
+H8406	תְּבַר	broken	1	H7665	שָׁבַר	broken	direct	yes
+H8429	תְּוַהּ	astonied	1	H8539	תָּמַהּ	wonder	direct	yes
+H8517	תְּלַג	snow	1	H7950	שֶׁלֶג	snow	direct	yes
+H8578	תִּנְיָן	second	1	H8147	שְׁנַיִם	two	direct	yes
+H8579	תִּנְיָנוּת	again	1				none	no
+H8627	תְּקַן	established	1	H8626	תָּקַן	straight	direct	yes
+H8632	תְּקֹף	strength	1	H8633	תֹּקֶף	authority	direct	yes
+H8652	תָּרָע	porters	1				none	no

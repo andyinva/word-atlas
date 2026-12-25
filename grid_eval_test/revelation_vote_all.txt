@@ -1,0 +1,44 @@
+Revelation against the Old Testament: the vote of the translations, every chapter
+21 translations in 11 families, each naming its 10 best passages for a verse by its own English
+Families: ACV, ASV, DBT, ERV, KJV, NHE, NHJ, NHM, WEB; DRB, DRC; GEN, GN2; BIS; BSB; COV; CPD; ROT; SLT; WYC; YLT
+Aramaic: 443 Aramaic roots read as their Hebrew counterparts (aramaic_pairs.tsv)
+
+1. Does the vote tell true from chance?
+   Every passage any translation named for any verse, by how many families named it.
+   listed = on the list for that verse; G or H = also within ten places by the Greek or
+   Hebrew route, which never see the English.  If the vote means anything, both shares
+   should climb as the families do.
+
+   families  passages  listed  in 100  G or H  in 100
+          1    17,815      72     0.4     884     5.0
+          2     4,265      32     0.8     500    11.7
+          3     1,926      42     2.2     394    20.5
+          4     1,028      38     3.7     304    29.6
+          5       659      24     3.6     251    38.1
+          6       428      28     6.5     190    44.4
+          7       308      30     9.7     171    55.5
+          8       182      26    14.3     119    65.4
+          9       110      21    19.1      79    71.8
+         10        87      22    25.3      70    80.5
+         11        31       9    29.0      27    87.1
+
+2. How the listed allusions fared
+   Each listed allusion by the most families naming a passage on its verses.
+   G or H = of those, the ones the Greek or Hebrew route also brought within ten places.
+
+   families  listed  G or H  neither
+         11       8       8        0
+         10      14      12        2
+          9      17      17        0
+          8      15      15        0
+          7      17      12        5
+          6      19      12        7
+          5       9       4        5
+          4      19      11        8
+          3      18       8       10
+          2      13       6        7
+          1      24       6       18
+          0      58       3       55
+
+Of 231 listed allusions: 114 are within ten places by the Greek or Hebrew route.
+149 are named by two families or more (44 of them found by neither route); 90 by 6 families or more, half of the 11 (14 of them found by neither route).

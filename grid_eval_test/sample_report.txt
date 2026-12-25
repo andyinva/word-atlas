@@ -1,0 +1,95 @@
+Grid built 2026-11-13 13:18:19 from strongs_export.tsv.gz
+Chapters closest to Joel 2 (other books only), ranked by score
+
+    chapter               score  adjusted  strongest shared roots
+  1 Zechariah 8           0.177     0.098  'fast' H6685, 'strong' H6099, 'jealous' H7065, 'zion' H6726, 'works' H6381, 'elders' H2205
+  2 Isaiah 4              0.170     0.119  'chamber' H2646, 'zion' H6726, 'escaped' H6413, 'brightness' H5051, 'flame' H3852, 'smoke' H6227
+  3 Psalms 105            0.158     0.078  'cankerworm' H3218, 'wonders' H4159, 'dry' H6723, 'locusts' H697, 'flame' H3852, 'works' H6381
+  4 Jeremiah 51           0.156     0.067  'cankerworm' H3218, 'run' H7323, 'desolate' H8077, 'zion' H6726, 'wall' H2346, 'trumpet' H7782
+  5 Micah 4               0.153     0.088  'strong' H6099, 'zion' H6726, 'together' H6908, 'threshingfloor' H1637, 'gathered' H622, 'tree' H8384
+  6 Jeremiah 31           0.151     0.068  'weeping' H1065, 'oil' H3323, 'moon' H3394, 'comfort' H5162, 'zion' H6726, 'wine' H8492
+  7 Deuteronomy 13        0.150     0.072  'dreamed' H2492, 'dream' H2472, 'wonders' H4159, 'driven' H5080, 'spare' H2347, 'pity' H2550
+  8 Isaiah 60             0.148     0.078  'brightness' H5051, 'strong' H6099, 'moon' H3394, 'suck' H3243, 'wall' H2346, 'darkness' H6205
+  9 Jeremiah 6            0.147     0.070  'trumpet' H7782, 'blow' H8628, 'zion' H6726, 'wailing' H4553, 'out' H8210, 'desolate' H8077
+ 10 Jeremiah 50           0.145     0.058  'run' H7323, 'escaped' H6413, 'zion' H6726, 'tremble' H7264, 'array' H6186, 'satisfied' H7646
+ 11 Jeremiah 23           0.145     0.067  'dream' H2472, 'dreamed' H2492, 'prophesy' H5012, 'driven' H5080, 'darkness' H653, 'corn' H1250
+ 12 Psalms 97             0.143     0.081  'rejoice' H1523, 'fire' H3857, 'darkness' H6205, 'rejoice' H8055, 'zion' H6726, 'ashamed' H954
+ 13 Psalms 78             0.142     0.050  'caterpiller' H2625, 'generations' H1755, 'merciful' H7349, 'men' H970, 'works' H6381, 'dry' H6723
+ 14 Lamentations 2        0.140     0.064  'zion' H6726, 'children' H5768, 'wall' H2346, 'out' H8210, 'pity' H2550, 'pastures' H4999
+ 15 Deuteronomy 11        0.138     0.059  'strong' H6099, 'oil' H3323, 'rain' H4456, 'wine' H8492, 'blessing' H1293, 'garden' H1588
+ 16 Exodus 10             0.138     0.061  'locusts' H697, 'darkness' H2822, 'escaped' H6413, 'darkness' H653, 'blow' H8628, 'left' H7604
+ 17 Jeremiah 4            0.137     0.059  'trumpet' H7782, 'zion' H6726, 'desolate' H8077, 'blow' H8628, 'black' H6937, 'shake' H7493
+ 18 Ezekiel 36            0.135     0.057  'reproach' H2781, 'eden' H5731, 'prophesy' H5012, 'out' H8210, 'desolate' H8077, 'sanctify' H6942
+ 19 Isaiah 66             0.135     0.062  'comfort' H5162, 'suck' H3243, 'flame' H3851, 'pain' H2342, 'rejoice' H1523, 'breasts' H7699
+ 20 Isaiah 13             0.131     0.069  'moon' H3394, 'dance' H7540, 'flame' H3851, 'tremble' H7264, 'children' H5768, 'generations' H1755
+ 21 Psalms 86             0.127     0.058  'gracious' H2587, 'merciful' H7349, 'slow' H750, 'comfort' H5162, 'ashamed' H954, 'heart' H3824
+ 22 Jeremiah 8            0.126     0.055  'moon' H3394, 'tree' H8384, 'ashamed' H954, 'off' H1214, 'black' H6937, 'gathered' H622
+ 23 Nahum 3               0.125     0.071  'cankerworm' H3218, 'locusts' H697, 'dance' H7540, 'flame' H3851, 'blow' H8628, 'children' H5768
+ 24 Joshua 6              0.125     0.056  'trumpet' H7782, 'blow' H8628, 'shout' H7321, 'wall' H2346, 'camp' H4264, 'morning' H7837
+ 25 Jeremiah 9            0.125     0.049  'pastures' H4999, 'assembly' H6116, 'desolate' H8077, 'windows' H2474, 'children' H5768, 'wilderness' H4057
+
+Lookup took 4 milliseconds.
+
+Grid built 2026-11-13 13:18:19 from strongs_export.tsv.gz
+Chapters closest to 2 Kings 19 (other books only), ranked by score
+
+    chapter               score  adjusted  strongest shared roots
+  1 Isaiah 37             0.973     0.904  'hezekiah' H2396, 'sennacherib' H5576, 'isaiah' H3470, 'rabshakeh' H7262, 'assyria' H804, 'blasphemed' H1442
+  2 Isaiah 36             0.336     0.280  'hezekiah' H2396, 'rabshakeh' H7262, 'assyria' H804, 'sennacherib' H5576, 'shebna' H7644, 'eliakim' H471
+  3 2 Chronicles 32       0.273     0.197  'sennacherib' H5576, 'assyria' H804, 'isaiah' H3470, 'amoz' H531, 'hezekiah' H2396, 'reproached' H2778
+  4 Isaiah 39             0.210     0.166  'hezekiah' H2396, 'isaiah' H3470, 'off' H7350, 'king' H4428, 'book' H5612, 'prophet' H5030
+  5 Isaiah 38             0.207     0.148  'hezekiah' H2396, 'isaiah' H3470, 'amoz' H531, 'assyria' H804, 'defend' H1598, 'high' H4791
+  6 Isaiah 20             0.160     0.124  'isaiah' H3470, 'assyria' H804, 'amoz' H531, 'ethiopia' H3568, 'sackcloth' H8242, 'dismayed' H2865
+  7 Jeremiah 50           0.130     0.047  'assyria' H804, 'waste' H2717, 'escaped' H6413, 'dismayed' H2865, 'destroyed' H2763, 'tremble' H7264
+  8 Isaiah 19             0.129     0.072  'assyria' H804, 'river' H2975, 'waste' H2717, 'places' H4693, 'deceive' H5377, 'kingdom' H4467
+  9 Jeremiah 26           0.128     0.058  'hezekiah' H2396, 'waste' H2717, 'ears' H241, 'prophet' H5030, 'forest' H3293, 'zion' H6726
+ 10 Jeremiah 51           0.127     0.042  'ararat' H780, 'rumour' H8052, 'waves' H1530, 'waste' H2717, 'zion' H6726, 'kingdom' H4467
+ 11 Isaiah 10             0.121     0.055  'assyria' H804, 'arpad' H774, 'inn' H4411, 'escaped' H6413, 'forest' H3293, 'zion' H6726
+ 12 Psalms 102            0.119     0.055  'reproached' H2778, 'grass' H6212, 'prayer' H8605, 'zion' H6726, 'high' H4791, 'roof' H1406
+ 13 Amos 9                0.117     0.053  'river' H2975, 'moved' H5128, 'plant' H5193, 'carmel' H3760, 'remnant' H7611, 'prevented' H6923
+ 14 2 Samuel 7            0.114     0.032  'kingdom' H4467, 'tremble' H7264, 'cedar' H730, 'pray' H6419, 'ears' H241, 'lord' H136
+ 15 Jeremiah 6            0.113     0.039  'digged' H6979, 'mount' H5550, 'sackcloth' H8242, 'zion' H6726, 'remnant' H7611, 'sides' H3411
+ 16 1 Kings 8             0.112     0.015  'pray' H6419, 'cherubims' H3742, 'prayer' H8605, 'blasting' H7711, 'spread' H6566, 'hamath' H2574
+ 17 Isaiah 14             0.111     0.043  'tremble' H7264, 'assyria' H804, 'sides' H3411, 'root' H8328, 'carcases' H6297, 'trees' H1265
+ 18 2 Chronicles 30       0.110     0.030  'hezekiah' H2396, 'assyria' H804, 'escaped' H6413, 'scorn' H3932, 'pray' H6419, 'jerusalem' H3389
+ 19 Isaiah 31             0.110     0.054  'defend' H1598, 'assyria' H804, 'dismayed' H2865, 'zion' H6726, 'chariots' H7393, 'sword' H2719
+ 20 Obadiah 1             0.109     0.048  'deceive' H5377, 'escaped' H6413, 'high' H4791, 'zion' H6726, 'rumour' H8052, 'trouble' H6869
+ 21 Joshua 10             0.109     0.047  'lachish' H3923, 'libnah' H3841, 'destroyed' H2763, 'fight' H3898, 'left' H7604, 'camp' H4264
+ 22 Isaiah 22             0.107     0.050  'digged' H6979, 'shebna' H7644, 'eliakim' H471, 'chariots' H7393, 'sackcloth' H8242, 'high' H4791
+ 23 Micah 5               0.106     0.048  'assyria' H804, 'remnant' H7611, 'grass' H6212, 'deliver' H5337, 'forest' H3293, 'off' H3772
+ 24 2 Samuel 11           0.106     0.037  'angel' H4397, 'roof' H1406, 'lord' H113, 'teach' H3384, 'fight' H3898, 'chariots' H7393
+ 25 Jeremiah 2            0.106     0.029  'assyria' H804, 'waste' H2717, 'save' H3467, 'saith' H5002, 'virgin' H1330, 'fruit' H6529
+
+Lookup took 4 milliseconds.
+
+Grid built 2026-11-13 13:18:19 from strongs_export.tsv.gz
+Chapters closest to Ezekiel 27 (other books only), ranked by adjusted
+
+    chapter               score  adjusted  strongest shared roots
+  1 Isaiah 23             0.183     0.157  'tyrus' H6865, 'merchants' H5503, 'tarshish' H8659, 'isles' H339, 'ships' H591, 'chittim' H3794
+  2 Genesis 10            0.132     0.123  'javan' H3120, 'raamah' H7484, 'sheba' H7614, 'dedan' H1719, 'isles' H339, 'elishah' H473
+  3 1 Kings 10            0.161     0.118  'merchants' H7402, 'sheba' H7614, 'merchants' H5503, 'tarshish' H8659, 'spices' H1314, 'precious' H3368
+  4 Jonah 1               0.137     0.114  'pilots' H2259, 'mariners' H4419, 'ships' H591, 'tarshish' H8659, 'sea' H3220, 'broken' H7665
+  5 2 Chronicles 9        0.152     0.108  'sheba' H7614, 'ships' H591, 'merchants' H5503, 'tarshish' H8659, 'spices' H1314, 'arabia' H6152
+  6 2 Chronicles 2        0.134     0.095  'tyrus' H6865, 'blue' H8504, 'wise' H2450, 'purple' H713, 'linen' H948, 'iron' H1270
+  7 1 Chronicles 1        0.090     0.084  'sheba' H7614, 'dedan' H1719, 'javan' H3120, 'raamah' H7484, 'meshech' H4902, 'elishah' H473
+  8 Psalms 72             0.110     0.075  'sheba' H7614, 'gifts' H814, 'isles' H339, 'tarshish' H8659, 'sea' H3220, 'shake' H7493
+  9 Zechariah 9           0.111     0.071  'tyrus' H6865, 'javan' H3120, 'beauty' H3308, 'sea' H3220, 'teeth' H8127, 'zidon' H6721
+ 10 Psalms 45             0.102     0.071  'work' H7553, 'beauty' H3308, 'tyrus' H6865, 'glory' H1926, 'teeth' H8127, 'precious' H3368
+ 11 Proverbs 31           0.104     0.071  'merchants' H5503, 'beauty' H3308, 'ships' H591, 'purple' H713, 'bitter' H4751, 'wool' H6785
+ 12 Esther 1              0.093     0.070  'blue' H8504, 'persia' H6539, 'beauty' H3308, 'linen' H8336, 'purple' H713, 'tarshish' H8659
+ 13 Exodus 35             0.096     0.067  'blue' H8504, 'purple' H713, 'linen' H8336, 'spices' H1314, 'boards' H7175, 'wise' H2450
+ 14 Isaiah 2              0.098     0.066  'ships' H591, 'glory' H1926, 'tarshish' H8659, 'oaks' H437, 'wholly' H3632, 'tower' H4026
+ 15 Isaiah 60             0.110     0.066  'isles' H339, 'sheba' H7614, 'ships' H591, 'tarshish' H8659, 'iron' H1270, 'kedar' H6938
+ 16 Jeremiah 47           0.076     0.060  'tyrus' H6865, 'isles' H339, 'baldness' H7144, 'zidon' H6721, 'sea' H3220, 'cried' H2199
+ 17 Exodus 39             0.080     0.059  'blue' H8504, 'purple' H713, 'linen' H8336, 'emerald' H5306, 'boards' H7175, 'wholly' H3632
+ 18 Exodus 36             0.080     0.056  'boards' H7175, 'blue' H8504, 'purple' H713, 'linen' H8336, 'wise' H2450, 'sea' H3220
+ 19 Song of Solomon 3     0.085     0.055  'merchants' H7402, 'purple' H713, 'lebanon' H3844, 'about' H5439, 'war' H4421, 'midst' H8432
+ 20 2 Kings 12            0.089     0.054  'breaches' H919, 'syria' H758, 'strong' H2388, 'silver' H3701, 'gold' H2091, 'stones' H68
+ 21 Esther 10             0.065     0.053  'isles' H339, 'persia' H6539, 'multitude' H7230, 'sea' H3220, 'work' H4639, 'king' H4428
+ 22 Exodus 28             0.075     0.053  'blue' H8504, 'purple' H713, 'linen' H8336, 'emerald' H5306, 'work' H4639, 'wholly' H3632
+ 23 Song of Solomon 4     0.064     0.052  'spices' H1314, 'shenir' H8149, 'hanged' H8518, 'shields' H7982, 'lebanon' H3844, 'teeth' H8127
+ 24 Amos 8                0.079     0.050  'fro' H7751, 'lamentation' H7015, 'bitter' H4751, 'baldness' H7144, 'sea' H3220, 'god' H3069
+ 25 Exodus 26             0.068     0.048  'boards' H7175, 'blue' H8504, 'purple' H713, 'linen' H8336, 'sea' H3220, 'brass' H5178
+
+Lookup took 4 milliseconds.

@@ -1,0 +1,669 @@
+Revelation 5: the listed allusions that neither route brought within 10 places (8)
+For each route: the best window on the listed verses, what it shares with the verse,
+and its place as the rule stands (two uncommon roots) and if one were enough.
+u = an uncommon root (in no more than 1 window in 20).  The places look down 200.
+
+==============================================================================
+Rev 5:1   listed against   Ezek 2:9-10
+
+  The Greek route
+    Rev 5:1 with Ezek 2:9-3:1 (Ezekiel 2:9-3:1)
+      u 'book' βιβλίον G975
+      u 'written' γράφω G1125
+    Shared: 2 roots, 2 of them uncommon.
+    As the rule stands: place 111.
+    If one uncommon root were enough: place 145.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'right' δεξιός G1188
+        'sitting' κάθημαι G2521
+        'throne' θρόνος G2362
+        'within' ἔσωθεν G2081
+        'sealed' κατασφραγίζω G2696
+        'seal' σφραγίς G4973
+        'seven' ἑπτά G2033
+    Not shared, uncommon roots of the Old Testament passage:
+        ἐκτείνω G1614   κεφαλίς G2777   ἐνώπιος G1799   ἐμοῦ G1700
+        ὄπισθεν G3693   ἔμπροσθεν G1715   θρῆνος G2355   μέλος G3196
+        οὐαί G3759   κατεσθίω G2719
+
+  The Hebrew route
+    Rev 5:1 with Ezk 2:9-3:1 (Ezekiel 2:9-3:1)
+      u 'book' βιβλίον G975  read as סֵ֫פֶר H5612
+      u 'written' γράφω G1125  read as כָּתַב H3789
+        'i saw' εἴδω G1492  read as רָאָה H7200   turned down to 0.78
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 63.
+    If one uncommon root were enough: place 81.
+    Not shared, in the verse of Revelation:
+        'right' δεξιός G1188  read as יָמִין H3225, יְמָנִי H3233
+        'sitting' κάθημαι G2521  read as יָשַׁב H3427
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'within' ἔσωθεν G2081  read as פְּנִ֫ימָה H6441, פְּנִימִי H6442
+        'sealed' κατασφραγίζω G2696  no Hebrew equivalent
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+    Not shared, uncommon roots of the Old Testament passage:
+        מְגִלָּה H4039   פָּרַשׂ H6566   אָחוֹר H268   קִינָה H7015
+        הֶ֫גֶה H1899   הִי H1958   מָצָא H4672
+
+==============================================================================
+Rev 5:1   listed against   Isa 29:11
+
+  The Greek route
+    Rev 5:1 with Isa 29:10-12 (Isaiah 29:10-12)
+      u 'book' βιβλίον G975
+    Shared: 1 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'right' δεξιός G1188
+        'sitting' κάθημαι G2521
+        'throne' θρόνος G2362
+        'written' γράφω G1125
+        'within' ἔσωθεν G2081
+        'sealed' κατασφραγίζω G2696
+        'seal' σφραγίς G4973
+        'seven' ἑπτά G2033
+    Not shared, uncommon roots of the Old Testament passage:
+        ποτίζω G4222   ὑμᾶς G5209   πνεῦμα G4151   κατάνυξις G2659
+        καμμύω G2576   προφήτης G4396   κρυπτός G2927   ὑμῖν G5213
+        ῥῆμα G4487   σφραγίζω G4972   ἐπίσταμαι G1987   γράμμα G1121
+        ἀναγινώσκω G314   ἐρέω G2046   δύναμαι G1410
+
+  The Hebrew route
+    Rev 5:1 with Isa 29:11-13 (Isaiah 29:11-13)
+      u 'book' βιβλίον G975  read as סֵ֫פֶר H5612
+        'i saw' εἴδω G1492  read as יָדַע H3045   turned down to 0.78
+    Shared: 2 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'right' δεξιός G1188  read as יָמִין H3225, יְמָנִי H3233
+        'sitting' κάθημαι G2521  read as יָשַׁב H3427
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'written' γράφω G1125  read as כָּתַב H3789
+        'within' ἔσωθεν G2081  read as פְּנִ֫ימָה H6441, פְּנִימִי H6442
+        'sealed' κατασφραγίζω G2696  no Hebrew equivalent
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+    Not shared, uncommon roots of the Old Testament passage:
+        חָזוּת H2380   חָתַם H2856   יָכֹל H3201   אֲדֹנָי H136
+        נָגַשׁ H5066   שָׂפָה H8193   כָּבֵד H3513   רָחַק H7368
+        יִרְאָה H3374   מִצְוָה H4687   לָמַד H3925
+
+==============================================================================
+Rev 5:1   listed against   Dan 12:4
+
+  The Greek route
+    Rev 5:1 with DanTh 12:4-6 (Daniel 12:4-6)
+      u 'book' βιβλίον G975
+    Shared: 1 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'right' δεξιός G1188
+        'sitting' κάθημαι G2521
+        'throne' θρόνος G2362
+        'written' γράφω G1125
+        'within' ἔσωθεν G2081
+        'sealed' κατασφραγίζω G2696
+        'seal' σφραγίς G4973
+        'seven' ἑπτά G2033
+    Not shared, uncommon roots of the Old Testament passage:
+        Δανιήλ G1158   σφραγίζω G4972   καιρός G2540   συντέλεια G4930
+        διδάσκω G1321   πληθύνω G4129   γνῶσις G1108   ἕτερος G2087
+        ἐντεῦθεν G1782   χεῖλος G5491   ποταμός G4215   ἐνδύω G1746
+        ἐπάνω G1883   πότε G4219   πέρας G4009   ἐρέω G2046
+
+  The Hebrew route
+    Rev 5:1 with Dan 12:4-6 (Daniel 12:4-6)
+      u 'book' βιβλίον G975  read as סֵ֫פֶר H5612
+        'i saw' εἴδω G1492  read as רָאָה H7200   turned down to 0.78
+    Shared: 2 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'right' δεξιός G1188  read as יָמִין H3225, יְמָנִי H3233
+        'sitting' κάθημαι G2521  read as יָשַׁב H3427
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'written' γράφω G1125  read as כָּתַב H3789
+        'within' ἔσωθεν G2081  read as פְּנִ֫ימָה H6441, פְּנִימִי H6442
+        'sealed' κατασφραγίζω G2696  no Hebrew equivalent
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+    Not shared, uncommon roots of the Old Testament passage:
+        דָּנִיֵּאל, דָּנִאֵל H1840   סָתַם H5640   חָתַם H2856   עֵת H6256
+        קֵץ H7093   שׁוּט H7751   רָבָה H7235   דַּ֫עַת H1847
+        אַחֵר H312   הֵ֫נָּה H2008   שָׂפָה H8193   יְאֹר H2975
+        לָבֵשׁ H3847   בַּד H906   מַ֫עַל H4605   פֶּ֫לֶא H6382
+
+==============================================================================
+Rev 5:5   listed against   Gen 49:9-10
+
+  The Greek route
+    Rev 5:5 with Gen 49:8-10 (Genesis 49:8-10)
+      u 'as a lion,' λέων G3023
+    Shared: 1 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'one' εἷς G1520  not a word of the Septuagint
+        'elders' πρεσβύτερος G4245
+        'saying:' λέγω G3004
+        'weeping' κλαίω G2799
+        'behold' ἰδού G2400  not a word of the Septuagint
+        'overcoming' νικάω G3528
+        'is' εἰμί G1510  not a word of the Septuagint
+        '[the] tribe' φυλή G5443
+        'of judah,' Ἰούδας G2455
+        'root' ῥίζα G4491
+        'of david,' Δαβίδ G1138
+        'opened' ἀνοίγω G455
+        'book' βιβλίον G975
+        'having released' λύω G3089
+        'seven' ἑπτά G2033
+        'seal' σφραγίς G4973
+    Not shared, uncommon roots of the Old Testament passage:
+        αἰνέω G134   νῶτος G3577   ἐχθρός G2190   προσκυνέω G4352
+        βλαστός G986   ἀναπίπτω G377   κοιμάω G2837   ἐγείρω G1453
+        ἐκλείπω G1587   ἡγέομαι G2233   μηρός G3382   ἀπόκειμαι G606
+        προσδοκία G4329
+
+  The Hebrew route
+    Rev 5:5 with Gen 49:8-10 (Genesis 49:8-10)
+      u 'as a lion,' λέων G3023  read as אַרְיֵה H738
+      u '[the] tribe' φυλή G5443  read as שֵׁ֫בֶט H7626
+        'of judah,' Ἰούδας G2455  read as יְהוּדָה H3063
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 121.
+    If one uncommon root were enough: place 130.
+    Not shared, in the verse of Revelation:
+        'one' εἷς G1520  no Hebrew equivalent
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'saying:' λέγω G3004  read as אָמַר H559, נְאֻם H5002
+        'weeping' κλαίω G2799  read as בָּכָה H1058
+        'behold' ἰδού G2400  no Hebrew equivalent
+        'overcoming' νικάω G3528  no Hebrew equivalent
+        'is' εἰμί G1510  no Hebrew equivalent
+        'root' ῥίζα G4491  read as שֹׁ֫רֶשׁ H8328
+        'of david,' Δαβίδ G1138  read as דָּוִד H1732
+        'opened' ἀνοίγω G455  read as פָּתַח H6605
+        'book' βιβλίον G975  read as סֵ֫פֶר H5612
+        'having released' λύω G3089  read as פָּתַח H6605, נָתַר H5425
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+    Not shared, uncommon roots of the Old Testament passage:
+        יָדָה H3034   עֹ֫רֶף H6203   אֹיֵב H341   שָׁחָה H7812
+        גּוּר H1482   טֶ֫רֶף H2964   כָּרַע H3766   רָבַץ H7257
+        לָבִיא H3833   סוּר H5493   חָקַק H2710   בַּ֫יִן H996
+        רֶ֫גֶל H7272   שִׁילֹה H7886   יִקְּהָה H3349
+
+==============================================================================
+Rev 5:5   listed against   Isa 11:1, 10
+
+  The Greek route
+    Rev 5:5 with Isa 10:33-11:1 (Isaiah 10:33-11:1)
+      u 'root' ῥίζα G4491
+    Shared: 1 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'one' εἷς G1520  not a word of the Septuagint
+        'elders' πρεσβύτερος G4245
+        'saying:' λέγω G3004
+        'weeping' κλαίω G2799
+        'behold' ἰδού G2400  not a word of the Septuagint
+        'overcoming' νικάω G3528
+        'as a lion,' λέων G3023
+        'is' εἰμί G1510  not a word of the Septuagint
+        '[the] tribe' φυλή G5443
+        'of judah,' Ἰούδας G2455
+        'of david,' Δαβίδ G1138
+        'opened' ἀνοίγω G455
+        'book' βιβλίον G975
+        'having released' λύω G3089
+        'seven' ἑπτά G2033
+        'seal' σφραγίς G4973
+    Not shared, uncommon roots of the Old Testament passage:
+        δεσπότης G1203   σαβαώθ G4519   ἔνδοξος G1741   ἰσχύς G2479
+        ὑψηλός G5308   ὕβρις G5196   συντρίβω G4937   ταπεινόω G5013
+        πίπτω G4098   μάχαιρα G3162   Λίβανος G3030   σύν G4862
+        ῥάβδος G4464   Ἰεσσαί G2421   ἄνθος G438
+
+  The Hebrew route
+    Rev 5:5 with Isa 11:10-12 (Isaiah 11:10-12)
+      u 'root' ῥίζα G4491  read as שֹׁ֫רֶשׁ H8328
+        'of judah,' Ἰούδας G2455  read as יְהוּדָה H3063
+    Shared: 2 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'one' εἷς G1520  no Hebrew equivalent
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'saying:' λέγω G3004  read as אָמַר H559, נְאֻם H5002
+        'weeping' κλαίω G2799  read as בָּכָה H1058
+        'behold' ἰδού G2400  no Hebrew equivalent
+        'overcoming' νικάω G3528  no Hebrew equivalent
+        'as a lion,' λέων G3023  read as אַרְיֵה H738, כְּפִיר H3715
+        'is' εἰμί G1510  no Hebrew equivalent
+        '[the] tribe' φυλή G5443  read as מַטֶּה H4294, שֵׁ֫בֶט H7626
+        'of david,' Δαβίδ G1138  read as דָּוִד H1732
+        'opened' ἀνοίγω G455  read as פָּתַח H6605
+        'book' βιβλίον G975  read as סֵ֫פֶר H5612
+        'having released' λύω G3089  read as פָּתַח H6605, נָתַר H5425
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+    Not shared, uncommon roots of the Old Testament passage:
+        יִשַׁי H3448   נֵס H5251   דָּרַשׁ H1875   מְנוּחָה H4496
+        כָּבוֹד H3519   יָסַף H3254   אֲדֹנָי H136   שֵׁנִי H8145
+        קָנָה H7069   שְׁאָר H7605   שָׁאַר H7604   אַשּׁוּר H804
+        פַּתְרוֹס H6624   כּוּשׁ H3568   עֵילָם H5867   שִׁנְעָר H8152
+
+==============================================================================
+Rev 5:6   listed against   Isa 53:7
+
+  The Greek route
+    Rev 5:6 with Isa 53:6-8 (Isaiah 53:6-8)
+        'earth' γῆ G1093   turned down to 0.71
+        'all' πᾶς G3956   turned down to 0.84
+    Shared: 2 roots, 0 of them uncommon.
+    As the rule stands: shut out, it has 0 uncommon and needs 2.
+    If one uncommon root were enough: shut out, it has 0 uncommon and needs 1.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'behold' ἰδού G2400  not a word of the Septuagint
+        '[the] midst' μέσος G3319
+        'throne' θρόνος G2362
+        'four' τέσσαρες G5064
+        'living creatures' ζῷον G2226
+        'elders' πρεσβύτερος G4245
+        'lamb' ἀρνίον G721
+        'standing' ἵστημι G2476
+        'slain' σφάζω G4969
+        'having' ἔχω G2192
+        'horns' κέρας G2768
+        'seven' ἑπτά G2033
+        'eyes' ὀφθαλμός G3788
+        'is' εἰμί G1510  not a word of the Septuagint
+        'spirit' πνεῦμα G4151
+        'god' θεός G2316
+        'having sent' ἀποστέλλω G649
+    Not shared, uncommon roots of the Old Testament passage:
+        πρόβατον G4263   πλανάω G4105   παραδίδωμι G3860   ἁμαρτία G266
+        κακόω G2559   ἀνοίγω G455   στόμα G4750   σφαγή G4967
+        ἄγω G71   ἀμνός G286   ἐναντίον G1726   κείρω G2751
+        ἄφωνος G880   ταπείνωσις G5014   κρίσις G2920   αἴρω G142
+
+  The Hebrew route
+    Rev 5:6 with Isa 53:6-8 (Isaiah 53:6-8)
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'earth' γῆ G1093  read as אֶ֫רֶץ H776   turned down to 0.71
+        'all' πᾶς G3956  read as כֹּל H3605   turned down to 0.84
+    Shared: 3 roots, 0 of them uncommon.
+    As the rule stands: shut out, it has 0 uncommon and needs 2.
+    If one uncommon root were enough: shut out, it has 0 uncommon and needs 1.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492  read as רָאָה H7200, יָדַע H3045
+        'behold' ἰδού G2400  no Hebrew equivalent
+        '[the] midst' μέσος G3319  read as תָּ֫וֶךְ H8432, קֶ֫רֶב H7130
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'four' τέσσαρες G5064  read as אַרְבַּע H702
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'lamb' ἀρνίον G721  no Hebrew equivalent
+        'standing' ἵστημι G2476  read as עָמַד H5975, קוּם H6965
+        'slain' σφάζω G4969  read as שָׁחַט H7819
+        'having' ἔχω G2192  read as אֵ֫צֶל H681, אַ֫יִן H369
+        'horns' κέρας G2768  read as קֶ֫רֶן H7161
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+        'eyes' ὀφθαλμός G3788  read as עַ֫יִן H5869
+        'is' εἰμί G1510  no Hebrew equivalent
+        'spirit' πνεῦμα G4151  read as רוּחַ H7307
+        'god' θεός G2316  read as אֱלֹהִים H430
+        'having sent' ἀποστέλλω G649  read as שָׁלַח H7971
+    Not shared, uncommon roots of the Old Testament passage:
+        צֹאן H6629   תָּעָה H8582   פָּנָה H6437   פָּגַע H6293
+        עָוֺן H5771   נָגַשׂ H5065   עָנָה H6031   פָּתַח H6605
+        שֶׂה H7716   טֶ֫בַח H2874   יָבַל H2986   רָחֵל H7353
+        גָּזַז H1494   אָלַם H481   עֹ֫צֶר H6115   מִשְׁפָּט H4941
+
+==============================================================================
+Rev 5:6   listed against   Exod 12:3-6
+
+  The Greek route
+    Rev 5:6 with Exod 12:5-7 (Exodus 12:5-7)
+      u 'slain' σφάζω G4969
+        'all' πᾶς G3956   turned down to 0.84
+    Shared: 2 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'behold' ἰδού G2400  not a word of the Septuagint
+        '[the] midst' μέσος G3319
+        'throne' θρόνος G2362
+        'four' τέσσαρες G5064
+        'living creatures' ζῷον G2226
+        'elders' πρεσβύτερος G4245
+        'lamb' ἀρνίον G721
+        'standing' ἵστημι G2476
+        'having' ἔχω G2192
+        'horns' κέρας G2768
+        'seven' ἑπτά G2033
+        'eyes' ὀφθαλμός G3788
+        'is' εἰμί G1510  not a word of the Septuagint
+        'spirit' πνεῦμα G4151
+        'god' θεός G2316
+        'having sent' ἀποστέλλω G649
+        'earth' γῆ G1093
+    Not shared, uncommon roots of the Old Testament passage:
+        πρόβατον G4263   τέλειος G5046   ἄρσην G730   ὑμῖν G5213
+        ἀρήν G704   ἔριφος G2056   διατηρέω G1301   τεσσαρεσκαιδέκατος G5065
+        μήν G3376   πλῆθος G4128   συναγωγή G4864   ἑσπέρα G2073
+        αἷμα G129   τίθημι G5087   φάγω G5315
+
+  The Hebrew route
+    Rev 5:6 with Exo 12:5-7 (Exodus 12:5-7)
+      u 'slain' σφάζω G4969  read as שָׁחַט H7819
+      u 'four' τέσσαρες G5064  read as אַרְבַּע H702
+        'all' πᾶς G3956  read as כֹּל H3605   turned down to 0.84
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 84.
+    If one uncommon root were enough: place 128.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492  read as רָאָה H7200, יָדַע H3045
+        'behold' ἰδού G2400  no Hebrew equivalent
+        '[the] midst' μέσος G3319  read as תָּ֫וֶךְ H8432, קֶ֫רֶב H7130
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'lamb' ἀρνίον G721  no Hebrew equivalent
+        'standing' ἵστημι G2476  read as עָמַד H5975, קוּם H6965
+        'having' ἔχω G2192  read as אֵ֫צֶל H681, אַ֫יִן H369
+        'horns' κέρας G2768  read as קֶ֫רֶן H7161
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+        'eyes' ὀφθαλμός G3788  read as עַ֫יִן H5869
+        'is' εἰμί G1510  no Hebrew equivalent
+        'spirit' πνεῦμα G4151  read as רוּחַ H7307
+        'god' θεός G2316  read as אֱלֹהִים H430
+        'having sent' ἀποστέλλω G649  read as שָׁלַח H7971
+        'earth' γῆ G1093  read as אֶ֫רֶץ H776
+    Not shared, uncommon roots of the Old Testament passage:
+        שֶׂה H7716   תָּמִים H8549   זָכָר H2145   כֶּ֫בֶשׂ H3532
+        עֵז H5795   מִשְׁמֶ֫רֶת H4931   עָשָׂר H6240   חֹ֫דֶשׁ H2320
+        קָהָל H6951   עֵדָה H5712   בַּ֫יִן H996   עֶ֫רֶב H6153
+        דָּם H1818   מְזוּזָה H4201   מַשְׁקוֹף H4947
+
+==============================================================================
+Rev 5:6   listed against   Zech 4:10
+
+  The Greek route
+    Rev 5:6 with Zech 4:8-10 (Zechariah 4:8-10)
+      u 'seven' ἑπτά G2033
+        'eyes' ὀφθαλμός G3788
+        'earth' γῆ G1093   turned down to 0.71
+        'all' πᾶς G3956   turned down to 0.84
+    Shared: 4 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'behold' ἰδού G2400  not a word of the Septuagint
+        '[the] midst' μέσος G3319
+        'throne' θρόνος G2362
+        'four' τέσσαρες G5064
+        'living creatures' ζῷον G2226
+        'elders' πρεσβύτερος G4245
+        'lamb' ἀρνίον G721
+        'standing' ἵστημι G2476
+        'slain' σφάζω G4969
+        'having' ἔχω G2192
+        'horns' κέρας G2768
+        'is' εἰμί G1510  not a word of the Septuagint
+        'spirit' πνεῦμα G4151
+        'god' θεός G2316
+        'having sent' ἀποστέλλω G649
+    Not shared, uncommon roots of the Old Testament passage:
+        Ζοροβαβέλ G2216   θεμελιόω G2311   ἐπιτελέω G2005   ἐπιγινώσκω G1921
+        διότι G1360   παντοκράτωρ G3841   ἐξαποστέλλω G1821   ἐξουδενόω G1847
+        μικρός G3398   χαίρω G5463   λίθος G3037   ἐπιβλέπω G1914
+
+  The Hebrew route
+    Rev 5:6 with Zec 4:8-10 (Zechariah 4:8-10)
+      u 'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+        'having sent' ἀποστέλλω G649  read as שָׁלַח H7971
+        'eyes' ὀφθαλμός G3788  read as עַ֫יִן H5869
+        'i saw' εἴδω G1492  read as רָאָה H7200   turned down to 0.78
+        'earth' γῆ G1093  read as אֶ֫רֶץ H776   turned down to 0.71
+        'all' πᾶς G3956  read as כֹּל H3605   turned down to 0.84
+    Shared: 6 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'behold' ἰδού G2400  no Hebrew equivalent
+        '[the] midst' μέσος G3319  read as תָּ֫וֶךְ H8432, קֶ֫רֶב H7130
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'four' τέσσαρες G5064  read as אַרְבַּע H702
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'lamb' ἀρνίον G721  no Hebrew equivalent
+        'standing' ἵστημι G2476  read as עָמַד H5975, קוּם H6965
+        'slain' σφάζω G4969  read as שָׁחַט H7819
+        'having' ἔχω G2192  read as אֵ֫צֶל H681, אַ֫יִן H369
+        'horns' κέρας G2768  read as קֶ֫רֶן H7161
+        'is' εἰμί G1510  no Hebrew equivalent
+        'spirit' πνεῦμα G4151  read as רוּחַ H7307
+        'god' θεός G2316  read as אֱלֹהִים H430
+    Not shared, uncommon roots of the Old Testament passage:
+        זְרֻבָּבֶ֫ל H2216   יָסַד H3245   בָּצַע H1214   צָבָא H6635
+        בּוּז H936   קָטֹן H6996   שָׂמַח H8055   אֶ֫בֶן H68
+        בְּדִיל H913   שׁוּט H7751
+
+==============================================================================
+Rev 5:6   listed against   Zech 3:9
+
+  The Greek route
+    Rev 5:6 with Zech 3:7-9 (Zechariah 3:7-9)
+      u 'seven' ἑπτά G2033
+        'eyes' ὀφθαλμός G3788
+        '[the] midst' μέσος G3319
+        'standing' ἵστημι G2476
+        'earth' γῆ G1093   turned down to 0.71
+        'all' πᾶς G3956   turned down to 0.84
+    Shared: 6 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: place 195.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'behold' ἰδού G2400  not a word of the Septuagint
+        'throne' θρόνος G2362
+        'four' τέσσαρες G5064
+        'living creatures' ζῷον G2226
+        'elders' πρεσβύτερος G4245
+        'lamb' ἀρνίον G721
+        'slain' σφάζω G4969
+        'having' ἔχω G2192
+        'horns' κέρας G2768
+        'is' εἰμί G1510  not a word of the Septuagint
+        'spirit' πνεῦμα G4151
+        'god' θεός G2316
+        'having sent' ἀποστέλλω G649
+    Not shared, uncommon roots of the Old Testament passage:
+        ὅδε G3592   παντοκράτωρ G3841   φυλάσσω G5442   διακρίνω G1252
+        διαφυλάσσω G1314   γέ G1065   αὐλή G833   ἀναστρέφω G390
+        δή G1211   Ἰησοῦς G2424   πλησίον G4139   κάθημαι G2521
+        πρό G4253   διότι G1360   ἄγω G71   δοῦλος G1401
+
+  The Hebrew route
+    Rev 5:6 with Zec 3:7-9 (Zechariah 3:7-9)
+      u 'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+        'standing' ἵστημι G2476  read as עָמַד H5975
+        'eyes' ὀφθαλμός G3788  read as עַ֫יִן H5869
+        'earth' γῆ G1093  read as אֶ֫רֶץ H776   turned down to 0.71
+    Shared: 4 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492  read as רָאָה H7200, יָדַע H3045
+        'behold' ἰδού G2400  no Hebrew equivalent
+        '[the] midst' μέσος G3319  read as תָּ֫וֶךְ H8432, קֶ֫רֶב H7130
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'four' τέσσαρες G5064  read as אַרְבַּע H702
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'lamb' ἀρνίον G721  no Hebrew equivalent
+        'slain' σφάζω G4969  read as שָׁחַט H7819
+        'having' ἔχω G2192  read as אֵ֫צֶל H681, אַ֫יִן H369
+        'horns' κέρας G2768  read as קֶ֫רֶן H7161
+        'is' εἰμί G1510  no Hebrew equivalent
+        'spirit' πνεῦμα G4151  read as רוּחַ H7307
+        'god' θεός G2316  read as אֱלֹהִים H430
+        'having sent' ἀποστέλλω G649  read as שָׁלַח H7971
+        'all' πᾶς G3956  read as כֹּל H3605
+    Not shared, uncommon roots of the Old Testament passage:
+        צָבָא H6635   מִשְׁמֶ֫רֶת H4931   דִּין H1777   חָצֵר H2691
+        מַהֲלָךְ H4109   בַּ֫יִן H996   יְהוֹשׁוּעַ H3091   רֵעַ H7453
+        מוֹפֵת H4159   צֶ֫מַח H6780   אֶ֫בֶן H68   פָּתַח H6605
+        פִּתּוּחַ H6603   נְאֻם H5002   מוּשׁ H4185   עָוֺן H5771
+
+==============================================================================
+Rev 5:8   listed against   Ps 141:2
+
+  The Greek route
+    Rev 5:8 with Ps 139:14-140:2 (Psalms 140:13-141:2)
+      u 'incense' θυμίαμα G2368
+      u 'prayers' προσευχή G4335
+    Shared: 2 roots, 2 of them uncommon.
+    As the rule stands: place 54.
+    If one uncommon root were enough: place 61.
+    Not shared, in the verse of Revelation:
+        'have received' λαμβάνω G2983
+        'book' βιβλίον G975
+        'four' τέσσαρες G5064
+        'living creatures' ζῷον G2226
+        'twenty' εἴκοσι G1501
+        'elders' πρεσβύτερος G4245
+        'fell down' πίπτω G4098
+        'lamb' ἀρνίον G721
+        'having' ἔχω G2192
+        'each' ἕκαστος G1538
+        'harps' κιθάρα G2788
+        'bowl' φιάλη G5357
+        'golden' χρύσεος G5552
+        'being full' γέμω G1073
+        'is' εἰμί G1510  not a word of the Septuagint
+        'holy' ἅγιος G40
+    Not shared, uncommon roots of the Old Testament passage:
+        πλήν G4133   δίκαιος G1342   ἐξομολογέω G1843   εὐθύς G2117
+        σύν G4862   ψαλμός G5568   κράζω G2896   εἰσακούω G1522
+        προσέχω G4337   δέησις G1162   κατευθύνω G2720   ἐνώπιος G1799
+        θυσία G2378
+
+  The Hebrew route
+    Rev 5:8 with Psa 141:0-2 (Psalms 141:1-2)
+      u 'incense' θυμίαμα G2368  read as קְטֹ֫רֶת H7004
+      u 'prayers' προσευχή G4335  read as תְּפִלָּה H8605
+    Shared: 2 roots, 2 of them uncommon.
+    As the rule stands: place 15.
+    If one uncommon root were enough: place 15.
+    Not shared, in the verse of Revelation:
+        'have received' λαμβάνω G2983  read as לָקַח H3947, נָשָׂא H5375
+        'book' βιβλίον G975  read as סֵ֫פֶר H5612
+        'four' τέσσαρες G5064  read as אַרְבַּע H702
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'twenty' εἴκοσι G1501  read as עֶשְׂרִים H6242
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'fell down' πίπτω G4098  read as נָפַל H5307
+        'lamb' ἀρνίον G721  no Hebrew equivalent
+        'having' ἔχω G2192  read as אֵ֫צֶל H681, אַ֫יִן H369
+        'each' ἕκαστος G1538  read as אִישׁ H376
+        'harps' κιθάρα G2788  read as כִּנּוֹר H3658, סוּמְפּוֹנְיָה H5481
+        'bowl' φιάλη G5357  read as מִזְרָק H4219
+        'golden' χρύσεος G5552  read as זָהָב H2091, דְּהַב H1722
+        'being full' γέμω G1073  no Hebrew equivalent
+        'is' εἰμί G1510  no Hebrew equivalent
+        'holy' ἅγιος G40  read as קֹ֫דֶשׁ H6944, קָדוֹשׁ H6918
+    Not shared, uncommon roots of the Old Testament passage:
+        מִזְמוֹר H4210   חוּשׁ H2363   אָזַן H238   כּוּן H3559
+        מַשְׂאֵת H4864   כַּף H3709   מִנְחָה H4503   עֶ֫רֶב H6153
+
+==============================================================================
+Rev 5:10   listed against   Exod 19:6
+
+  The Greek route
+    Rev 5:10 with Exod 19:6-8 (Exodus 19:6-8)
+        'to make' ποιέω G4160
+        'god' θεός G2316   turned down to 0.61
+    Shared: 2 roots, 0 of them uncommon.
+    As the rule stands: shut out, it has 0 uncommon and needs 2.
+    If one uncommon root were enough: shut out, it has 0 uncommon and needs 1.
+    Not shared, in the verse of Revelation:
+        'kingdom' βασιλεία G932
+        'priests' ἱερεύς G2409
+        'they will reign' βασιλεύω G936
+        'earth' γῆ G1093
+    Not shared, uncommon roots of the Old Testament passage:
+        βασίλειος G934   ἱεράτευμα G2406   ῥῆμα G4487   ἐρέω G2046
+        καλέω G2564   πρεσβύτερος G4245   παρατίθημι G3908   συντάσσω G4929
+        ἀποκρίνομαι G611   ὁμοθυμαδόν G3661   ἀναφέρω G399
+
+  The Hebrew route
+    Rev 5:10 with Exo 19:6-8 (Exodus 19:6-8)
+      u 'kingdom' βασιλεία G932  read as מַמְלָכָה H4467
+        'priests' ἱερεύς G2409  read as כֹּהֵן H3548
+        'to make' ποιέω G4160  read as עָשָׂה H6213
+    Shared: 3 roots, 1 of them uncommon.
+    As the rule stands: shut out, it has 1 uncommon and needs 2.
+    If one uncommon root were enough: place 2.
+    Not shared, in the verse of Revelation:
+        'god' θεός G2316  read as אֱלֹהִים H430
+        'they will reign' βασιλεύω G936  read as מָלַךְ H4427
+        'earth' γῆ G1093  read as אֶ֫רֶץ H776
+    Not shared, uncommon roots of the Old Testament passage:
+        קָדוֹשׁ H6918   זָקֵן H2205   עָנָה H6030   יָחְדָּו H3162
+
+==============================================================================
+Rev 5:11   listed against   Dan 7:10
+
+  The Greek route
+    Rev 5:11 with DanTh 7:9-11 (Daniel 7:9-11)
+      u 'throne' θρόνος G2362   turned down to 0.95
+      u 'thousand' χιλιάς G5505
+        'a voice' φωνή G5456   turned down to 0.88
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 56.
+    If one uncommon root were enough: place 158.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'i heard' ἀκούω G191
+        'angel' ἄγγελος G32
+        'many' πολύς G4183
+        'around' κύκλῳ G2945
+        'living creatures' ζῷον G2226
+        'elders' πρεσβύτερος G4245
+    Not shared, uncommon roots of the Old Testament passage:
+        θεωρέω G2334   τίθημι G5087   παλαιός G3820   κάθημαι G2521
+        ἔνδυμα G1742   ὡσεί G5616   χιών G5510   λευκός G3022
+        θρίξ G2359   κεφαλή G2776   ἔριον G2053   καθαρός G2513
+        φλόξ G5395   πῦρ G4442   τροχός G5164   ποταμός G4215
+
+  The Hebrew route
+    No window on those verses shares a single root with the verse.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492  read as רָאָה H7200, יָדַע H3045
+        'i heard' ἀκούω G191  read as שָׁמַע H8085
+        'a voice' φωνή G5456  read as קוֹל H6963
+        'angel' ἄγγελος G32  read as מַלְאָךְ H4397
+        'many' πολύς G4183  read as רַב H7227, רָבָה H7235
+        'around' κύκλῳ G2945  read as סָבִיב H5439
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+        'thousand' χιλιάς G5505  read as אֶ֫לֶף H505
+    Not shared, uncommon roots of the Old Testament passage:
+        שְׂכַל H7920   הֲוָא H1934   קֶ֫רֶן H7162   אׇחֳרִי H317
+        זְעֵיר H2192   סְלֵק H5559   בֵּין H997   תְּלָת H8532
+        קַדְמַי H6933   עֲקַר H6132   קֳדָם H6925   עַ֫יִן H5870
+        אֱנָשׁ H606   פֻּם H6433   מְלַל H4449   רַבְרַב H7260

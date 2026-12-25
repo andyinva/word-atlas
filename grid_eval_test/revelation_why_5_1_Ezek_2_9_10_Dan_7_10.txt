@@ -1,0 +1,97 @@
+For each route: the best window on the listed verses, what it shares with the verse,
+and its place as the rule stands (two uncommon roots) and if one were enough.
+u = an uncommon root (in no more than 1 window in 20).  The places look down 200.
+Aramaic: 443 Aramaic roots read as their Hebrew counterparts (aramaic_pairs.tsv)
+
+==============================================================================
+Rev 5:1   listed against   Ezek 2:9-10
+  Rev 5:1 stop words, not counted: Καὶ G2532, ἐπὶ G1909, τὴν G3588, τοῦ G3588, ἐπὶ G1909, τοῦ G3588, καὶ G2532, ὄπισθεν G3693
+
+  The Greek route
+    Rev 5:1 with Ezek 2:9-3:1 (Ezekiel 2:9-3:1)
+      u 'book' βιβλίον G975
+      u 'written' γράφω G1125
+    Shared: 2 roots, 2 of them uncommon.
+    As the rule stands: place 111.
+    If one uncommon root were enough: place 145.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'right' δεξιός G1188
+        'sitting' κάθημαι G2521
+        'throne' θρόνος G2362
+        'within' ἔσωθεν G2081
+        'sealed' κατασφραγίζω G2696
+        'seal' σφραγίς G4973
+        'seven' ἑπτά G2033
+    Not shared, uncommon roots of the Old Testament passage:
+        ἐκτείνω G1614   κεφαλίς G2777   ἐνώπιος G1799   ἐμοῦ G1700
+        ὄπισθεν G3693   ἔμπροσθεν G1715   θρῆνος G2355   μέλος G3196
+        οὐαί G3759   κατεσθίω G2719
+
+  The Hebrew route
+    Rev 5:1 with Ezk 2:9-3:1 (Ezekiel 2:9-3:1)
+      u 'book' βιβλίον G975  read as סֵ֫פֶר H5612
+      u 'written' γράφω G1125  read as כָּתַב H3789
+        'i saw' εἴδω G1492  read as רָאָה H7200   turned down to 0.78
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 64.
+    If one uncommon root were enough: place 83.
+    Not shared, in the verse of Revelation:
+        'right' δεξιός G1188  read as יָמִין H3225, יְמָנִי H3233
+        'sitting' κάθημαι G2521  read as יָשַׁב H3427
+        'throne' θρόνος G2362  read as כִּסֵּא H3678
+        'within' ἔσωθεν G2081  read as פְּנִ֫ימָה H6441, פְּנִימִי H6442
+        'sealed' κατασφραγίζω G2696  no Hebrew equivalent
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+    Not shared, uncommon roots of the Old Testament passage:
+        מְגִלָּה H4039   פָּרַשׂ H6566   אָחוֹר H268   קִינָה H7015
+        הֶ֫גֶה H1899   הִי H1958
+
+==============================================================================
+Rev 5:1   listed against   Dan 7:10
+  Rev 5:1 stop words, not counted: Καὶ G2532, ἐπὶ G1909, τὴν G3588, τοῦ G3588, ἐπὶ G1909, τοῦ G3588, καὶ G2532, ὄπισθεν G3693
+
+  The Greek route
+    Rev 5:1 with DanTh 7:8-10 (Daniel 7:8-10)
+      u 'throne' θρόνος G2362   turned down to 0.95
+      u 'sitting' κάθημαι G2521
+    Shared: 2 roots, 2 of them uncommon.
+    As the rule stands: place 199.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'right' δεξιός G1188
+        'book' βιβλίον G975
+        'written' γράφω G1125
+        'within' ἔσωθεν G2081
+        'sealed' κατασφραγίζω G2696
+        'seal' σφραγίς G4973
+        'seven' ἑπτά G2033
+    Not shared, uncommon roots of the Old Testament passage:
+        κέρας G2768   ἕτερος G2087   μικρός G3398   τρεῖς G5140
+        ἔμπροσθεν G1715   ἐκριζόω G1610   ὡσεί G5616   στόμα G4750
+        θεωρέω G2334   τίθημι G5087   παλαιός G3820   ἔνδυμα G1742
+        χιών G5510   λευκός G3022   θρίξ G2359   κεφαλή G2776
+
+  The Hebrew route
+    Rev 5:1 with Dan 7:9-11 (Daniel 7:9-11)
+      u 'throne' θρόνος G2362  read as כִּסֵּא H3678   turned down to 0.95
+      u 'book' βιβλίον G975  read as סֵ֫פֶר H5612
+        'sitting' κάθημαι G2521  read as יָשַׁב H3427
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 161.
+    If one uncommon root were enough: not in the first 200.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492  read as רָאָה H7200, יָדַע H3045
+        'right' δεξιός G1188  read as יָמִין H3225, יְמָנִי H3233
+        'written' γράφω G1125  read as כָּתַב H3789
+        'within' ἔσωθεν G2081  read as פְּנִ֫ימָה H6441, פְּנִימִי H6442
+        'sealed' κατασφραγίζω G2696  no Hebrew equivalent
+        'seal' σφραγίς G4973  read as חֹתָם H2368
+        'seven' ἑπτά G2033  read as שֶׁ֫בַע H7651
+    Not shared, uncommon roots of the Old Testament passage:
+        חָזָה H2372   הָוָה H1933   רָמָה H7411   עַתִּיק H6267
+        לְבוּשׁ H3830   שֶׁ֫לֶג H7950   חִוָּר H2358   שֵׂעָר H8181
+        צֶ֫מֶר H6785   נְקֵא H5343   שָׁבִיב H7632   נוּר H5135
+        גַּלְגַּל H1534   דָּלַק H1814   נָהָר H5104   נָגַד H5046

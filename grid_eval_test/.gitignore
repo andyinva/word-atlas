@@ -1,0 +1,12 @@
+# Rebuilt in a few seconds by: python3 grid_eval.py build
+grid.db
+# Rebuilt by: python3 passage_eval.py build
+passages.db
+__pycache__/
+# Made by the Passage Browser as you use it
+search_history.json
+saved_searches/
+dist/
+datasets/
+passage_browser.json
+revelation_votes_cache*.json

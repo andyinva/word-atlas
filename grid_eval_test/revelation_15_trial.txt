@@ -1,0 +1,90 @@
+Revelation 15 against the Old Testament, by the Greek route and the Hebrew route
+404 verses of Revelation; 29,864 Septuagint windows and 23,183 Hebrew windows of 3 verses; read in 3.4 seconds
+Equivalents: 2,115 Greek roots given Hebrew roots, from 22,644 paired verses (saved as greek_hebrew_equivalents.tsv)
+Columns: mark; place by the Greek route (G) and the Hebrew route (H); order (kept/shared); the King James passage;
+the passage in its own text; shared roots (for the Hebrew route, the Greek root >the Hebrew root it was read as)
+mark = which route found it within 10 places.  A star marks a find listed for that verse.
+
+Rev 15:1  And I saw another sign in heaven, great and marvellous, seven angels having the seven last plagues; for in them is filled up the wrath of God.
+    both G3  H1   2/3   Numbers 25:1-3               Num 25:1-3             'may be completed' G5055>H6775, 'wrath' G2372>H639, 'god' G2316>H430
+    LXX  G1  H-   3/4   Genesis 41:22-24             Gen 41:22-24           'another' ἄλλος G243, 'i saw' εἴδω G1492, 'seven' ἑπτά G2033, 'having' ἔχω G2192
+    LXX  G2  H-   3/4   (no King James verse)        TobBA 12:21-13:1       'wonderful,' θαυμαστός G2298, 'angel' ἄγγελος G32, 'great' μέγας G3173, 'god' θεός G2316
+    HEB  G-  H2   1/2   Psalms 106:27-29             Psa 106:27-29          'may be completed' G5055>H6775, 'plagues' G4127>H4046
+    HEB  G-  H3   1/3   Psalms 136:3-5               Psa 136:3-5            'wonderful,' G2298>H6381, 'heaven' G3772>H8064, 'great' G3173>H1419
+    LXX  G4  H-   2/4   Ezra 7:12-14                 2Esdr 7:12-14          'may be completed' τελέω G5055, 'seven' ἑπτά G2033, 'heaven' οὐρανός G3772, 'god' θεός G2316
+
+Rev 15:2  And I saw as it were a sea of glass mingled with fire: and them that had gotten the victory over the beast, and over his image, and over his mark, and over the number of his name, stand on the sea of glass, having the harps of God.
+    both G7  H1   2/4   Psalms 147:5-7               Psa 147:5-7            'harps' G2788>H3658, 'number' G706>H4557, 'having' G2192>H369, 'god' G2316>H430
+    LXX  G1  H-   1/3   (no King James verse)        Sir 17:2-4             'image' εἰκών G1504, 'beast' θηρίον G2342, 'number' ἀριθμός G706
+    both G8  H2   2/5   Genesis 1:24-27              Gen 1:24-26            'image' G1504>H6754, 'sea' G2281>H3220, 'beast' G2342>H2416, 'i saw' G1492>H7200, 'god' G2316>H430
+    LXX  G2  H16  2/4   Daniel 3:5-7                 DanTh 3:5-7            'harps' κιθάρα G2788, 'image' εἰκών G1504, 'fire' πῦρ G4442, 'standing' ἵστημι G2476
+    HEB  G15 H3   2/4   Hosea 1:9-11                 Hos 1:9-11             'number' G706>H4557, 'sea' G2281>H3220, 'beast' G2342>H2416, 'name' G3686>H8034
+    LXX  G3  H-   2/4   (no King James verse)        DanOG 3:5-7            'harps' κιθάρα G2788, 'image' εἰκών G1504, 'fire' πῦρ G4442, 'standing' ἵστημι G2476
+
+Rev 15:3  And they sing the song of Moses the servant of God, and the song of the Lamb, saying, Great and marvellous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints.
+    both G10 H1   3/5   Psalms 96:1-3                Psa 96:1-3             'wonderful,' G2298>H6381, 'they are singing' G103>H7891, 'song' G5603>H7892, 'nations' G1484>H1471, 'lord' G2962>H3068
+    LXX  G1  H-   2/5   Deuteronomy 25:13-15         Deut 25:13-15          'true,' ἀληθινός G228, 'righteous' δίκαιος G1342, 'great' μέγας G3173, 'god' θεός G2316, 'lord' κύριος G2962
+    both G5  H2   3/5   Psalms 97:12-98:2            Psa 97:12-98:1         'wonderful,' G2298>H6381, 'they are singing' G103>H7891, 'song' G5603>H7892, 'righteous' G1342>H6662, 'lord' G2962>H3068
+  * both G3  H9   5/6   Exodus 14:30-15:3            Exod 15:1-3            'they are singing' ᾄδω G103, 'song' ᾠδή G5603, 'of moses' Μωσεύς G3475, 'saying:' λέγω G3004, 'god' θεός G2316, 'lord' κύριος G2962
+    LXX  G4  H-   3/6   2 Samuel 7:26-28             2Sam 7:26-28           'true,' ἀληθινός G228, 'almighty.' παντοκράτωρ G3841, 'servants' δοῦλος G1401, 'saying:' λέγω G3004, 'god' θεός G2316, 'lord' κύριος G2962
+    HEB  G-  H4   3/6   1 Chronicles 16:23-25        1Ch 16:23-25           'wonderful,' G2298>H6381, 'they are singing' G103>H7891, 'nations' G1484>H1471, 'great' G3173>H1419, 'god' G2316>H430, 'lord' G2962>H3068   [the Greek lacks 1 of these 3 verses]
+
+Rev 15:4  Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy: for all nations shall come and worship before thee; for thy judgments are made manifest.
+  * both G1  H1   5/8   Psalms 86:8-10               Ps 85:8-10             'will glorify' δοξάζω G1392, 'only' μόνος G3441, 'they will worship' προσκυνέω G4352, 'i will come' ἥκω G2240, 'nations' ἔθνος G1484, 'name' ὄνομα G3686
+    both G2  H2   3/6   2 Kings 17:33-35             2Kgs 17:33-35          'righteous acts' δικαίωμα G1345, 'they will worship' προσκυνέω G4352, 'do fear' φοβέω G5399, 'nations' ἔθνος G1484, 'name' ὄνομα G3686, 'lord' κύριος G2962
+    both G3  H5   3/5   Psalms 148:12-149:1          Ps 148:12-14           'sacred,' ὅσιος G3741, 'only' μόνος G3441, 'name' ὄνομα G3686, 'all' πᾶς G3956, 'lord' κύριος G2962
+    LXX  G4  H-   3/6   1 Chronicles 16:28-30        1Chr 16:28-30          'they will worship' προσκυνέω G4352, 'do fear' φοβέω G5399, 'nations' ἔθνος G1484, 'name' ὄνομα G3686, 'all' πᾶς G3956, 'lord' κύριος G2962
+    LXX  G5  H-   2/4   (no King James verse)        PsSol 10:6-8           'sacred,' ὅσιος G3741, 'will glorify' δοξάζω G1392, 'name' ὄνομα G3686, 'lord' κύριος G2962
+    HEB  G11 H6   3/5   2 Kings 17:36-38             2Ki 17:36-38           'righteous acts' G1345>H2706, 'they will worship' G4352>H7812, 'do fear' G5399>H3372, 'all' G3956>H3605, 'lord' G2962>H3068
+
+Rev 15:5  And after that I looked, and, behold, the temple of the tabernacle of the testimony in heaven was opened:
+    both G1  H2   2/2   Exodus 39:42-40:2            Exod 39:21-23          'testimony' μαρτύριον G3142, 'tabernacle' σκηνή G4633
+    both G2  H1   2/2   Leviticus 8:3-5              Lev 8:3-5              'testimony' G3142>H4150, 'tabernacle' G4633>H168
+    both G4  H3   2/3   Exodus 29:44-46              Exo 29:44-46           'testimony' G3142>H4150, 'tabernacle' G4633>H168, 'i saw' G1492>H3045
+    HEB  G12 H4   2/3   Numbers 16:42-45             Num 16:42-44           'testimony' G3142>H4150, 'tabernacle' G4633>H168, 'i saw' G1492>H7200
+    both G9  H5   2/2   Numbers 7:4-6                Num 7:4-6              'testimony' G3142>H4150, 'tabernacle' G4633>H168
+    LXX  G6  H-   2/2   Leviticus 16:6-8             Lev 16:6-8             'testimony' μαρτύριον G3142, 'tabernacle' σκηνή G4633
+
+Rev 15:6  And the seven angels came out of the temple, having the seven plagues, clothed in pure and white linen, and having their breasts girded with golden girdles.
+    LXX  G1  H15  2/3   Psalms 109:17-20             Ps 108:18-20           'with a sash' ζώνη G2223, 'having girded himself about' περιζώννυμι G4024, 'having clothed themselves in' ἐνδύω G1746
+    HEB  G15 H1   3/3   Exodus 29:8-10               Exo 29:8-10            'with a sash' G2223>H73, 'having girded himself about' G4024>H2296, 'having clothed themselves in' G1746>H3847
+    both G3  H2   2/3   Leviticus 8:5-9              Lev 8:5-7              'with a sash' G2223>H73, 'having girded himself about' G4024>H2296, 'having clothed themselves in' G1746>H3847
+    LXX  G2  H-   2/2   Job 39:19-21                 Job 39:19-21           'chests' στῆθος G4738, 'having clothed themselves in' ἐνδύω G1746
+    HEB  G13 H3   4/4   Leviticus 8:11-14            Lev 8:11-13            'with a sash' G2223>H73, 'having girded himself about' G4024>H2296, 'having clothed themselves in' G1746>H3847, 'seven' G2033>H7651
+    LXX  G4  H-   2/5   (no King James verse)        Sir 45:7-9             'having girded himself about' περιζώννυμι G4024, 'temple' ναός G3485, 'having clothed themselves in' ἐνδύω G1746, 'golden' χρύσεος G5552, 'having' ἔχω G2192
+
+Rev 15:7  And one of the four beasts gave unto the seven angels seven golden vials full of the wrath of God, who liveth for ever and ever.
+    both G5  H1   3/5   Nehemiah 7:68-72             Neh 7:68-70            'bowl' G5357>H4219, 'four' G5064>H702, 'golden' G5552>H2091, 'seven' G2033>H7651, 'was given' G1325>H5414
+    LXX  G1  H16  2/2   2 Kings 25:14-16             2Kgs 25:14-16          'bowl' φιάλη G5357, 'golden' χρύσεος G5552
+    LXX  G2  H-   1/2   Exodus 27:3-5                Exod 27:3-5            'bowl' φιάλη G5357, 'four' τέσσαρες G5064
+    HEB  G-  H2   2/4   Proverbs 16:13-15            Pro 16:13-15           'wrath' G2372>H2534, 'angel' G32>H4397, 'living creatures' G2226>H2416, 'living' G2198>H2416
+    HEB  G15 H3   2/3   Numbers 7:82-86              Num 7:84-86            'bowl' G5357>H4219, 'four' G5064>H702, 'golden' G5552>H2091
+    LXX  G3  H-   1/2   Ezekiel 1:15-17              Ezek 1:15-17           'living creatures' ζῷον G2226, 'four' τέσσαρες G5064
+
+Rev 15:8  And the temple was filled with smoke from the glory of God, and from his power; and no man was able to enter into the temple, till the seven plagues of the seven angels were fulfilled.
+    LXX  G1  H-   2/3   Ezra 5:14-16                 2Esdr 5:14-16          'may be completed' τελέω G5055, 'temple' ναός G3485, 'god' θεός G2316
+    HEB  G-  H1   2/2   Psalms 106:27-29             Psa 106:27-29          'may be completed' G5055>H6775, 'plagues' G4127>H4046
+    HEB  G18 H2   2/2   Psalms 24:9-25:1             Psa 24:10-25:1         'glory' G1391>H3519, 'power' G1411>H6635
+    LXX  G2  H-   2/6   (no King James verse)        DanOG 4:32-33a         'may be completed' τελέω G5055, 'no [one]' οὐδείς G3762, 'seven' ἑπτά G2033, 'glory' δόξα G1391, 'angel' ἄγγελος G32, 'god' θεός G2316
+  * HEB  G16 H3   1/3   Isaiah 6:3-5                 Isa 6:3-5              'smoke' G2586>H6227, 'glory' G1391>H3519, 'power' G1411>H6635
+    LXX  G3  H-   2/3   (no King James verse)        3Macc 5:46-48          'filled' γεμίζω G1072, 'power' δύναμις G1411, 'i will come in' εἰσέρχομαι G1525
+
+==============================================================================
+Checked against the list: 6 allusions listed for this chapter
+For each: the best place the listed passage reached by the Greek route and by the Hebrew route, looking down 30
+
+  Greek -   Hebrew 26  Rev 15:1, 6    Lev 26:21
+                       at verse 6: Leviticus 26:21-23
+  Greek 3   Hebrew 9   Rev 15:2-3     Exod 15:1-18; Deut 32:1-43
+                       at verse 3: Exodus 14:30-15:3
+  Greek 11  Hebrew 5   Rev 15:3       Ps 111:2-4; 139:14; Deut 32:4; Ps 145:17
+                       at verse 3: Psalms 145:16-18
+  Greek 1   Hebrew 1   Rev 15:4       Jer 10:7; Ps 86:9; Mal 1:11
+                       at verse 4: Psalms 86:8-10
+  Greek 24  Hebrew -   Rev 15:5       Exod 38:21; 40:34; Num 1:50
+                       at verse 5: Exodus 40:29-34
+  Greek 16  Hebrew 3   Rev 15:8       Exod 40:34-35; 1 Kgs 8:10-11; Isa 6:4; Ezek 44:4
+                       at verse 8: Isaiah 6:3-5
+
+Of 6 listed: 1 came first by one route or the other, 4 in the first five, 6 in the first 30, 0 not found.
+Within 10 places: 2 by the Greek route, 4 by the Hebrew route; 0 by the Greek route alone, 2 by the Hebrew route alone.

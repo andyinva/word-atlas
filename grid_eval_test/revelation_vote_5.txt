@@ -1,0 +1,135 @@
+Revelation 5 against the Old Testament: the vote of the translations
+21 translations in 11 families, each naming its 10 best passages for a verse by its own English
+Families: ACV, ASV, DBT, ERV, KJV, NHE, NHJ, NHM, WEB; DRB, DRC; GEN, GN2; BIS; BSB; COV; CPD; ROT; SLT; WYC; YLT
+Shown: passages named by 2 families or more, the most agreed on first, 6 to a verse.
+Columns: fam = families naming it; tr = translations naming it; 1st = translations placing it first;
+G, H = its place by the Greek route and the Hebrew route (- = not in the first 30); the passage;
+the shared words, by the King James when it is among the voters.  A star = listed for that verse.
+
+Rev 5:1  And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals.
+  * fam  7  tr 10  1st  2   G-  H-   Isaiah 29:10-12                seal, close, book
+  * fam  6  tr 15  1st  5   G-  H-   Ezekiel 2:8-3:2                book, written, within, hand
+    fam  6  tr  8  1st  0   G1  H11  2 Chronicles 18:16-20          throne, sit, right, see, hand
+    fam  5  tr 11  1st  0   G2  H6   2 Kings 15:10-13               throne, book, written, sit
+    fam  5  tr 10  1st  0   G6  H7   2 Kings 13:11-13               throne, book, written, sit
+    fam  5  tr  9  1st  2   G20 H2   Deuteronomy 17:16-20           throne, book, sit, right, hand
+
+Rev 5:2  And I saw a strong angel proclaiming with a loud voice, Who is worthy to open the book, and to loose the seals thereof?
+    fam  6  tr  8  1st  1   G-  H-   Daniel 12:4-6                  seale, boke
+    fam  5  tr 11  1st  4   G-  H-   1 Samuel 28:10-13              loud, voice, see
+    fam  5  tr 10  1st  0   G-  H-   Isaiah 29:9-12                 seal, book, strong
+    fam  5  tr  7  1st  0   G-  H-   Ezekiel 2:7-3:1                scroll, open
+    fam  5  tr  5  1st  2   G-  H-   Jeremiah 32:9-15               seal, scroll, open
+    fam  4  tr 10  1st  0   G-  H-   Genesis 39:13-15               loud, voice, see
+
+Rev 5:3  And no man in heaven, nor in earth, neither under the earth, was able to open the book, neither to look thereon.
+    fam  6  tr 14  1st 10   G-  H-   Ezekiel 2:7-3:4                book, open, look, man
+    fam  6  tr 12  1st  2   G-  H26  Genesis 15:3-5                 able, look, heaven
+    fam  4  tr  7  1st  0   G-  H-   Joshua 8:29-32                 thereon, book, man
+    fam  3  tr  6  1st  0   G-  H-   Exodus 20:22-24                thereon, heaven, earth
+    fam  3  tr  5  1st  0   G-  H-   Deuteronomy 7:22-24            able, heaven, earth, man
+    fam  3  tr  5  1st  1   G-  H-   Genesis 41:56-42:1             open, look, earth
+
+Rev 5:4  And I wept much, because no man was found worthy to open and to read the book, neither to look thereon.
+    fam  5  tr  8  1st  3   G15 H-   2 Kings 22:18-23:2             read, book, found, man
+    fam  5  tr  6  1st  0   G-  H-   2 Samuel 13:34-37              much, weep, look
+    fam  5  tr  6  1st  0   G18 H-   Jeremiah 51:60-63              read, book, man
+    fam  4  tr 12  1st  5   G-  H-   Ezekiel 2:7-10                 book, open, look, man
+    fam  4  tr 12  1st  0   G-  H-   Deuteronomy 22:25-27           worthy, found, man
+    fam  4  tr  5  1st  1   G16 H-   2 Chronicles 34:28-30          read, book, found, man
+
+Rev 5:5  And one of the elders saith unto me, Weep not: behold, the Lion of the tribe of Juda, the Root of David, hath prevailed to open the book, and to loose the seven seals thereof.
+    fam  8  tr 16  1st  2   G5  H16  2 Samuel 5:1-5                 elder, seven, david, judah
+    fam  6  tr 10  1st  1   G-  H17  1 Samuel 11:3-5                wepe, elder, seuen, sayde, vnto
+    fam  6  tr  8  1st  1   G-  H-   Daniel 12:4-6                  seal, book
+    fam  6  tr  6  1st  1   G23 H-   Jeremiah 32:8-13               seal, book, open, say
+    fam  5  tr 11  1st  1   G-  H-   Isaiah 29:10-12                seal, book, say
+    fam  4  tr  8  1st  0   G-  H26  2 Chronicles 34:27-30          boke, elder, therof, iuda, beholde
+
+Rev 5:6  And I beheld, and, lo, in the midst of the throne and of the four beasts, and in the midst of the elders, stood a Lamb as it had been slain, having seven horns and seven eyes, which are the seven Spirits of God sent forth into all the earth.
+    fam  7  tr 16  1st 11   G1  H1   Ezekiel 1:18-21                creature, spirit, forth, stand, live
+    fam  7  tr  8  1st  0   G-  H-   Ezekiel 37:8-11                beheld, four, slay, stand, god
+    fam  6  tr 15  1st  0   G11 H3   Zechariah 1:18-20              horn, four, eye
+    fam  6  tr 14  1st  0   G12 H-   Ezekiel 10:19-22               creature, four, live, stand, forth
+    fam  5  tr 13  1st  0   G8  H11  Ezekiel 10:13-18               creature, spirit, live, stand, earth
+    fam  5  tr 13  1st  2   G3  H5   Ezekiel 1:15-17                creature, four, live, midst, earth
+
+Rev 5:7  And he came and took the book out of the right hand of him that sat upon the throne.
+    fam  9  tr 19  1st  0   G17 H3   1 Kings 2:17-20                throne, sit, right, hand
+    fam  7  tr 17  1st  2   G2  H4   2 Chronicles 18:16-20          throne, sit, right, hand
+    fam  6  tr 15  1st  4   G3  H2   1 Kings 22:19-21               throne, sit, right, hand, come
+    fam  6  tr 15  1st  2   G-  H1   Deuteronomy 17:18-20           throne, book, sit, right, hand
+    fam  6  tr 14  1st  8   G1  H-   Psalms 47:6-8                  throne, sit
+    fam  5  tr 13  1st  1   G24 H-   1 Kings 1:46-50                throne, sit, come
+
+Rev 5:8  And when he had taken the book, the four beasts and four and twenty elders fell down before the Lamb, having every one of them harps, and golden vials full of odours, which are the prayers of saints.
+    fam  7  tr 15  1st  2   G7  H3   Numbers 7:25-28                golden, lamb, full
+    fam  7  tr 15  1st  0   G8  H4   Numbers 7:31-34                golden, lamb, full
+    fam  7  tr 10  1st  0   G9  H9   Numbers 7:61-64                golden, lamb, full
+    fam  7  tr  8  1st  0   G4  H10  Numbers 7:68-70                golden, lamb, full
+    fam  6  tr 14  1st  2   G10 H5   Numbers 7:37-40                golden, lamb, full
+    fam  6  tr 14  1st  0   G11 H6   Numbers 7:43-46                golden, lamb, full
+
+Rev 5:9  And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation;
+  * fam  7  tr 15  1st  5   G1  H1   Psalms 95:11-96:3              song, new, people
+    fam  5  tr  8  1st  3   G-  H-   Jeremiah 32:9-16               purchase, seal, open, take, say
+    fam  5  tr  7  1st  7   G16 H11  Isaiah 25:12-26:3              sung, song, open, nation, god
+    fam  5  tr  6  1st  0   G2  H6   Psalms 144:7-10                redeem, newe, song
+    fam  4  tr 13  1st  0   G-  H-   Jeremiah 26:10-12              worthy, new, people, say
+    fam  4  tr  8  1st  0   G12 H3   Psalms 148:14-149:2            song, new, people
+
+Rev 5:10  And hast made us unto our God kings and priests: and we shall reign on the earth.
+    fam  8  tr 18  1st  2   G-  H-   Jeremiah 33:19-23              reign, priest
+    fam  7  tr 17  1st  5   G-  H-   2 Chronicles 23:2-5            reign, priest, king, make, god
+    fam  7  tr 17  1st  0   G22 H-   2 Chronicles 29:2-4            reign, priest
+    fam  6  tr 15  1st  0   G-  H-   2 Chronicles 29:19-21          reign, priest, king
+    fam  5  tr 10  1st  1   G9  H-   1 Kings 11:35-37               kingdom, reign
+    fam  4  tr  9  1st  2   G4  H-   1 Samuel 11:12-14              kingdom, reign
+
+Rev 5:11  And I beheld, and I heard the voice of many angels round about the throne and the beasts and the elders: and the number of them was ten thousand times ten thousand, and thousands of thousands;
+    fam  7  tr 14  1st  3   G-  H-   Psalms 3:2-7                   ten, round, thousand, voice, about
+    fam  7  tr 13  1st  0   G16 H10  Ezekiel 1:22-26                creature, many, live, hear
+  * fam  6  tr  8  1st  2   G-  H-   Daniel 7:9-14                  beheld, throne, ten, beast, thousand
+    fam  5  tr 14  1st  5   G-  H-   Ezekiel 1:13-21                creature, beheld, live
+    fam  4  tr 11  1st  4   G-  H-   Ezekiel 3:12-14                creature, voice, live, hear
+    fam  4  tr  5  1st  0   G24 H4   1 Chronicles 21:14-16          beheld, elder, angel, thousand
+
+Rev 5:12  Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.
+    fam 10  tr 19  1st 13   G15 H6   1 Chronicles 29:10-14          honor, rich, power, glory, strength
+    fam  6  tr  6  1st  1   G4  H16  Psalms 28:8-29:5               glory, strength, bless
+    fam  5  tr 14  1st  1   G13 H5   2 Chronicles 1:10-12           honor, rich, wisdom
+    fam  5  tr 11  1st  0   G-  H-   1 Chronicles 16:24-28          honor, glory, strength
+    fam  5  tr  9  1st  0   G20 H-   Psalms 96:2-9                  glory, power, strength
+    fam  4  tr  5  1st  0   G-  H-   Psalms 68:32-69:1              voice, praise, power, strength
+
+Rev 5:13  And every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them, heard I saying, Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne, and unto the Lamb for ever and ever.
+    fam  6  tr 14  1st  0   G-  H-   Exodus 20:10-13                honor, sea, bless, heaven, earth
+    fam  6  tr 13  1st  3   G-  H30  1 Chronicles 29:10-14          honor, power, glory, ever, bless
+    fam  5  tr  6  1st  1   G-  H-   Genesis 1:20-26                creature, sea, bless, earth, say
+    fam  5  tr  6  1st  0   G12 H7   Psalms 96:4-9                  glorie, honor, power, heauen, hym
+    fam  4  tr  8  1st  0   G-  H-   Daniel 4:34-36                 dominion, honor, glory, ever, bless
+    fam  4  tr  5  1st  0   G-  H-   Ezekiel 3:11-14                creature, glory, bless, hear, say
+
+Rev 5:14  And the four beasts said, Amen. And the four and twenty elders fell down and worshipped him that liveth for ever and ever.
+    fam  7  tr 15  1st  4   G6  H-   Ezekiel 1:12-19                creature, four, live
+    fam  6  tr 14  1st  6   G11 H-   Ezekiel 10:20-22               creature, four, face, live
+    fam  6  tr 14  1st  0   G9  H-   Ezekiel 10:13-18               creature, four, live
+    fam  5  tr 12  1st  0   G16 H-   Ezekiel 1:5-7                  creature, four, face, live
+    fam  5  tr 11  1st  0   G-  H7   Exodus 4:29-31                 worship, elder
+    fam  5  tr  6  1st  0   G-  H-   Psalms 41:11-42:2              amen, live
+
+==============================================================================
+Checked against the list: 9 allusions listed for this chapter
+For each: the most families naming a passage on the listed verses, and its place by the two routes
+
+  fam  7  tr 10   Greek -   Hebrew -   Rev 5:1        Ezek 2:9-10; Isa 29:11; Dan 12:4
+  fam  0  tr  0   Greek -   Hebrew -   Rev 5:5        Gen 49:9-10
+  fam  0  tr  0   Greek -   Hebrew -   Rev 5:5        Isa 11:1, 10
+  fam  0  tr  0   Greek -   Hebrew -   Rev 5:6        Isa 53:7; Exod 12:3-6
+  fam  0  tr  0   Greek -   Hebrew -   Rev 5:6        Zech 4:10; 3:9
+  fam  0  tr  0   Greek -   Hebrew 15  Rev 5:8        Ps 141:2
+  fam  7  tr 15   Greek 1   Hebrew 1   Rev 5:9        Ps 33:3; 96:1; 98:1; Isa 42:10
+  fam  3  tr  7   Greek -   Hebrew -   Rev 5:10       Exod 19:6
+  fam  6  tr  8   Greek -   Hebrew -   Rev 5:11       Dan 7:10
+
+Of 9 listed: 4 are named by two families or more.

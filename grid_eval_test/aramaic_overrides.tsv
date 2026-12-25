@@ -1,0 +1,17 @@
+# Hand-made Aramaic to Hebrew pairs for grid_eval.py.
+# These win over what Strong's dictionary says.  One pair per line:
+# aramaic <tab> hebrew <tab> note.  Delete a line to drop that pair,
+# add a line to make a new one, then run:  python3 grid_eval.py build
+aramaic	hebrew	note
+H426	H430	God: elah with elohim. The dictionary gives H433 eloah, which is mostly a Job word
+H2423	H2416	beast: cheva with chay. The dictionary only says "from H2418"
+H2376	H2377	vision: chezev with chazon
+H2493	H2472	dream, noun with noun. The dictionary points at the verb H2492
+H6591	H6623	interpretation: peshar with pitron (Genesis 40-41)
+H3062	H3064	Jew
+H2445	H2450	wise, adjective with adjective. The dictionary points at the verb H2449
+H5103	H5104	river, noun with noun. The dictionary points at the verb H5102
+H5609	H5612	book, noun with noun. The dictionary points at the verb H5608
+H3202	H3201	be able. The dictionary note is damaged
+H4336	H4335	Meshach
+H5665	H5664	Abednego

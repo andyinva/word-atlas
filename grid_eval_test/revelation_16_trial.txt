@@ -1,0 +1,202 @@
+Revelation 16 against the Old Testament, by the Greek route and the Hebrew route
+404 verses of Revelation; 29,864 Septuagint windows and 23,183 Hebrew windows of 3 verses; read in 3.5 seconds
+Equivalents: 2,115 Greek roots given Hebrew roots, from 22,644 paired verses (saved as greek_hebrew_equivalents.tsv)
+Columns: mark; place by the Greek route (G) and the Hebrew route (H); order (kept/shared); the King James passage;
+the passage in its own text; shared roots (for the Hebrew route, the Greek root >the Hebrew root it was read as)
+mark = which route found it within 10 places.  A star marks a find listed for that verse.
+
+Rev 16:1  And I heard a great voice out of the temple saying to the seven angels, Go your ways, and pour out the vials of the wrath of God upon the earth.
+    both G3  H1   2/3   2 Chronicles 4:7-9           2Ch 4:7-9              'bowl' G5357>H4219, 'temple' G3485>H1964, 'great' G3173>H1419
+    both G1  H10  1/2   2 Chronicles 4:20-5:2        2Chr 4:20-22           'bowl' φιάλη G5357, 'temple' ναός G3485
+  * HEB  G11 H2   2/4   Jeremiah 10:25-11:2          Jer 10:25-11:2         'poured out' G1632>H8210, 'wrath' G2372>H2534, 'i heard' G191>H8085, 'saying:' G3004>H559
+    LXX  G2  H-   2/3   Exodus 14:19-21              Exod 14:19-21          'do go' ὑπάγω G5217, 'angel' ἄγγελος G32, 'god' θεός G2316
+    HEB  G-  H3   2/3   Leviticus 26:27-29           Lev 26:27-29           'wrath' G2372>H2534, 'seven' G2033>H7651, 'i heard' G191>H8085
+    LXX  G4  H-   2/4   (no King James verse)        1Macc 1:22-24          'bowl' φιάλη G5357, 'temple' ναός G3485, 'great' μέγας G3173, 'earth' γῆ G1093
+
+Rev 16:2  And the first went, and poured out his vial upon the earth; and there fell a noisome and grievous sore upon the men which had the mark of the beast, and upon them which worshipped his image.
+    both G1  H1   2/4   Genesis 9:4-6                Gen 9:4-6              'image' εἰκών G1504, 'poured out' ἐκχέω G1632, 'beast' θηρίον G2342, 'men' ἄνθρωπος G444
+    LXX  G2  H-   2/3   Deuteronomy 28:26-28         Deut 28:26-28          'a sore' ἕλκος G1668, 'beast' θηρίον G2342, 'earth' γῆ G1093
+    HEB  G-  H2   2/4   1 Samuel 17:30-32            1Sa 17:30-32           'first' G4413>H7223, 'having' G2192>H681, 'men' G444>H120, 'has passed;' G565>H1980   [the Greek lacks 2 of these 3 verses]
+    HEB  G14 H3   2/2   Ezekiel 16:15-17             Ezk 16:15-17           'image' G1504>H6754, 'poured out' G1632>H8210
+    LXX  G3  H-   1/2   (no King James verse)        Sir 17:3-6             'image' εἰκών G1504, 'beast' θηρίον G2342
+    LXX  G4  H-   2/2   Job 2:6-8                    Job 2:6-8              'a sore' ἕλκος G1668, 'grievous' πονηρός G4190
+
+Rev 16:3  And the second angel poured out his vial upon the sea; and it became as the blood of a dead man: and every living soul died in the sea.
+    both G6  H1   3/5   Genesis 9:4-6                Gen 9:4-6              'poured out' G1632>H8210, 'blood' G129>H1818, 'of life' G2222>H2416, 'souls' G5590>H5315, 'all' G3956>H3605
+    both G1  H8   3/4   2 Kings 25:15-17             2Kgs 25:15-17          'bowl' φιάλη G5357, 'second' δεύτερος G1208, 'sea' θάλασσα G2281, 'all' πᾶς G3956
+    HEB  G21 H2   4/5   Deuteronomy 19:10-12         Deu 19:10-12           'poured out' G1632>H8210, 'blood' G129>H1818, 'died' G599>H4191, 'dead' G3498>H4191, 'souls' G5590>H5315
+    LXX  G2  H-   2/3   Genesis 23:1-3               Gen 23:1-3             'dead' νεκρός G3498, 'of life' ζωή G2222, 'died' ἀποθνήσκω G599
+    both G4  H3   2/5   Numbers 35:31-33             Num 35:31-33           'poured out' G1632>H8210, 'blood' G129>H1818, 'died' G599>H4191, 'dead' G3498>H4191, 'souls' G5590>H5315
+    LXX  G3  H17  2/3   1 Kings 7:43-45              1Kgs 7:29-31           'bowl' φιάλη G5357, 'sea' θάλασσα G2281, 'all' πᾶς G3956
+
+Rev 16:4  And the third angel poured out his vial upon the rivers and fountains of waters; and they became blood.
+    both G1  H4   2/5   Exodus 4:7-10                Exod 4:8-10            'poured out' ἐκχέω G1632, 'a third' τρίτος G5154, 'river' ποταμός G4215, 'blood' αἷμα G129, 'waters' ὕδωρ G5204
+    both G5  H1   2/4   Joel 3:18-20                 Jol 3:18-20            'springs' G4077>H4599, 'poured out' G1632>H8210, 'blood' G129>H1818, 'waters' G5204>H4325
+    HEB  G12 H2   2/3   Deuteronomy 12:23-25         Deu 12:23-25           'poured out' G1632>H8210, 'blood' G129>H1818, 'waters' G5204>H4325
+    LXX  G2  H-   2/4   (no King James verse)        Wis 11:5-7             'springs' πηγή G4077, 'river' ποταμός G4215, 'blood' αἷμα G129, 'waters' ὕδωρ G5204
+    both G9  H3   1/3   Psalms 74:13-15              Psa 74:13-15           'springs' G4077>H4599, 'river' G4215>H5104, 'waters' G5204>H4325
+    LXX  G3  H-   2/3   (no King James verse)        DanOG 3:77-79          'springs' πηγή G4077, 'river' ποταμός G4215, 'waters' ὕδωρ G5204
+
+Rev 16:5  And I heard the angel of the waters say, Thou art righteous, O Lord, which art, and wast, and shalt be, because thou hast judged thus.
+    LXX  G1  H-   2/3   (no King James verse)        DanOG 3:85-87          'sacred,' ὅσιος G3741, 'righteous' δίκαιος G1342, 'lord' κύριος G2962
+    HEB  G-  H1   2/3   Psalms 50:5-7                Psa 50:5-7             'sacred,' G3741>H2623, 'do you judge' G2919>H8199, 'i heard' G191>H8085
+    both G5  H2   3/3   Psalms 145:16-19             Psa 145:16-18          'sacred,' G3741>H2623, 'righteous' G1342>H6662, 'lord' G2962>H3068
+    LXX  G2  H-   2/3   Daniel 3:85-87               DanTh 3:85-87          'sacred,' ὅσιος G3741, 'righteous' δίκαιος G1342, 'lord' κύριος G2962
+    LXX  G3  H-   2/3   Proverbs 10:27-29            Prov 10:27-29          'sacred,' ὅσιος G3741, 'righteous' δίκαιος G1342, 'lord' κύριος G2962
+    LXX  G4  H-   2/3   (no King James verse)        PsSol 13:11-14:0       'sacred,' ὅσιος G3741, 'righteous' δίκαιος G1342, 'lord' κύριος G2962
+
+Rev 16:6  For they have shed the blood of saints and prophets, and thou hast given them blood to drink; for they are worthy.
+    LXX  G1  H-   2/3   Hosea 12:13-13:1             Hos 12:14-13:1         'poured out' ἐκχέω G1632, 'prophets' προφήτης G4396, 'blood' αἷμα G129
+    HEB  G-  H1   1/2   Proverbs 26:4-6              Pro 26:4-6             'worthy' G514>H7737, 'will drink' G4095>H8354
+    HEB  G17 H2   2/3   Deuteronomy 12:23-27         Deu 12:25-27           'poured out' G1632>H8210, 'blood' G129>H1818, 'holy' G40>H6944
+    LXX  G2  H-   2/3   (no King James verse)        2Chr 36:5b-5d          'poured out' ἐκχέω G1632, 'prophets' προφήτης G4396, 'blood' αἷμα G129
+    LXX  G3  H13  1/3   Lamentations 4:11-13         Lam 4:11-13            'poured out' ἐκχέω G1632, 'prophets' προφήτης G4396, 'blood' αἷμα G129
+    HEB  G-  H3   1/2   Psalms 89:18-20              Psa 89:18-20           'worthy' G514>H7737, 'holy' G40>H6944
+
+Rev 16:7  And I heard another out of the altar say, Even so, Lord God Almighty, true and righteous are thy judgments.
+    LXX  G1  H-   2/4   (no King James verse)        DanTh 3:27-29          'true,' ἀληθινός G228, 'judgment' κρίσις G2920, 'righteous' δίκαιος G1342, 'i heard' ἀκούω G191
+    HEB  G-  H1   4/6   Deuteronomy 17:2-4           Deu 17:2-4             'true,' G228>H571, 'another' G243>H312, 'almighty.' G3841>H6635, 'i heard' G191>H8085, 'god' G2316>H430, 'lord' G2962>H3068
+    LXX  G2  H-   2/4   Deuteronomy 25:13-15         Deut 25:13-15          'true,' ἀληθινός G228, 'righteous' δίκαιος G1342, 'god' θεός G2316, 'lord' κύριος G2962
+    HEB  G-  H2   2/3   Ecclesiastes 7:20-22         Ecc 7:20-22            'another' G243>H312, 'righteous' G1342>H6662, 'i heard' G191>H8085
+    LXX  G3  H-   4/5   (no King James verse)        DanOG 3:26-28          'true,' ἀληθινός G228, 'judgment' κρίσις G2920, 'righteous' δίκαιος G1342, 'god' θεός G2316, 'lord' κύριος G2962
+    HEB  G-  H3   3/5   2 Kings 17:38-40             2Ki 17:38-40           'another' G243>H312, 'judgment' G2920>H4941, 'i heard' G191>H8085, 'god' G2316>H430, 'lord' G2962>H3068
+
+Rev 16:8  And the fourth angel poured out his vial upon the sun; and power was given unto him to scorch men with fire.
+    both G1  H1   3/4   Ezekiel 22:31-23:2           Ezek 22:31-23:2        'poured out' ἐκχέω G1632, 'fire' πῦρ G4442, 'men' ἄνθρωπος G444, 'was given' δίδωμι G1325
+    both G4  H2   3/4   Joel 2:29-31                 Jol 2:29-31            'poured out' G1632>H8210, 'sun' G2246>H8121, 'fire' G4442>H784, 'was given' G1325>H5414
+    LXX  G2  H29  3/4   Ezekiel 30:14-17             Ezek 30:15-17          'poured out' ἐκχέω G1632, 'sun' ἥλιος G2246, 'fire' πῦρ G4442, 'was given' δίδωμι G1325
+    both G3  H3   2/2   Numbers 7:30-32              Num 7:30-32            'bowl' φιάλη G5357, 'fourth' τέταρτος G5067
+    both G5  H4   3/3   Genesis 15:15-18             Gen 15:15-17           'fourth' G5067>H7243, 'sun' G2246>H8121, 'fire' G4442>H784
+    HEB  G13 H5   2/2   Psalms 148:2-4               Psa 148:2-4            'sun' G2246>H8121, 'angel' G32>H4397
+
+Rev 16:9  And men were scorched with great heat, and blasphemed the name of God, which hath power over these plagues: and they repented not to give him glory.
+    LXX  G1  H-   4/4   (no King James verse)        DanOG 3:96-4:4         'to blaspheme' βλασφημέω G987, 'authority' ἐξουσία G1849, 'was given' δίδωμι G1325, 'god' θεός G2316
+    HEB  G-  H1   2/3   Psalms 145:11-13             Psa 145:11-13          'authority' G1849>H4475, 'glory' G1391>H3519, 'men' G444>H120
+    LXX  G2  H-   2/2   (no King James verse)        Sir 14:25-27           'scorching heat,' καῦμα G2738, 'glory' δόξα G1391
+    HEB  G-  H2   3/4   Isaiah 22:21-23              Isa 22:21-23           'authority' G1849>H4475, 'glory' G1391>H3519, 'having' G2192>H369, 'was given' G1325>H5414
+    LXX  G3  H-   4/6   (no King James verse)        2Macc 3:24-26          'authority' ἐξουσία G1849, 'plagues' πληγή G4127, 'glory' δόξα G1391, 'having' ἔχω G2192, 'great' μέγας G3173, 'god' θεός G2316
+    HEB  G-  H3   3/3   Isaiah 61:4-6                Isa 61:4-6             'scorching heat,' G2738>H2721, 'glory' G1391>H3519, 'god' G2316>H430
+
+Rev 16:10  And the fifth angel poured out his vial upon the seat of the beast; and his kingdom was full of darkness; and they gnawed their tongues for pain,
+    both G7  H1   3/3   1 Chronicles 28:3-5          1Ch 28:3-5             'poured out' G1632>H8210, 'kingdom' G932>H4438, 'throne' G2362>H3678
+    LXX  G1  H-   2/2   Job 3:9-11                   Job 3:9-11             'was darkened' σκοτόω G4656, 'distress' πόνος G4192
+    both G2  H8   2/2   Numbers 7:36-38              Num 7:36-38            'bowl' φιάλη G5357, 'fifth' πέμπτος G3991
+    HEB  G26 H2   2/2   1 Chronicles 17:12-14        1Ch 17:12-14           'kingdom' G932>H4438, 'throne' G2362>H3678
+    both G4  H3   2/3   Psalms 103:18-21             Psa 103:19-21          'kingdom' G932>H4438, 'throne' G2362>H3678, 'angel' G32>H4397
+    LXX  G3  H-   2/2   Genesis 1:23-25              Gen 1:23-25            'fifth' πέμπτος G3991, 'beast' θηρίον G2342
+
+Rev 16:11  And blasphemed the God of heaven because of their pains and their sores, and repented not of their deeds.
+    both G1  H2   2/2   Deuteronomy 28:33-35         Deut 28:33-35          'a sore' ἕλκος G1668, 'distress' πόνος G4192
+    HEB  G-  H1   1/2   Job 16:1-3                   Job 16:1-3             'distress' G4192>H5999, 'do repent' G3340>H5162
+    LXX  G2  H-   2/2   (no King James verse)        Wis 5:1-3              'do repent' μετανοέω G3340, 'distress' πόνος G4192
+    both G3  H6   2/3   Jonah 3:9-4:1                Jonah 3:9-4:1          'do repent' μετανοέω G3340, 'works' ἔργον G2041, 'god' θεός G2316
+    HEB  G-  H3   1/3   Numbers 23:19-21             Num 23:19-21           'distress' G4192>H5999, 'do repent' G3340>H5162, 'god' G2316>H430
+    LXX  G4  H-   1/2   (no King James verse)        Sir 48:14-16           'do repent' μετανοέω G3340, 'works' ἔργον G2041
+
+Rev 16:12  And the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.
+    both G1  H7   3/3   Genesis 15:16-20             Gen 15:18-20           'euphrates.' Εὐφράτης G2166, 'river' ποταμός G4215, 'great' μέγας G3173
+    both G8  H1   4/4   Joshua 1:2-4                 Jos 1:2-4              'euphrates.' G2166>H6578, 'river' G4215>H5104, 'sun' G2246>H8121, 'great' G3173>H1419
+    both G2  H2   2/3   1 Chronicles 5:8-11          1Chr 5:8-10            'euphrates.' Εὐφράτης G2166, '[the] rising' ἀνατολή G395, 'river' ποταμός G4215
+    both G5  H3   3/4   Psalms 74:15-17              Psa 74:15-17           'has ripened' G3583>H3001, 'river' G4215>H5104, 'sun' G2246>H8121, 'prepared' G2090>H3559
+    both G3  H9   2/3   1 Chronicles 18:1-3          1Chr 18:1-3            'euphrates.' Εὐφράτης G2166, 'river' ποταμός G4215, 'kings' βασιλεύς G935
+    both G4  H5   2/3   Jeremiah 46:6-8              Jer 26:6-8             'euphrates.' Εὐφράτης G2166, 'river' ποταμός G4215, 'waters' ὕδωρ G5204
+
+Rev 16:13  And I saw three unclean spirits like frogs come out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet.
+    both G6  H1   1/2   Exodus 7:7-9                 Exo 7:7-9              'dragon' G1404>H8577, 'three' G5140>H7969
+    LXX  G1  H-   3/3   Zechariah 12:14-13:2         Zech 12:14-13:2        'false prophet' ψευδοπροφήτης G5578, 'unclean' ἀκάθαρτος G169, 'spirit' πνεῦμα G4151
+    HEB  G11 H2   2/3   Job 7:10-12                  Job 7:10-12            'dragon' G1404>H8577, 'spirit' G4151>H7307, 'mouth' G4750>H6310
+    LXX  G2  H-   2/2   Jeremiah 27:6-9              Jer 34:6-9             'false prophet' ψευδοπροφήτης G5578, 'beast' θηρίον G2342
+    LXX  G3  H-   1/2   Job 4:9-11                   Job 4:9-11             'dragon' δράκων G1404, 'spirit' πνεῦμα G4151
+    HEB  G-  H3   2/3   1 Kings 22:21-23             1Ki 22:21-23           'false prophet' G5578>H5030, 'spirit' G4151>H7307, 'mouth' G4750>H6310
+
+Rev 16:14  For they are the spirits of devils, working miracles, which go forth unto the kings of the earth and of the whole world, to gather them to the battle of that great day of God Almighty.
+    LXX  G1  H-   3/4   Isaiah 34:14-16              Isa 34:14-16           'of demons' δαιμόνιον G1140, 'spirit' πνεῦμα G4151, 'to gather together' συνάγω G4863, 'earth' γῆ G1093
+    HEB  G-  H1   4/5   Job 34:13-15                 Job 34:13-15           'inhabited [world]' G3625>H8398, 'to gather together' G4863>H622, 'spirit' G4151>H7307, 'earth' G1093>H776, 'whole' G3650>H3605
+    HEB  G11 H2   2/4   Exodus 4:28-30               Exo 4:28-30            'signs' G4592>H226, 'to gather together' G4863>H622, 'to make' G4160>H6213, 'whole' G3650>H3605
+    LXX  G2  H-   3/4   Isaiah 14:26-28              Isa 14:26-28           'inhabited [world]' οἰκουμένη G3625, 'whole' ὅλος G3650, 'kings' βασιλεύς G935, 'god' θεός G2316
+    both G4  H3   3/6   Psalms 33:6-8                Psa 33:6-8             'inhabited [world]' G3625>H8398, 'spirit' G4151>H7307, 'almighty.' G3841>H6635, 'to make' G4160>H6213, 'earth' G1093>H776, 'whole' G3650>H3605
+    HEB  G-  H4   3/7   Exodus 7:2-4                 Exo 7:2-4              'signs' G4592>H226, 'almighty.' G3841>H6635, 'great' G3173>H1419, 'is going forth' G1607>H3318, 'earth' G1093>H776, 'whole' G3650>H3605
+
+Rev 16:15  Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame.
+    both G2  H1   2/3   Proverbs 8:31-34             Pro 8:32-34            'watching' G1127>H8245, 'blessed [is]' G3107>H835, 'keeping' G5083>H8104   [the Greek lacks 1 of these 3 verses]
+    LXX  G1  H-   1/2   Genesis 3:8-10               Gen 3:8-10             'naked' γυμνός G1131, 'is walking' περιπατέω G4043
+    HEB  G-  H2   2/3   Psalms 119:1-3               Psa 119:1-3            'blessed [is]' G3107>H835, 'keeping' G5083>H5341, 'is walking' G4043>H1980
+    LXX  G3  H-   2/2   (no King James verse)        1Macc 12:27-29         'watching' γρηγορέω G1127, 'to see' βλέπω G991
+    HEB  G-  H3   3/3   Job 22:4-6                   Job 22:4-6             'naked' G1131>H6174, 'garments' G2440>H899, 'i am coming' G2064>H935
+    LXX  G4  H-   2/2   (no King James verse)        Sir 29:19-21           'shame' ἀσχημοσύνη G808, 'garments' ἱμάτιον G2440
+
+Rev 16:16  And he gathered them together into a place called in the Hebrew tongue Armageddon.
+    LXX  G1  H-   2/3   (no King James verse)        Sir 36:10-12           'to gather together' συνάγω G4863, 'is being called' καλέω G2564, 'place' τόπος G5117
+    HEB  G-  H1   2/3   Genesis 30:23-25             Gen 30:23-25           'to gather together' G4863>H622, 'place' G5117>H4725, 'is being called' G2564>H7121
+    LXX  G2  H11  1/3   Hosea 1:9-11                 Hos 1:9-2:2            'to gather together' συνάγω G4863, 'is being called' καλέω G2564, 'place' τόπος G5117
+    HEB  G-  H2   3/3   2 Chronicles 34:28-30        2Ch 34:28-30           'to gather together' G4863>H622, 'place' G5117>H4725, 'is being called' G2564>H7121
+    LXX  G3  H-   2/2   2 Samuel 12:27-29            2Sam 12:27-29          'to gather together' συνάγω G4863, 'is being called' καλέω G2564
+    HEB  G-  H3   3/3   2 Kings 22:20-23:2           2Ki 22:20-23:2         'to gather together' G4863>H622, 'place' G5117>H4725, 'is being called' G2564>H7121
+
+Rev 16:17  And the seventh angel poured out his vial into the air; and there came a great voice out of the temple of heaven, from the throne, saying, It is done.
+    both G2  H1   2/3   2 Chronicles 4:7-9           2Ch 4:7-9              'bowl' G5357>H4219, 'temple' G3485>H1964, 'great' G3173>H1419
+    both G1  H7   2/2   2 Chronicles 4:20-5:2        2Chr 4:20-22           'bowl' φιάλη G5357, 'temple' ναός G3485
+    both G3  H2   2/4   Psalms 103:18-21             Psa 103:19-21          'throne' G2362>H3678, 'angel' G32>H4397, 'heaven' G3772>H8064, 'a voice' G5456>H6963
+    both G8  H3   2/3   Psalms 79:1-3                Psa 79:1-3             'temple' G3485>H1964, 'poured out' G1632>H8210, 'heaven' G3772>H8064
+    LXX  G4  H-   2/2   (no King James verse)        DanOG 3:52-54          'temple' ναός G3485, 'throne' θρόνος G2362
+    HEB  G19 H5   2/3   1 Chronicles 28:3-5          1Ch 28:3-5             'poured out' G1632>H8210, 'throne' G2362>H3678, 'saying:' G3004>H559
+
+Rev 16:18  And there were voices, and thunders, and lightnings; and there was a great earthquake, such as was not since men were upon the earth, so mighty an earthquake, and so great.
+    both G3  H1   3/4   Psalms 77:18-20              Psa 77:18-20           'thunders' G1027>H7482, 'flashes of lightning' G796>H1300, 'a voice' G5456>H6963, 'earth' G1093>H776
+    LXX  G1  H-   1/2   (no King James verse)        Sir 32:9-11            'thunders' βροντή G1027, 'flashes of lightning' ἀστραπή G796
+    LXX  G2  H-   4/6   (no King James verse)        Esth 1:1b-1d           'thunders' βροντή G1027, 'an earthquake' σεισμός G4578, 'a voice' φωνή G5456, 'men' ἄνθρωπος G444, 'great' μέγας G3173, 'earth' γῆ G1093
+    HEB  G-  H2   2/4   Job 39:24-26                 Job 39:24-26           'thunders' G1027>H7482, 'an earthquake' G4578>H7494, 'a voice' G5456>H6963, 'earth' G1093>H776
+    both G4  H3   4/5   Isaiah 29:4-6                Isa 29:4-6             'thunders' G1027>H7482, 'an earthquake' G4578>H7494, 'a voice' G5456>H6963, 'great' G3173>H1419, 'earth' G1093>H776
+    HEB  G-  H4   2/3   Nahum 3:1-3                  Nam 3:1-3              'an earthquake' G4578>H7494, 'flashes of lightning' G796>H1300, 'a voice' G5456>H6963
+
+Rev 16:19  And the great city was divided into three parts, and the cities of the nations fell: and great Babylon came in remembrance before God, to give unto her the cup of the wine of the fierceness of his wrath.
+  * both G3  H1   4/5   Jeremiah 25:15-17            Jer 25:15-17           'cup' G4221>H3563, 'wrath' G2372>H2534, 'wine' G3631>H3196, 'nations' G1484>H1471, 'god' G2316>H430
+    both G1  H5   2/4   Genesis 40:11-14             Gen 40:11-13           'cup' ποτήριον G4221, 'was remembered' μιμνήσκω G3403, 'three' τρεῖς G5140, 'was given' δίδωμι G1325
+    both G2  H2   2/5   Jeremiah 51:7-9              Jer 28:7-9             'cup' ποτήριον G4221, 'babylon' Βαβυλών G897, 'wine' οἶνος G3631, 'fell down' πίπτω G4098, 'nations' ἔθνος G1484
+    both G4  H4   2/4   Isaiah 51:20-23              Isa 51:20-22           'cup' ποτήριον G4221, 'wine' οἶνος G3631, 'wrath' θυμός G2372, 'god' θεός G2316
+    LXX  G6  H-   4/4   (no King James verse)        PsSol 8:13-15          'cup' ποτήριον G4221, 'wine' οἶνος G3631, 'nations' ἔθνος G1484, 'god' θεός G2316
+    HEB  G18 H7   2/3   Genesis 40:19-23             Gen 40:21-23           'cup' G4221>H3563, 'was remembered' G3403>H2142, 'was given' G1325>H5414
+
+Rev 16:20  And every island fled away, and the mountains were not found.
+    both G2  H1   2/2   Isaiah 20:5-21:1             Isa 20:5-21:1          'island' G3520>H339, 'fled' G5343>H5127
+    LXX  G1  H-   2/3   (no King James verse)        PsSol 11:2-4           'island' νῆσος G3520, 'fled' φεύγω G5343, 'mountains' ὄρος G3735
+    HEB  G-  H2   2/2   Isaiah 59:18-20              Isa 59:18-20           'island' G3520>H339, 'fled' G5343>H5127
+    HEB  G-  H3   3/4   1 Chronicles 10:6-8          1Ch 10:6-8             'fled' G5343>H5127, 'was found' G2147>H4672, 'mountains' G3735>H2022, 'all' G3956>H3605
+    HEB  G-  H4   3/3   Daniel 11:17-19              Dan 11:17-19           'island' G3520>H339, 'was found' G2147>H4672, 'all' G3956>H3605
+    HEB  G-  H5   1/3   Genesis 19:18-20             Gen 19:18-20           'fled' G5343>H5127, 'was found' G2147>H4672, 'mountains' G3735>H2022
+
+Rev 16:21  And there fell upon men a great hail out of heaven, every stone about the weight of a talent: and men blasphemed God because of the plague of the hail; for the plague thereof was exceeding great.
+  * both G1  H1   3/4   Exodus 9:22-24               Exod 9:22-24           'hail' χάλαζα G5464, 'exceedingly.' σφόδρα G4970, 'heaven' οὐρανός G3772, 'men' ἄνθρωπος G444
+  * both G4  H2   2/4   Exodus 9:17-20               Exo 9:18-20            'hail' G5464>H1259, 'exceedingly.' G4970>H3966, 'descending' G2597>H3381, 'men' G444>H120
+    LXX  G2  H-   2/2   Isaiah 52:4-6                Isa 52:4-6             'to blaspheme' βλασφημέω G987, 'descending' καταβαίνω G2597
+    LXX  G3  H-   3/3   Numbers 14:37-39             Num 14:37-39           'plagues' πληγή G4127, 'exceedingly.' σφόδρα G4970, 'men' ἄνθρωπος G444
+  * HEB  G-  H3   2/4   Joshua 10:9-11               Jos 10:9-11            'hail' G5464>H1259, 'plagues' G4127>H4347, 'heaven' G3772>H8064, 'great' G3173>H1419
+    both G6  H4   2/5   1 Samuel 6:19-21             1Sa 6:19-21            'plagues' G4127>H4347, 'descending' G2597>H3381, 'great' G3173>H1419, 'men' G444>H376, 'god' G2316>H430
+
+==============================================================================
+Checked against the list: 13 allusions listed for this chapter
+For each: the best place the listed passage reached by the Greek route and by the Hebrew route, looking down 30
+
+  Greek 11  Hebrew 2   Rev 16:1       Ps 69:24; 79:6; Jer 10:25; Zeph 3:8
+                       at verse 1: Jeremiah 10:25-11:2
+  Greek 5   Hebrew -   Rev 16:2       Exod 9:9-11; Deut 28:35
+                       at verse 2: Deuteronomy 28:33-35
+  Greek -   Hebrew 29  Rev 16:3-4     Exod 7:17-21; Ps 78:44
+                       at verse 4: Exodus 7:17-19
+  Greek 5   Hebrew 11  Rev 16:5-7     Ps 119:137; 19:9; Deut 32:4
+                       at verse 7: Deuteronomy 32:3-5
+  not found            Rev 16:6       Isa 49:26
+  not found            Rev 16:10      Exod 10:21-23
+  Greek -   Hebrew 21  Rev 16:12      Isa 11:15-16; 44:27; Jer 50:38; 51:36
+                       at verse 12: Isaiah 44:26-28
+  not found            Rev 16:13      Exod 8:1-7
+  not found            Rev 16:14      Joel 3:2, 11-14; Zeph 3:8; Zech 14:2
+  not found            Rev 16:16      Judg 5:19; 2 Kgs 23:29-30; Zech 12:11
+  not found            Rev 16:18      Dan 12:1; Exod 9:18, 24
+  Greek 3   Hebrew 1   Rev 16:19      Jer 25:15; Isa 51:17
+                       at verse 19: Jeremiah 25:15-17
+  Greek 1   Hebrew 1   Rev 16:21      Exod 9:18-26; Josh 10:11; Ezek 38:22
+                       at verse 21: Exodus 9:22-24
+
+Of 13 listed: 2 came first by one route or the other, 5 in the first five, 7 in the first 30, 6 not found.
+Within 10 places: 4 by the Greek route, 3 by the Hebrew route; 2 by the Greek route alone, 1 by the Hebrew route alone.

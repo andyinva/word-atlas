@@ -1,0 +1,38 @@
+Revelation against the Old Testament: every chapter checked against the list
+first = the listed passage came first by one route or the other; five = within five places; found = within 30
+Greek, Hebrew = found within 10 places by that route; G only, H only = by that route and not the other
+Aramaic: 443 Aramaic roots read as their Hebrew counterparts (aramaic_pairs.tsv)
+English: King James Bible from atlas.db, 23,067 windows; words stemmed by translations_index.db
+English = within 10 places by the English route; E only = by the English route and by neither of the others
+first, five and found count all three routes; the last line gives them without the English
+
+chapter  listed  first  five  found  missed  Greek  Hebrew  G only  H only  English  E only
+      1      15      5     7     10       5      6       6       1       1        5       0
+      2       9      4     6      9       0      5       6       2       3        6       1
+      3       8      1     2      4       4      2       2       1       1        2       0
+      4       7      5     6      6       1      5       4       1       0        6       1
+      5       9      3     3      4       5      1       1       0       0        3       2
+      6       7      2     4      6       1      4       4       1       1        3       0
+      7       8      2     5      5       3      4       3       2       1        4       0
+      8       7      3     3      4       3      2       3       0       1        3       0
+      9       7      3     5      7       0      5       4       2       1        5       0
+     10       7      2     2      6       1      2       4       0       2        4       2
+     11      16      3     4     11       5      4       5       1       2        4       0
+     12      11      4     6      8       3      4       7       0       3        4       0
+     13      10      1     3      9       1      3       4       1       2        2       1
+     14      13      4     6     10       3      5       5       0       0        6       2
+     15       6      2     4      6       0      2       4       0       2        3       0
+     16      13      2     5      9       4      4       3       2       1        3       0
+     17      10      1     5      8       2      2       3       0       1        5       3
+     18      17      5     9     13       4      7       7       3       3        5       1
+     19      13      2     6      7       6      6       3       3       0        6       0
+     20       9      3     3      6       3      4       3       1       0        3       0
+     21      16      5     7     12       4      7       8       1       2        8       1
+     22      13      2     6      8       5      4       5       0       1        4       1
+
+    all     231     64   107    168      63     88      94      22      28       94      15
+
+Of 231 listed allusions: 46 in 100 within five places, 73 in 100 within 30, 27 in 100 missed.
+Chapter 18 is the one the settings were tuned on; the others are the fair test.
+Within 10 places: 116 by the Greek or Hebrew route, 131 with the English route added.
+By the Greek and Hebrew routes alone: 50 first, 93 within five, 144 within 30.

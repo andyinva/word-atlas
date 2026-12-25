@@ -1,0 +1,253 @@
+Revelation against the Old Testament: the misses of every chapter, by kind
+A miss = a listed allusion that neither route brought within 10 places.
+two = two or more uncommon roots shared, yet placed lower; one = one uncommon root shared;
+none = no uncommon root shared; gone = no window on those verses in either text.
+if one = how many would come within ten places if one uncommon root were enough.
+Aramaic: 443 Aramaic roots read as their Hebrew counterparts (aramaic_pairs.tsv)
+
+chapter  listed  missed   two   one  none  gone  if one
+      1      15       8     3     2     3     0       0
+      2       9       2     2     0     0     0       1
+      3       8       5     1     4     0     0       0
+      4       7       2     2     0     0     0       1
+      5       9       8     5     3     0     0       1
+      6       7       2     1     1     0     0       0
+      7       8       3     0     2     1     0       1
+      8       7       4     3     1     0     0       0
+      9       7       1     1     0     0     0       0
+     10       7       3     1     2     0     0       1
+     11      16      10     6     3     1     0       1
+     12      11       4     2     1     1     0       0
+     13      10       5     3     2     0     0       0
+     14      13       8     4     3     1     0       0
+     15       6       2     2     0     0     0       0
+     16      13       8     4     1     3     0       1
+     17      10       7     4     3     0     0       0
+     18      17       7     3     3     1     0       0
+     19      13       7     5     2     0     0       0
+     20       9       5     2     3     0     0       0
+     21      16       7     1     5     1     0       0
+     22      13       8     4     2     2     0       0
+
+    all     231     116    59    43    14     0       7
+
+Every miss: its kind, its best place as the rule stands and if one root were enough
+(looking down 200), and the uncommon roots its best window shares.
+  two   rule   20  one   87  Rev 1:1        Dan 2:28-29
+        Hebrew, Rev 1:1 with Dan 2:26-28: '[the] revelation' G602>H1540, 'it behooves' G1163>H1933
+  none  rule    -  one    -  Rev 1:4        Exod 3:14
+  one   rule    -  one    -  Rev 1:4        Isa 11:2; Zech 4:2, 10
+        Greek, Rev 1:4 with Zech 4:8-10: 'seven' G2033
+  one   rule    -  one   29  Rev 1:6        Exod 19:6
+        Hebrew, Rev 1:6 with Exo 19:4-6: 'kingdom' G932>H4467
+  none  rule    -  one    -  Rev 1:13       Dan 7:13
+  two   rule   35  one   42  Rev 1:13-15    Dan 10:5-6
+        Greek, Rev 1:13 with DanTh 10:4-6: 'having clothed themselves in' G1746, 'having girded himself about' G4024
+  none  rule    -  one    -  Rev 1:15       Ezek 1:24; 43:2
+  two   rule   12  one   12  Rev 1:17       Dan 10:8-12; 8:17-18
+        Greek, Rev 1:17 with DanTh 10:12-14: 'do fear' G5399, 'first' G4413, 'last,' G2078
+  two   rule  161  one    -  Rev 2:18       Dan 10:6
+        Greek, Rev 2:18 with DanTh 10:4-6: 'having' G2192, 'fire' G4442
+  two   rule    -  one    4  Rev 2:20       1 Kgs 16:31; 21:25; 2 Kgs 9:22
+        Greek, Rev 2:20 with 1Kgs 20:23-25: 'jezebel,' G2403, 'to eat' G5315
+  two   rule   16  one   26  Rev 3:9        Isa 60:14; 49:23; 45:14
+        Greek, Rev 3:9 with Isa 49:21-23: 'they will worship' G4352, 'feet' G4228
+  one   rule    -  one   11  Rev 3:12       Ezek 48:35; Isa 62:2
+        Greek, Rev 3:12 with Isa 61:11-62:2: 'new' G2537
+  one   rule    -  one   73  Rev 3:14       Isa 65:16
+        Greek, Rev 3:14 with Isa 65:14-16: 'true,' G228
+  one   rule    -  one    -  Rev 3:14       Prov 8:22
+        Greek, Rev 3:14 with Prov 8:22-24: 'beginning' G746
+  one   rule    -  one   35  Rev 3:17       Hos 12:8
+        Greek, Rev 3:17 with Hos 12:7-9: 'i have grown rich' G4147
+  two   rule   84  one    5  Rev 4:1        Ezek 1:1; Exod 19:20, 24
+        Hebrew, Rev 4:1 with Ezk 1:1-3: 'opened' G455>H6605, 'heaven' G3772>H8064
+  two   rule   22  one   25  Rev 4:8        Isa 6:2-3
+        Hebrew, Rev 4:8 with Isa 6:1-3: 'wings' G4420>H3671, 'six' G1803>H8337, 'holy' G40>H6918, 'almighty.' G3841>H6635
+  two   rule   64  one   83  Rev 5:1        Ezek 2:9-10; Isa 29:11; Dan 12:4
+        Greek, Rev 5:1 with Ezek 2:8-10: 'book' G975, 'written' G1125
+  two   rule  131  one  142  Rev 5:5        Gen 49:9-10
+        Hebrew, Rev 5:5 with Gen 49:8-10: 'as a lion,' G3023>H738, '[the] tribe' G5443>H7626
+  one   rule    -  one    -  Rev 5:5        Isa 11:1, 10
+        Greek, Rev 5:5 with Isa 11:8-10: 'root' G4491
+  two   rule   84  one  127  Rev 5:6        Isa 53:7; Exod 12:3-6
+        Hebrew, Rev 5:6 with Exo 12:4-6: 'four' G5064>H702, 'slain' G4969>H7819
+  one   rule    -  one  195  Rev 5:6        Zech 4:10; 3:9
+        Greek, Rev 5:6 with Zech 4:8-10: 'seven' G2033
+  two   rule   15  one   15  Rev 5:8        Ps 141:2
+        Greek, Rev 5:8 with Ps 139:14-140:2: 'incense' G2368, 'prayers' G4335
+  one   rule    -  one    6  Rev 5:10       Exod 19:6
+        Hebrew, Rev 5:10 with Exo 19:4-6: 'kingdom' G932>H4467
+  two   rule   44  one  142  Rev 5:11       Dan 7:10
+        Greek, Rev 5:11 with DanTh 7:8-10: 'throne' G2362, 'thousand' G5505
+  two   rule   18  one   19  Rev 6:10       Zech 1:12; Ps 79:5, 10; Deut 32:43
+        Greek, Rev 6:10 with Deut 32:41-43: 'you avenge' G1556, 'blood' G129
+  one   rule    -  one   72  Rev 6:17       Joel 2:11; Nah 1:6; Mal 3:2; Zeph 1:14-15
+        Greek, Rev 6:17 with Zeph 1:13-15: 'wrath' G3709
+  one   rule    -  one    9  Rev 7:3        Ezek 9:4-6
+        Greek, Rev 7:3 with Ezek 9:3-5: 'foreheads' G3359
+  one   rule    -  one    -  Rev 7:9        Lev 23:40
+        Greek, Rev 7:9 with Lev 23:38-40: 'palm branches' G5404
+  none  rule    -  one    -  Rev 7:15       Ezek 37:27; Lev 26:11
+  two   rule   55  one  120  Rev 8:5        Ezek 10:2; Lev 16:12
+        Greek, Rev 8:5 with Lev 16:10-12: 'fire' G4442, 'altar' G2379
+  two   rule    -  one  170  Rev 8:8        Jer 51:25, 42
+        Hebrew, Rev 8:8 with Jer 51:42-44: 'to cast' G906>H5307, 'sea' G2281>H3220
+  one   rule    -  one    -  Rev 8:8-9      Exod 7:20-21
+        Greek, Rev 8:8 with Exod 7:18-20: 'blood' G129
+  two   rule   44  one   56  Rev 8:10-11    Jer 9:15; 23:15; Isa 14:12
+        Hebrew, Rev 8:10 with Isa 14:11-13: 'fell down' G4098>H5307, 'heaven' G3772>H8064, 'stars' G792>H3556
+  two   rule   32  one  161  Rev 9:6        Job 3:21; Jer 8:3
+        Hebrew, Rev 9:6 with Jer 8:1-3: 'will seek' G2212>H1875, 'death' G2288>H4194
+  one   rule    -  one   33  Rev 10:3       Amos 3:8; Hos 11:10; Joel 3:16
+        Greek, Rev 10:3 with Amos 3:6-8: 'as a lion,' G3023
+  two   rule   15  one   15  Rev 10:5-6     Dan 12:7; Deut 32:40
+        Greek, Rev 10:6 with DanTh 12:5-7: 'he swore' G3660, 'living' G2198, 'ages' G165
+  one   rule    -  one    4  Rev 10:11      Jer 1:10; Ezek 3:4
+        Greek, Rev 10:11 with Ezek 3:4-6: 'tongue' G1100
+  two   rule  127  one    -  Rev 11:2       Dan 8:13; 7:25; 12:7; Isa 63:18
+        Hebrew, Rev 11:2 with Dan 8:11-13: 'do leave' G1544>H7993, 'holy' G40>H6944
+  one   rule    -  one    -  Rev 11:6       1 Kgs 17:1
+        Greek, Rev 11:6 with 1Kgs 16:33-17:1: 'rain' G5205
+  two   rule   18  one   22  Rev 11:6       Exod 7:17-20
+        Greek, Rev 11:6 with Exod 7:15-17: 'to turn' G4762, 'blood' G129
+  two   rule   22  one  100  Rev 11:7       Dan 7:21
+        Greek, Rev 11:7 with DanTh 7:19-21: 'beast' G2342, 'war' G4171
+  one   rule    -  one   10  Rev 11:8       Isa 1:9-10; Ezek 16:46-49
+        Greek, Rev 11:8 with Ezek 16:44-46: 'sodom' G4670
+  none  rule    -  one    -  Rev 11:10      Esth 9:19, 22
+  two   rule   19  one   32  Rev 11:11      Ezek 37:5, 10
+        Greek, Rev 11:11 with Ezek 37:3-5: 'spirit' G4151, 'of life' G2222
+  one   rule    -  one    -  Rev 11:12      2 Kgs 2:11
+        Hebrew, Rev 11:12 with 2Ki 2:9-11: 'heaven' G3772>H8064
+  two   rule   38  one   26  Rev 11:15      Dan 2:44; 7:14, 27; Ps 2:2; Obad 21
+        Hebrew, Rev 11:15 with Dan 7:12-14: 'heaven' G3772>H8064, 'kingdom' G932>H4438, 'ages' G165>H5769
+  two   rule   23  one   16  Rev 11:18      Ps 2:1, 5; 99:1
+        Greek, Rev 11:18 with Ps 97:8-98:1: 'were enraged,' G3710, 'do you judge' G2919
+  two   rule   36  one  117  Rev 12:6, 14   Dan 7:25; 12:7; Hos 2:14; 1 Kgs 17:1-6
+        Greek, Rev 12:14 with DanTh 7:23-25: 'time' G2540, 'a half,' G2255
+  one   rule    -  one   20  Rev 12:9       Gen 3:1, 13-15
+        Greek, Rev 12:9 with Gen 3:11-13: 'serpent' G3789
+  none  rule    -  one    -  Rev 12:10      Job 1:9-11; 2:4-5; Zech 3:1
+  two   rule   12  one   16  Rev 12:17      Gen 3:15
+        Greek, Rev 12:17 with Gen 3:13-15: 'children' G4690, 'keeping' G5083
+  two   rule   25  one   33  Rev 13:1       Dan 7:3, 7
+        Greek, Rev 13:1 with DanTh 7:6-8: 'beast' G2342, 'horns' G2768, 'ten' G1176, 'heads' G2776
+  two   rule   13  one   62  Rev 13:5       Dan 7:8, 11, 20, 25
+        Greek, Rev 13:5 with DanTh 7:6-8: 'mouth' G4750, 'authority' G1849
+  one   rule    -  one    -  Rev 13:6       Dan 7:25; 8:10-11; 11:36
+        Hebrew, Rev 13:6 with Dan 8:8-10: 'heaven' G3772>H8064
+  one   rule    -  one  176  Rev 13:7       Dan 7:21
+        Greek, Rev 13:7 with DanTh 7:19-21: 'war' G4171
+  two   rule   12  one   13  Rev 13:14-15   Dan 3:1-6
+        Greek, Rev 13:15 with DanTh 3:3-5: 'image' G1504, 'they will worship' G4352
+  one   rule    -  one   85  Rev 14:1       Ps 2:6; Joel 2:32; Isa 24:23
+        Greek, Rev 14:1 with Isa 24:21-23: 'zion' G4622
+  two   rule   16  one   21  Rev 14:1       Ezek 9:4
+        Greek, Rev 14:1 with Ezek 9:3-5: 'having' G2192, 'foreheads' G3359
+  none  rule    -  one    -  Rev 14:2       Ezek 1:24; 43:2
+  one   rule    -  one   39  Rev 14:5       Zeph 3:13; Isa 53:9
+        Greek, Rev 14:5 with Zeph 3:11-13: 'mouth' G4750
+  two   rule   81  one  102  Rev 14:7       Exod 20:11; Ps 146:6
+        Hebrew, Rev 14:7 with Psa 146:5-7: 'judgment' G2920>H4941, 'heaven' G3772>H8064, 'sea' G2281>H3220
+  two   rule   23  one   24  Rev 14:8       Isa 21:9; Jer 51:8
+        Greek, Rev 14:8 with Jer 28:6-8: 'fell down' G4098, 'babylon' G897, 'wine' G3631
+  two   rule   81  one  150  Rev 14:14      Dan 7:13
+        Greek, Rev 14:14 with DanTh 7:13-15: 'cloud' G3507, 'heads' G2776
+  one   rule    -  one   89  Rev 14:15, 18  Joel 3:13
+        Greek, Rev 14:15 with Joel 4:11-13: 'sickle' G1407
+  two   rule   26  one   32  Rev 15:1, 6    Lev 26:21
+        Hebrew, Rev 15:1 with Lev 26:19-21: 'heaven' G3772>H8064, 'seven' G2033>H7651, 'plagues' G4127>H4347
+  two   rule   24  one   24  Rev 15:5       Exod 38:21; 40:34; Num 1:50
+        Greek, Rev 15:5 with Exod 40:33-35: 'tabernacle' G4633, 'testimony' G3142
+  two   rule   32  one   47  Rev 16:3-4     Exod 7:17-21; Ps 78:44
+        Greek, Rev 16:4 with Exod 7:15-17: 'river' G4215, 'blood' G129
+  two   rule   88  one  142  Rev 16:6       Isa 49:26
+        Greek, Rev 16:6 with Isa 49:24-26: 'blood' G129, 'will drink' G4095
+  none  rule    -  one    -  Rev 16:10      Exod 10:21-23
+  two   rule   22  one   22  Rev 16:12      Isa 11:15-16; 44:27; Jer 50:38; 51:36
+        Greek, Rev 16:12 with Isa 11:13-15: 'river' G4215, '[the] rising' G395, 'sun' G2246
+  one   rule    -  one    2  Rev 16:13      Exod 8:1-7
+        Greek, Rev 16:13 with Exod 7:25-27: 'frogs.' G944
+  two   rule   32  one   60  Rev 16:14      Joel 3:2, 11-14; Zeph 3:8; Zech 14:2
+        Greek, Rev 16:14 with Joel 4:9-11: 'to gather together' G4863, 'war' G4171
+  none  rule    -  one    -  Rev 16:16      Judg 5:19; 2 Kgs 23:29-30; Zech 12:11
+  none  rule    -  one    -  Rev 16:18      Dan 12:1; Exod 9:18, 24
+  two   rule   11  one   12  Rev 17:1       Jer 51:13; Nah 3:4
+        Greek, Rev 17:1 with Nah 3:3-5: 'i will show' G1166, 'prostitute' G4204
+  one   rule    -  one   48  Rev 17:2       Isa 23:17; Jer 51:7
+        Greek, Rev 17:2 with Jer 28:5-7: 'wine' G3631
+  two   rule   12  one   18  Rev 17:3       Dan 7:7
+        Greek, Rev 17:3 with DanTh 7:7-9: 'sitting' G2521, 'beast' G2342, 'heads' G2776, 'horns' G2768, 'ten' G1176
+  two   rule   46  one   48  Rev 17:4       Jer 51:7
+        Hebrew, Rev 17:4 with Jer 51:5-7: 'gold' G5553>H2091, 'cup' G4221>H3563, 'golden' G5552>H2091
+  two   rule  114  one  119  Rev 17:4       Ezek 16:10-13; 28:13
+        Hebrew, Rev 17:4 with Ezk 28:11-13: 'gold' G5553>H2091, 'stone' G3037>H68, 'precious' G5093>H3368, 'golden' G5552>H2091
+  one   rule    -  one  191  Rev 17:14      Deut 10:17; Dan 2:47; Ps 136:3
+        Greek, Rev 17:14 with DanTh 2:45-47: 'faithful' G4103
+  one   rule    -  one  101  Rev 17:15      Isa 8:7; Jer 47:2
+        Hebrew, Rev 17:15 with Jer 46:28-47:2: 'saying:' G3004>H5002
+  one   rule    -  one    -  Rev 18:4       Jer 51:6, 9, 45; 50:8; Isa 48:20; 52:11
+        Hebrew, Rev 18:4 with Jer 50:8-10: 'saying:' G3004>H5002
+  one   rule    -  one    -  Rev 18:5       Jer 51:9
+        Hebrew, Rev 18:5 with Jer 51:7-9: 'heaven' G3772>H8064
+  two   rule  112  one  112  Rev 18:8       Isa 47:9; Jer 50:31, 34
+        Greek, Rev 18:8 with Jer 27:32-34: 'fire' G4442, 'mighty' G2478, 'do you judge' G2919
+  one   rule    -  one    -  Rev 18:18      Ezek 27:32
+        Greek, Rev 18:18 with Ezek 27:29-32: 'he cried out' G2896
+  two   rule   31  one   35  Rev 18:20      Jer 51:48; Deut 32:43
+        Greek, Rev 18:20 with Deut 32:41-43: 'do rejoice' G2165, 'judgment' G2917
+  two   rule   25  one   32  Rev 18:23      Isa 23:8; 47:9; Nah 3:4
+        Hebrew, Rev 18:23 with Isa 23:8-10: 'merchants' G1713>H5503, 'great ones' G3175>H8269
+  none  rule    -  one    -  Rev 18:24      Jer 51:49
+  one   rule    -  one   85  Rev 19:6       Dan 10:6; Ezek 1:24
+        Greek, Rev 19:6 with DanTh 10:4-6: 'of a multitude' G3793
+  two   rule   52  one   53  Rev 19:7-8     Isa 61:10; 62:5; Hos 2:19-20
+        Hebrew, Rev 19:7 with Isa 61:10-62:1: 'does rejoice' G5463>H1523, 'we may exult' G21>H1523
+  two   rule   59  one   67  Rev 19:11      Ezek 1:1; Isa 11:4; Ps 96:13
+        Hebrew, Rev 19:11 with Psa 96:11-13: 'heaven' G3772>H8064, 'righteousness' G1343>H6664, 'do you judge' G2919>H8199
+  two   rule  119  one    -  Rev 19:12      Dan 10:6
+        Greek, Rev 19:12 with DanTh 10:4-6: 'fire' G4442, 'having' G2192
+  two   rule   48  one   85  Rev 19:13      Isa 63:1-3
+        Greek, Rev 19:13 with Isa 62:11-63:1: 'garments' G2440, 'is being called' G2564
+  one   rule    -  one    -  Rev 19:16      Deut 10:17; Dan 2:47
+        Greek, Rev 19:16 with Deut 10:16-18: 'garments' G2440
+  two   rule   53  one    -  Rev 19:19      Ps 2:2; Joel 3:9-11
+        Greek, Rev 19:19 with Joel 4:9-11: 'to gather together' G4863, 'war' G4171
+  one   rule    -  one   35  Rev 20:2       Gen 3:1; Isa 24:21-22
+        Greek, Rev 20:2 with Isa 24:22-25:1: 'ancient,' G744
+  two   rule   59  one   70  Rev 20:4       Dan 7:9, 22, 27
+        Greek, Rev 20:4 with DanTh 7:9-11: 'throne' G2362, 'to sit' G2523, 'beast' G2342, 'thousand' G5507
+  one   rule    -  one    -  Rev 20:6       Isa 61:6; Exod 19:6
+        Greek, Rev 20:6 with Isa 61:5-7: 'second' G1208
+  one   rule    -  one   96  Rev 20:11      Ps 114:3, 7; Isa 51:6
+        Greek, Rev 20:11 with Ps 113:2-4: 'fled' G5343
+  two   rule   75  one   91  Rev 20:12      Dan 7:10; 12:1; Ps 62:12; Jer 17:10
+        Greek, Rev 20:12 with DanTh 7:8-10: 'small' G3398, 'throne' G2362, 'opened' G455
+  one   rule    -  one  136  Rev 21:2       Isa 52:1; 61:10
+        Greek, Rev 21:2 with Isa 61:10-62:1: 'a bride' G3565
+  one   rule    -  one  152  Rev 21:3       Ezek 37:27; Lev 26:11-12; Zech 2:10-11
+        Hebrew, Rev 21:3 with Ezk 37:25-27: 'tabernacle' G4633>H4908
+  one   rule    -  one  167  Rev 21:5       Isa 43:19
+        Greek, Rev 21:5 with Isa 43:19-21: 'new' G2537
+  one   rule    -  one   82  Rev 21:6       Isa 55:1
+        Greek, Rev 21:6 with Isa 54:17-55:2: 'thirsting' G1372
+  none  rule    -  one    -  Rev 21:7       2 Sam 7:14
+  two   rule   11  one   11  Rev 21:16      Ezek 48:16-17; 1 Kgs 6:20
+        Greek, Rev 21:16 with 1Kgs 6:17-20: 'length' G3372, 'breadth' G4114, 'height' G5311
+  one   rule    -  one    -  Rev 21:27      Isa 52:1; 35:8; Ezek 44:9
+        Hebrew, Rev 21:27 with Ezk 44:7-9: 'of abominations' G946>H8441
+  two   rule   20  one   36  Rev 22:1       Ezek 47:1; Zech 14:8; Joel 3:18; Gen 2:10
+        Greek, Rev 22:1 with Gen 2:8-10: 'river' G4215, 'of life' G2222, 'is going forth' G1607
+  one   rule    -  one    -  Rev 22:3       Zech 14:11; Gen 3:17
+        Greek, Rev 22:3 with Zech 14:9-11: 'any longer,' G2089
+  none  rule    -  one    -  Rev 22:4       Ps 17:15; 11:7
+  none  rule    -  one    -  Rev 22:11      Dan 12:10; Ezek 3:27
+  two   rule   12  one   12  Rev 22:13      Isa 44:6; 48:12
+        Greek, Rev 22:13 with Isa 44:6-8: 'first' G4413, 'beginning' G746
+  two   rule   34  one  152  Rev 22:14      Gen 2:9; 3:22
+        Greek, Rev 22:14 with Gen 2:7-9: 'tree' G3586, 'of life' G2222
+  one   rule    -  one  165  Rev 22:16      Isa 11:1, 10; Num 24:17
+        Greek, Rev 22:16 with Isa 11:8-10: 'root' G4491
+  two   rule   24  one   65  Rev 22:17      Isa 55:1
+        Hebrew, Rev 22:17 with Isa 54:16-55:1: 'saying:' G3004>H5002, 'thirsting' G1372>H6771

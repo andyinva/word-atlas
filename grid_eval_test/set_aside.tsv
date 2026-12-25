@@ -1,0 +1,83 @@
+# Roots that get in the way, in named groups, for passage_eval.py and
+# passage_browser.py.  Nothing here is removed from the data: a group
+# is only left out of a lookup when you ask for it (--without numbers,
+# or the tick boxes in the browser).
+#
+# One root per line:  group <tab> strongs number <tab> note
+# Add a line to put a root in a group, delete a line to take it out,
+# make up a new group name to start a new group.  Then rebuild:
+#     python3 passage_eval.py build
+#
+# The group "names" is filled by the program from Strong's dictionary
+# (persons, places and peoples).  A line here wins over that, so a
+# name can be moved to another group, or kept in with the group "keep".
+# The group "themes" holds the theme markers and is also filled by
+# the program.
+group	root	note
+numbers	H259	one
+numbers	H8147	two
+numbers	H7969	three
+numbers	H702	four
+numbers	H2568	five
+numbers	H8337	six
+numbers	H7651	seven
+numbers	H8083	eight
+numbers	H8672	nine
+numbers	H6235	ten
+numbers	H6240	-teen
+numbers	H6242	twenty
+numbers	H7970	thirty
+numbers	H705	forty
+numbers	H2572	fifty
+numbers	H8346	sixty
+numbers	H7657	seventy
+numbers	H8084	eighty
+numbers	H8673	ninety
+numbers	H3967	hundred
+numbers	H505	thousand
+numbers	H7233	ten thousand
+numbers	H7223	first
+numbers	H8145	second
+numbers	H7992	third
+numbers	H7243	fourth
+numbers	H2549	fifth
+numbers	H8345	sixth
+numbers	H7637	seventh
+numbers	H8066	eighth
+numbers	H8671	ninth
+numbers	H6224	tenth
+numbers	H520	cubit
+numbers	H8255	shekel
+numbers	H374	ephah
+numbers	H1969	hin
+numbers	H2677	half
+numbers	H4557	number
+numbers	H312	other, another
+divine	H3068	the LORD
+divine	H3069	GOD (the same name, pointed differently)
+divine	H3050	Jah
+divine	H136	Lord (Adonai)
+divine	H430	God (Elohim)
+divine	H410	God (El)
+divine	H433	God (Eloah)
+divine	H7706	Almighty
+speech	H559	say
+speech	H1696	speak
+speech	H5002	saith (the oracle word)
+speech	H7121	call
+speech	H6030	answer
+speech	H5046	tell
+speech	H1697	word, thing
+speech	H3541	thus
+speech	H2009	behold
+calendar	H3117	day
+calendar	H3915	night
+calendar	H1242	morning
+calendar	H6153	evening
+calendar	H2320	month
+calendar	H8141	year
+calendar	H6256	time
+calendar	H3119	by day
+calendar	H3391	month (the moon word)
+calendar	H4279	tomorrow
+calendar	H8543	yesterday

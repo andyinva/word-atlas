@@ -1,0 +1,53 @@
+For each route: the best window on the listed verses, what it shares with the verse,
+and its place as the rule stands (two uncommon roots) and if one were enough.
+u = an uncommon root (in no more than 1 window in 20).  The places look down 200.
+Aramaic: 443 Aramaic roots read as their Hebrew counterparts (aramaic_pairs.tsv)
+
+==============================================================================
+Rev 5:11   listed against   Dan 7:10
+  Rev 5:11 words not in the Textus Receptus, so not counted: ὡς G5613, καὶ G2532, ἦν G1510, ὁ G3588, ἀριθμὸς G706, αὐτῶν G846, μυριάδες G3461, μυριάδων G3461
+  Rev 5:11 stop words, not counted: Καὶ G2532, καὶ G2532, τοῦ G3588, καὶ G2532, τῶν G3588, καὶ G2532, τῶν G3588, καὶ G2532
+
+  The Greek route
+    Rev 5:11 with DanTh 7:9-11 (Daniel 7:9-11)
+      u 'throne' θρόνος G2362   turned down to 0.95
+      u 'thousand' χιλιάς G5505
+        'a voice' φωνή G5456   turned down to 0.88
+    Shared: 3 roots, 2 of them uncommon.
+    As the rule stands: place 56.
+    If one uncommon root were enough: place 158.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492
+        'i heard' ἀκούω G191
+        'angel' ἄγγελος G32
+        'many' πολύς G4183
+        'around' κύκλῳ G2945
+        'living creatures' ζῷον G2226
+        'elders' πρεσβύτερος G4245
+    Not shared, uncommon roots of the Old Testament passage:
+        θεωρέω G2334   τίθημι G5087   παλαιός G3820   κάθημαι G2521
+        ἔνδυμα G1742   ὡσεί G5616   χιών G5510   λευκός G3022
+        θρίξ G2359   κεφαλή G2776   ἔριον G2053   καθαρός G2513
+        φλόξ G5395   πῦρ G4442   τροχός G5164   ποταμός G4215
+
+  The Hebrew route
+    Rev 5:11 with Dan 7:9-11 (Daniel 7:9-11)
+      u 'throne' θρόνος G2362  read as כִּסֵּא H3678   turned down to 0.95
+      u 'thousand' χιλιάς G5505  read as אֶ֫לֶף H505
+        'living creatures' ζῷον G2226  read as חַי H2416
+        'a voice' φωνή G5456  read as קוֹל H6963   turned down to 0.88
+    Shared: 4 roots, 2 of them uncommon.
+    As the rule stands: place 44.
+    If one uncommon root were enough: place 142.
+    Not shared, in the verse of Revelation:
+        'i saw' εἴδω G1492  read as רָאָה H7200, יָדַע H3045
+        'i heard' ἀκούω G191  read as שָׁמַע H8085
+        'angel' ἄγγελος G32  read as מַלְאָךְ H4397
+        'many' πολύς G4183  read as רַב H7227, רָבָה H7235
+        'around' κύκλῳ G2945  read as סָבִיב H5439
+        'elders' πρεσβύτερος G4245  read as זָקֵן H2205
+    Not shared, uncommon roots of the Old Testament passage:
+        חָזָה H2372   הָוָה H1933   רָמָה H7411   עַתִּיק H6267
+        לְבוּשׁ H3830   שֶׁ֫לֶג H7950   חִוָּר H2358   שֵׂעָר H8181
+        צֶ֫מֶר H6785   נְקֵא H5343   שָׁבִיב H7632   נוּר H5135
+        גַּלְגַּל H1534   דָּלַק H1814   נָהָר H5104   נָגַד H5046

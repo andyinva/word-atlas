@@ -1,0 +1,33 @@
+Revelation against the Old Testament: the English route by one translation after another
+English = listed allusions the English route brought within 10 places; E only = of those, the ones
+neither the Greek nor the Hebrew route did; any = within ten places by any of the three routes.
+first, five and found count all three routes.  A translation that numbers its verses
+another way than the King James (the Douay, Wycliffe) is not renumbered, and loses by it.
+Aramaic: 443 Aramaic roots read as their Hebrew counterparts (aramaic_pairs.tsv)
+
+      translation                         English  E only   any  first  five  found
+KJV   King James Bible                         91      15   129     63   104    168
+ASV   American Standard Version               102      20   134     64   108    167
+DRB   Douay-Rheims Bible                      101      17   131     66   110    166
+DBT   Darby Bible Translation                  96      18   132     63   108    172
+ERV   English Revised Version                 105      21   135     63   107    168
+WEB   World English Bible                     105      26   140     61   111    173
+YLT   Young's Literal Translation              91      21   135     62   107    167
+BIS   Bishops Bible                            72      16   130     58   103    158
+COV   Coverdale Bible                          73      20   134     56   105    160
+GEN   Geneva Bible                             88      12   126     63   102    162
+ACV   A Conservative Version                   93      15   129     68   106    165
+BSB   Berean Standard Bible                   117      28   142     65   116    175
+CPD   Catholic Public Domain Version           91      18   132     65   107    168
+DRC   Douay-Rheims Challoner                   93      16   130     68   109    166
+GN2   Geneva Bible (1599)                      91      13   127     63   102    162
+NHE   New Heart English Bible                 102      23   137     62   108    172
+NHJ   NHEB Jehovah Edition                    102      23   137     62   107    172
+NHM   NHEB Messianic Edition                  102      23   137     62   108    172
+ROT   The Emphasised Bible                     90      19   133     59   106    164
+WYC   Wycliffe Bible (1395)                    72      19   133     65   105    161
+SLT   Smith's Literal Translation              93      17   131     65   107    160
+
+The Greek or Hebrew route alone brings 114 within 10 places.
+Some translation or other brings 173 within 10 places by its English; 62 of those are found by neither the Greek nor the Hebrew route.
+Left out (no Revelation, or no Old Testament): WNT, TYN, BST, AND, HAW, JPS, NOY, OEB, OEC, TWE, TYD, EDG

@@ -1,0 +1,234 @@
+Revelation 18 against the Old Testament, by the Greek route and the Hebrew route
+404 verses of Revelation; 29,864 Septuagint windows and 23,183 Hebrew windows of 3 verses; read in 3.4 seconds
+Equivalents: 2,115 Greek roots given Hebrew roots, from 22,644 paired verses (saved as greek_hebrew_equivalents.tsv)
+Columns: mark; place by the Greek route (G) and the Hebrew route (H); order (kept/shared); the King James passage;
+the passage in its own text; shared roots (for the Hebrew route, the Greek root >the Hebrew root it was read as)
+mark = which route found it within 10 places.  A star marks a find listed for that verse.
+
+Rev 18:1  And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
+    both G1  H10  2/3   2 Kings 1:10-12              2Kgs 1:10-12           'another' ἄλλος G243, 'descending' καταβαίνω G2597, 'heaven' οὐρανός G3772
+    HEB  G-  H1   2/5   Genesis 1:15-17              Gen 1:15-17            'authority' G1849>H4475, 'was illuminated' G5461>H215, 'heaven' G3772>H8064, 'great' G3173>H1419, 'earth' G1093>H776
+    LXX  G2  H-   2/3   (no King James verse)        Sir 43:9-11            'was illuminated' φωτίζω G5461, 'glory' δόξα G1391, 'heaven' οὐρανός G3772
+    HEB  G-  H2   2/3   Psalms 145:11-13             Psa 145:11-13          'authority' G1849>H4475, 'glory' G1391>H3519, 'i saw' G1492>H3045
+    LXX  G3  H-   3/3   Genesis 41:22-24             Gen 41:22-24           'another' ἄλλος G243, 'i saw' εἴδω G1492, 'having' ἔχω G2192
+    HEB  G-  H3   2/2   Psalms 103:20-22             Psa 103:20-22          'authority' G1849>H4475, 'angel' G32>H4397
+
+Rev 18:2  And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
+    both G2  H1   3/3   Deuteronomy 14:9-11          Deu 14:9-11            'birds' G3732>H6833, 'unclean' G169>H2931, 'all' G3956>H3605
+    LXX  G1  H-   2/5   Jeremiah 33:1-3              Jer 40:1-3             'prison' φυλακή G5438, 'he cried out' κράζω G2896, 'mighty' ἰσχυρός G2478, 'great' μέγας G3173, 'saying:' λέγω G3004
+    HEB  G-  H2   3/5   1 Kings 8:41-43              1Ki 8:41-43            'a habitation' G2732>H4349, 'mighty' G2478>H2389, 'great' G3173>H1419, 'he cried out' G2896>H7121, 'all' G3956>H3605
+    LXX  G3  H-   2/2   Psalms 107:6-8               Ps 106:6-8             'a habitation' κατοικητήριον G2732, 'he cried out' κράζω G2896
+    HEB  G-  H3   2/5   2 Chronicles 6:31-33         2Ch 6:31-33            'a habitation' G2732>H4349, 'mighty' G2478>H2389, 'great' G3173>H1419, 'he cried out' G2896>H7121, 'all' G3956>H3605
+    LXX  G4  H27  1/3   Psalms 76:12-77:1            Ps 75:13-76:2          'he cried out' κράζω G2896, 'spirit' πνεῦμα G4151, 'a voice' φωνή G5456
+
+Rev 18:3  For all nations have drunk of the wine of the wrath of her fornication, and the kings of the earth have committed fornication with her, and the merchants of the earth are waxed rich through the abundance of her delicacies.
+    both G1  H1   1/3   Hosea 4:9-11                 Hos 4:9-11             'to commit sexual immorality.' πορνεύω G4203, 'sexual immorality' πορνεία G4202, 'wine' οἶνος G3631
+    both G2  H3   2/4   Ezekiel 16:14-16             Ezek 16:14-16          'to commit sexual immorality.' πορνεύω G4203, 'sexual immorality' πορνεία G4202, 'nations' ἔθνος G1484, 'all' πᾶς G3956
+  * HEB  G26 H2   4/5   Jeremiah 25:15-17            Jer 25:15-17           'wrath' G2372>H2534, 'wine' G3631>H3196, 'will drink' G4095>H8354, 'nations' G1484>H1471, 'all' G3956>H3605
+    LXX  G3  H15  2/3   Psalms 106:39-41             Ps 105:39-41           'to commit sexual immorality.' πορνεύω G4203, 'wrath' θυμός G2372, 'nations' ἔθνος G1484
+    LXX  G4  H13  2/3   Ezekiel 16:32-34             Ezek 16:32-34          'to commit sexual immorality.' πορνεύω G4203, 'sexual immorality' πορνεία G4202, 'all' πᾶς G3956
+    LXX  G6  H-   2/2   2 Kings 19:26-28             2Kgs 19:26-28          'sensuality' στρῆνος G4764, 'wrath' θυμός G2372
+
+Rev 18:4  And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
+    both G5  H1   2/4   Leviticus 26:19-21           Lev 26:19-21           'plagues' G4127>H4347, 'sins' G266>H2403, 'heaven' G3772>H8064, 'i heard' G191>H8085
+    LXX  G1  H-   3/4   Exodus 33:4-6                Exod 33:4-6            'plagues' πληγή G4127, 'another' ἄλλος G243, 'i heard' ἀκούω G191, 'peoples' λαός G2992
+    LXX  G2  H-   2/4   Micah 1:11-13                Mic 1:11-13            'plagues' πληγή G4127, 'sins' ἁμαρτία G266, 'came forth' ἐξέρχομαι G1831, 'have received' λαμβάνω G2983
+    HEB  G-  H2   2/4   Deuteronomy 28:60-62         Deu 28:60-62           'plagues' G4127>H4347, 'heaven' G3772>H8064, 'a voice' G5456>H6963, 'i heard' G191>H8085
+    LXX  G3  H-   1/2   (no King James verse)        1Macc 15:29-31         'plagues' πληγή G4127, 'another' ἄλλος G243
+    HEB  G-  H3   2/3   Exodus 20:2-4                Exo 20:2-4             'another' G243>H312, 'heaven' G3772>H8064, 'came forth' G1831>H3318
+
+Rev 18:5  For her sins have reached unto heaven, and God hath remembered her iniquities.
+    LXX  G1  H15  1/2   Psalms 63:6-8                Ps 62:7-9              'do remember' μνημονεύω G3421, 'they were heaped' κολλάω G2853
+    HEB  G-  H1   2/3   Ezekiel 18:21-23             Ezk 18:21-23           'iniquities' G92>H6588, 'do remember' G3421>H2142, 'sins' G266>H2403
+    LXX  G2  H-   2/3   2 Kings 2:1                  2Kgs 1:18c-2:1         'they were heaped' κολλάω G2853, 'sins' ἁμαρτία G266, 'heaven' οὐρανός G3772
+    HEB  G-  H2   2/3   Isaiah 43:25-27              Isa 43:25-27           'iniquities' G92>H6588, 'do remember' G3421>H2142, 'sins' G266>H2403
+    LXX  G3  H20  1/2   2 Kings 3:1-5                2Kgs 3:3-5             'they were heaped' κολλάω G2853, 'sins' ἁμαρτία G266
+    HEB  G-  H3   2/3   Psalms 25:6-8                Psa 25:6-8             'iniquities' G92>H6588, 'do remember' G3421>H2142, 'sins' G266>H2403
+
+Rev 18:6  Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double.
+    LXX  G1  H-   1/2   (no King James verse)        PsSol 8:13-15          'mixed' κεράννυμι G2767, 'cup' ποτήριον G4221
+    HEB  G-  H1   3/3   Jeremiah 25:13-15            Jer 25:13-15           'cup' G4221>H3563, 'works' G2041>H4639, 'do give back' G591>H7999   [the Greek lacks 1 of these 3 verses]
+    both G2  H3   1/2   Isaiah 19:12-15              Isa 19:13-15           'mixed' κεράννυμι G2767, 'works' ἔργον G2041
+    HEB  G-  H2   1/2   Psalms 116:13-15             Psa 116:13-15          'cup' G4221>H3563, 'do give back' G591>H7999   [the Greek lacks 1 of these 3 verses]
+    both G3  H7   2/2   1 Kings 7:23-28              1Kgs 7:10-12           'cup' ποτήριον G4221, 'works' ἔργον G2041
+    LXX  G4  H-   1/2   Job 11:4-6                   Job 11:4-6             'twofold' διπλοῦς G1362, 'works' ἔργον G2041
+
+Rev 18:7  How much she hath glorified herself, and lived deliciously, so much torment and sorrow give her: for she saith in her heart, I sit a queen, and am no widow, and shall see no sorrow.
+  * both G1  H1   3/4   Isaiah 47:6-9                Isa 47:7-9             'a widow' χήρα G5503, 'sitting' κάθημαι G2521, 'hearts,' καρδία G2588, 'saying:' λέγω G3004
+    LXX  G2  H-   2/2   (no King James verse)        Bar 4:10-12            'mourning' πένθος G3997, 'a widow' χήρα G5503
+    HEB  G-  H2   2/5   Zechariah 7:9-11             Zec 7:9-11             'a widow' G5503>H490, 'will glorify' G1392>H3513, 'hearts,' G2588>H3824, 'was given' G1325>H5414, 'saying:' G3004>H559
+    both G3  H3   2/2   Esther 4:2-5                 Esth 4:3-5             '[as] a queen' βασίλισσα G938, 'mourning' πένθος G3997
+    LXX  G4  H-   2/2   (no King James verse)        1Macc 1:25-27          'mourning' πένθος G3997, 'sitting' κάθημαι G2521
+    HEB  G-  H4   2/3   1 Kings 10:2-4               1Ki 10:2-4             '[as] a queen' G938>H4436, 'hearts,' G2588>H3824, 'i saw' G1492>H7200
+
+Rev 18:8  Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire: for strong is the Lord God who judgeth her.
+    both G2  H1   3/5   Jeremiah 21:8-10             Jer 21:8-10            'famine' G3042>H7458, 'were burned up,' G2618>H8313, 'death' G2288>H4194, 'fire' G4442>H784, 'lord' G2962>H3068
+    LXX  G1  H-   3/3   Genesis 41:29-31             Gen 41:29-31           'famine' λιμός G3042, 'mighty' ἰσχυρός G2478, 'i will come' ἥκω G2240
+    HEB  G19 H2   1/5   Micah 1:7-9                  Mic 1:7-9              'mourning' G3997>H60, 'plagues' G4127>H4347, 'were burned up,' G2618>H8313, 'fire' G4442>H784, 'i will come' G2240>H935
+    HEB  G15 H3   3/3   Ecclesiastes 6:12-7:3        Ecc 6:12-7:2           'mourning' G3997>H60, 'death' G2288>H4194, 'day' G2250>H3117
+    LXX  G3  H-   3/4   Jeremiah 30:9-13             Jer 37:9-13            'plagues' πληγή G4127, 'do you judge' κρίνω G2919, 'god' θεός G2316, 'lord' κύριος G2962
+    LXX  G4  H-   3/5   Ezekiel 39:8-10              Ezek 39:8-10           'were burned up,' κατακαίω G2618, 'i will come' ἥκω G2240, 'fire' πῦρ G4442, 'day' ἡμέρα G2250, 'lord' κύριος G2962
+
+Rev 18:9  And the kings of the earth, who have committed fornication and lived deliciously with her, shall bewail her, and lament for her, when they shall see the smoke of her burning,
+    LXX  G1  H-   1/2   Ezekiel 6:8-10               Ezek 6:8-10            'to commit sexual immorality.' πορνεύω G4203, 'will wail' κόπτω G2875
+    HEB  G-  H1   2/3   Zechariah 7:3-5              Zec 7:3-5              'will wail' G2875>H5594, 'weeping' G2799>H1058, 'earth' G1093>H776
+    LXX  G2  H-   2/3   Jeremiah 34:4-6              Jer 41:4-6             'will wail' κόπτω G2875, 'weeping' κλαίω G2799, 'kings' βασιλεύς G935
+    HEB  G-  H2   1/3   Genesis 23:1-3               Gen 23:1-3             'will wail' G2875>H5594, 'weeping' G2799>H1058, 'earth' G1093>H776
+    both G5  H3   2/2   Ecclesiastes 3:2-6           Ecc 3:2-4              'will wail' G2875>H5594, 'weeping' G2799>H1058
+    LXX  G3  H-   2/3   Amos 7:17-8:2                Amos 7:17-8:2          'to commit sexual immorality.' πορνεύω G4203, 'to see' βλέπω G991, 'earth' γῆ G1093
+
+Rev 18:10  Standing afar off for the fear of her torment, saying, Alas, alas, that great city Babylon, that mighty city! for in one hour is thy judgment come.
+    both G3  H1   2/5   Exodus 20:19-21              Exo 20:19-21           'fear' G5401>H3374, 'afar' G3113>H7350, 'standing' G2476>H5975, 'i am coming' G2064>H935, 'saying:' G3004>H559
+    both G1  H5   1/3   Jeremiah 51:44-50            Jer 28:44-50           'afar' μακρόθεν G3113, 'babylon' Βαβυλών G897, 'standing' ἵστημι G2476   [the Greek lacks 1 of these 3 verses]
+    LXX  G2  H-   2/3   (no King James verse)        Esth 10:3g-3i          'hour' ὥρα G5610, 'judgment' κρίσις G2920, 'i am coming' ἔρχομαι G2064
+    HEB  G-  H2   4/5   Genesis 18:17-19             Gen 18:17-19           'mighty' G2478>H6099, 'judgment' G2920>H4941, 'great' G3173>H1419, 'i am coming' G2064>H935, 'saying:' G3004>H559
+    HEB  G-  H3   2/4   2 Kings 20:14-16             2Ki 20:14-16           'afar' G3113>H7350, 'babylon' G897>H894, 'i am coming' G2064>H935, 'saying:' G3004>H559
+    LXX  G4  H-   2/4   Genesis 14:5-7               Gen 14:5-7             'mighty' ἰσχυρός G2478, 'judgment' κρίσις G2920, 'i am coming' ἔρχομαι G2064, 'city' πόλις G4172
+
+Rev 18:11  And the merchants of the earth shall weep and mourn over her; for no man buyeth their merchandise any more:
+    LXX  G1  H-   2/2   2 Chronicles 1:16-2:1        2Chr 1:16-18           'merchants' ἔμπορος G1713, 'to buy' ἀγοράζω G59
+    HEB  G-  H1   2/3   Amos 8:6-8                   Amo 8:6-8              'to buy' G59>H7666, 'they mourn' G3996>H56, 'earth' G1093>H776
+    both G4  H2   2/2   2 Samuel 19:1-3              2Sa 19:1-3             'they mourn' G3996>H56, 'weeping' G2799>H1058
+    LXX  G2  H11  2/3   Isaiah 24:2-4                Isa 24:2-4             'to buy' ἀγοράζω G59, 'they mourn' πενθέω G3996, 'earth' γῆ G1093
+    both G6  H3   2/2   2 Samuel 13:36-38            2Sa 13:36-38           'they mourn' G3996>H56, 'weeping' G2799>H1058
+    LXX  G3  H-   1/2   Psalms 78:62-64              Ps 77:62-64            'they mourn' πενθέω G3996, 'weeping' κλαίω G2799
+
+Rev 18:12  The merchandise of gold, and silver, and precious stones, and of pearls, and fine linen, and purple, and silk, and scarlet, and all thyine wood, and all manner vessels of ivory, and all manner vessels of most precious wood, and of brass, and iron, and marble,
+    HEB  G11 H1   5/9   2 Chronicles 2:12-15         2Ch 2:13-15            'fine linen' G1039>H948, 'of purple cloth' G4209>H713, 'of iron' G4604>H1270, 'of bronze' G5475>H5178, 'stone' G3037>H68, 'tree' G3586>H6086
+    LXX  G1  H-   3/6   Daniel 2:35-37               DanTh 2:35-37          'of silver' ἄργυρος G696, 'as gold,' χρυσός G5557, 'of bronze' χαλκός G5475, 'of iron' σίδηρος G4604, 'stone' λίθος G3037, 'all' πᾶς G3956
+    both G10 H2   4/6   Exodus 25:2-5                Exo 25:2-4             'of purple cloth' G4209>H713, 'scarlet' G2847>H8144, 'of bronze' G5475>H5178, 'as gold,' G5557>H2091, 'of silver' G696>H3701, 'all' G3956>H3605
+    LXX  G2  H-   2/6   Daniel 2:43-45               DanTh 2:43-45          'of silver' ἄργυρος G696, 'as gold,' χρυσός G5557, 'of bronze' χαλκός G5475, 'of iron' σίδηρος G4604, 'stone' λίθος G3037, 'all' πᾶς G3956
+    HEB  G21 H3   2/4   Numbers 35:16-18             Num 35:16-18           'of iron' G4604>H1270, 'stone' G3037>H68, 'article' G4632>H3627, 'tree' G3586>H6086
+    HEB  G12 H4   4/6   Exodus 35:4-7                Exo 35:4-6             'of purple cloth' G4209>H713, 'scarlet' G2847>H8144, 'of bronze' G5475>H5178, 'as gold,' G5557>H2091, 'of silver' G696>H3701, 'all' G3956>H3605
+
+Rev 18:13  And cinnamon, and odours, and ointments, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.
+    both G1  H1   2/4   1 Chronicles 9:28-30         1Chr 9:28-30           'myrrh' μύρον G3464, 'finest flour' σεμίδαλις G4585, 'oil' ἔλαιον G1637, 'wine' οἶνος G3631
+    both G3  H2   2/3   Exodus 30:23-25              Exo 30:23-25           'myrrh' G3464>H4842, 'cinnamon' G2792>H7076, 'oil' G1637>H8081
+    LXX  G2  H-   2/3   Song of Solomon 4:13-15      Song 4:13-15           'cinnamon' κιννάμωμον G2792, 'myrrh' μύρον G3464, 'frankincense' Λίβανος G3030
+    HEB  G19 H3   2/7   Psalms 104:14-16             Psa 104:14-16          'frankincense' G3030>H3844, 'wine' G3631>H3196, 'myrrh' G3464>H8081, 'oil' G1637>H8081, 'cattle' G2934>H929, 'men' G444>H120
+    LXX  G4  H-   3/4   Proverbs 27:9-11             Prov 34:9-11           'myrrh' μύρον G3464, 'incense' θυμίαμα G2368, 'wine' οἶνος G3631, 'souls' ψυχή G5590
+    HEB  G-  H4   2/5   Ezekiel 16:18-20             Ezk 16:18-20           'finest flour' G4585>H5560, 'incense' G2368>H7004, 'myrrh' G3464>H8081, 'oil' G1637>H8081, 'of wheat' G4621>H3899
+
+Rev 18:14  And the fruits that thy soul lusted after are departed from thee, and all things which were dainty and goodly are departed from thee, and thou shalt find them no more at all.
+    both G4  H1   1/3   Psalms 10:15-17              Psa 10:15-17           'desire' G1939>H8378, 'were destroyed' G622>H6, 'was found' G2147>H4672
+    LXX  G1  H-   2/2   (no King James verse)        Sir 31:23-25           'bright' λαμπρός G2986, 'were destroyed' ἀπόλλυμι G622
+    both G10 H2   2/2   Psalms 112:10-113:2          Psa 112:10-113:2       'desire' G1939>H8378, 'were destroyed' G622>H6
+    LXX  G2  H-   2/3   (no King James verse)        Sir 30:23-25           'bright' λαμπρός G2986, 'were destroyed' ἀπόλλυμι G622, 'souls' ψυχή G5590
+    HEB  G11 H3   2/3   Proverbs 21:26-28            Pro 21:26-28           'desire' G1939>H8378, 'were destroyed' G622>H6, 'all' G3956>H3605
+    LXX  G3  H-   2/3   Isaiah 30:23-25              Isa 30:23-25           'sumptuous things' λιπαρός G3045, 'were destroyed' ἀπόλλυμι G622, 'all' πᾶς G3956
+
+Rev 18:15  The merchants of these things, which were made rich by her, shall stand afar off for the fear of her torment, weeping and wailing,
+    both G1  H2   1/3   Exodus 20:19-21              Exod 20:19-21          'afar' μακρόθεν G3113, 'fear' φόβος G5401, 'standing' ἵστημι G2476
+    HEB  G-  H1   2/3   Psalms 38:9-11               Psa 38:9-11            'merchants' G1713>H5503, 'afar' G3113>H7350, 'standing' G2476>H5975
+    LXX  G2  H-   1/2   Psalms 78:62-64              Ps 77:62-64            'they mourn' πενθέω G3996, 'weeping' κλαίω G2799
+    both G3  H3   2/2   2 Samuel 18:32-19:3          2Sam 19:2-4            'they mourn' πενθέω G3996, 'weeping' κλαίω G2799
+    both G4  H5   2/2   2 Samuel 13:36-38            2Sam 13:36-38          'they mourn' πενθέω G3996, 'weeping' κλαίω G2799
+    HEB  G-  H4   2/2   Proverbs 31:12-14            Pro 31:12-14           'merchants' G1713>H5503, 'afar' G3113>H4801
+
+Rev 18:16  And saying, Alas, alas, that great city, that was clothed in fine linen, and purple, and scarlet, and decked with gold, and precious stones, and pearls!
+    both G1  H1   4/5   2 Chronicles 3:5-7           2Chr 3:5-7             'adorned' χρυσόω G5558, 'precious' τίμιος G5093, 'gold' χρυσίον G5553, 'stone' λίθος G3037, 'great' μέγας G3173
+    both G8  H2   2/3   Exodus 26:29-32              Exo 26:29-31           'adorned' G5558>H6823, 'scarlet' G2847>H8144, 'gold' G5553>H2091
+    LXX  G2  H26  3/3   Esther 8:14-17               Esth 8:14-16           'purple' πορφυροῦς G4210, 'fine linen' βύσσινος G1039, 'saying:' λέγω G3004
+    HEB  G13 H3   4/4   2 Samuel 12:28-30            2Sa 12:28-30           'precious' G5093>H3368, 'stone' G3037>H68, 'gold' G5553>H2091, 'city' G4172>H5892
+    LXX  G3  H-   1/2   Esther 6:6-8                 Esth 6:6-8             'fine linen' βύσσινος G1039, 'having clothed themselves with' περιβάλλω G4016
+    LXX  G4  H-   3/3   Isaiah 3:21-23               Isa 3:21-23            'fine linen' βύσσινος G1039, 'scarlet' κόκκινος G2847, 'gold' χρυσίον G5553
+
+Rev 18:17  For in one hour so great riches is come to nought. And every shipmaster, and all the company in ships, and sailors, and as many as trade by sea, stood afar off,
+  * both G2  H1   3/4   Ezekiel 27:27-30             Ezk 27:28-30           'shipmaster' G2942>H2259, 'sea' G2281>H3220, 'standing' G2476>H5975, 'all' G3956>H3605
+    LXX  G1  H-   2/2   (no King James verse)        4Macc 7:1-3            'shipmaster' κυβερνήτης G2942, 'sailing' πλέω G4126
+    HEB  G-  H2   1/2   Deuteronomy 30:11-13         Deu 30:11-13           'afar' G3113>H7350, 'sea' G2281>H3220
+    LXX  G3  H-   3/4   (no King James verse)        1Macc 13:28-30         'sailing' πλέω G4126, 'sea' θάλασσα G2281, 'standing' ἵστημι G2476, 'all' πᾶς G3956
+    HEB  G-  H3   2/3   Jonah 1:5-7                  Jon 1:5-7              'shipmaster' G2942>H2259, 'sea' G2281>H3220, 'standing' G2476>H6965
+  * both G4  H8   2/3   Ezekiel 27:8-10              Ezek 27:8-10           'shipmaster' κυβερνήτης G2942, 'sea' θάλασσα G2281, 'all' πᾶς G3956
+
+Rev 18:18  And cried when they saw the smoke of her burning, saying, What city is like unto this great city!
+    both G1  H3   2/3   Isaiah 14:31-15:1            Isa 14:31-15:1         'smoke' καπνός G2586, 'he cried out' κράζω G2896, 'city' πόλις G4172
+    both G5  H1   2/2   Psalms 18:6-8                Psa 18:6-8             'smoke' G2586>H6227, 'he cried out' G2896>H7768
+    LXX  G2  H-   2/2   Psalms 86:7-9                Ps 85:7-9              'like' ὅμοιος G3664, 'he cried out' κράζω G2896
+    HEB  G-  H2   1/3   Judges 20:40-42              Jdg 20:40-42           'smoke' G2586>H6227, 'to see' G991>H6437, 'city' G4172>H5892
+    LXX  G3  H-   2/3   Isaiah 6:3-5                 Isa 6:3-5              'smoke' καπνός G2586, 'he cried out' κράζω G2896, 'saying:' λέγω G3004
+    LXX  G4  H-   1/2   Job 35:8-10                  Job 35:8-10            'like' ὅμοιος G3664, 'he cried out' κράζω G2896
+
+Rev 18:19  And they cast dust on their heads, and cried, weeping and wailing, saying, Alas, alas, that great city, wherein were made rich all that had ships in the sea by reason of her costliness! for in one hour is she made desolate.
+  * both G1  H1   2/5   Ezekiel 27:29-32             Ezek 27:29-32          'ships' πλοῖον G4143, 'he cried out' κράζω G2896, 'sea' θάλασσα G2281, 'heads' κεφαλή G2776, 'all' πᾶς G3956   [the Greek lacks 1 of these 3 verses]
+    LXX  G2  H-   3/6   Jeremiah 22:18-20            Jer 22:18-20           'woe' οὐαί G3759, 'he cried out' κράζω G2896, 'weeping' κλαίω G2799, 'sea' θάλασσα G2281, 'saying:' λέγω G3004, 'all' πᾶς G3956
+  * HEB  G-  H2   3/6   Ezekiel 27:33-35             Ezk 27:33-35           'i have grown rich' G4147>H6238, 'desolated' G2049>H8074, 'hour' G5610>H6256, 'sea' G2281>H3220, 'to cast' G906>H5307, 'all' G3956>H3605
+    LXX  G3  H-   1/2   (no King James verse)        DanOG 11:40-42         'ships' πλοῖον G4143, 'hour' ὥρα G5610
+    HEB  G-  H3   4/6   Psalms 104:25-27             Psa 104:25-27          'ships' G4143>H591, 'hour' G5610>H6256, 'sea' G2281>H3220, 'great' G3173>H1419, 'having' G2192>H369, 'all' G3956>H3605
+    both G5  H4   4/5   2 Samuel 19:1-3              2Sa 19:1-3             'they mourn' G3996>H56, 'weeping' G2799>H1058, 'city' G4172>H5892, 'all' G3956>H3605, 'saying:' G3004>H559
+
+Rev 18:20  Rejoice over her, thou heaven, and ye holy apostles and prophets; for God hath avenged you on her.
+    LXX  G1  H13  2/4   Psalms 96:9-11               Ps 95:9-11             'do you judge' κρίνω G2919, 'do rejoice' εὐφραίνω G2165, 'holy' ἅγιος G40, 'heaven' οὐρανός G3772
+    HEB  G-  H1   1/4   Psalms 35:23-25              Psa 35:23-25           'do rejoice' G2165>H8055, 'do you judge' G2919>H8199, 'judgment' G2917>H4941, 'god' G2316>H430
+    both G3  H7   3/3   1 Chronicles 16:31-33        1Chr 16:31-33          'do you judge' κρίνω G2919, 'do rejoice' εὐφραίνω G2165, 'heaven' οὐρανός G3772
+    both G9  H4   2/3   1 Chronicles 16:10-12        1Ch 16:10-12           'do rejoice' G2165>H8055, 'holy' G40>H6944, 'judgment' G2917>H4941
+    LXX  G4  H12  2/3   Zechariah 7:7-9              Zech 7:7-9             'do you judge' κρίνω G2919, 'judgment' κρίμα G2917, 'prophets' προφήτης G4396
+    LXX  G8  H11  2/3   1 Kings 3:27-4:2             1Kgs 3:28-4:2          'do you judge' κρίνω G2919, 'judgment' κρίμα G2917, 'god' θεός G2316
+
+Rev 18:21  And a mighty angel took up a stone like a great millstone, and cast it into the sea, saying, Thus with violence shall that great city Babylon be thrown down, and shall be found no more at all.
+    LXX  G1  H-   4/4   (no King James verse)        1Kgs 6:1a-1c           'to cast' βάλλω G906, 'stone' λίθος G3037, 'lifted up' αἴρω G142, 'great' μέγας G3173
+    HEB  G-  H1   3/4   Isaiah 13:13-15              Isa 13:13-15           'with violence' G3731>H5678, 'to cast' G906>H5307, 'was found' G2147>H4672, 'thus' G3779>H3651
+    LXX  G2  H-   2/3   (no King James verse)        1Macc 4:7-9            'with violence' ὅρμημα G3731, 'mighty' ἰσχυρός G2478, 'sea' θάλασσα G2281
+    HEB  G-  H2   2/3   Proverbs 21:22-24            Pro 21:22-24           'with violence' G3731>H5678, 'mighty' G2478>H1368, 'city' G4172>H5892
+    LXX  G3  H-   2/4   (no King James verse)        1Macc 4:30-32          'with violence' ὅρμημα G3731, 'mighty' ἰσχυρός G2478, 'lifted up' αἴρω G142, 'thus' οὕτως G3779
+    HEB  G-  H3   3/6   Ezekiel 32:11-13             Ezk 32:11-13           'mighty' G2478>H1368, 'babylon' G897>H894, 'to cast' G906>H5307, 'any longer,' G2089>H5750, 'thus' G3779>H3541, 'saying:' G3004>H559
+
+Rev 18:22  And the voice of harpers, and musicians, and of pipers, and trumpeters, shall be heard no more at all in thee; and no craftsman, of whatsoever craft he be, shall be found any more in thee; and the sound of a millstone shall be heard no more at all in thee;
+    LXX  G1  H-   2/2   (no King James verse)        Wis 14:18-20           'craft' τέχνη G5078, 'craftsmen' τεχνίτης G5079
+    HEB  G-  H1   2/3   Deuteronomy 24:5-7           Deu 24:5-7             'of a millstone' G3458>H7347, 'was found' G2147>H4672, 'all' G3956>H3605
+  * LXX  G2  H-   3/4   Ezekiel 26:13-15             Ezek 26:13-15          'musicians' μουσικός G3451, 'any longer,' ἔτι G2089, 'a voice' φωνή G5456, 'i heard' ἀκούω G191
+    HEB  G-  H2   2/2   2 Kings 22:6-8               2Ki 22:6-8             'craftsmen' G5079>H2796, 'was found' G2147>H4672
+    LXX  G3  H-   2/2   1 Chronicles 29:3-5          1Chr 29:3-5            'craftsmen' τεχνίτης G5079, 'any longer,' ἔτι G2089
+    HEB  G-  H3   2/3   1 Samuel 13:17-19            1Sa 13:17-19           'craftsmen' G5079>H2796, 'was found' G2147>H4672, 'all' G3956>H3605
+
+Rev 18:23  And the light of a candle shall shine no more at all in thee; and the voice of the bridegroom and of the bride shall be heard no more at all in thee: for thy merchants were the great men of the earth; for by thy sorceries were all nations deceived.
+  * both G1  H1   5/8   Jeremiah 25:10-12            Jer 25:10-12           'of a bridegroom' νυμφίος G3566, 'a bride' νύμφη G3565, 'of lamp' λύχνος G3088, '[the] light' φῶς G5457, 'a voice' φωνή G5456, 'nations' ἔθνος G1484
+  * both G9  H2   5/6   Jeremiah 16:8-10             Jer 16:8-10            'of a bridegroom' G3566>H2860, 'a bride' G3565>H3618, 'a voice' G5456>H6963, 'shining' G5316>H5869, 'all' G3956>H3605, 'nations' G1484>H5971
+    LXX  G2  H-   4/6   (no King James verse)        Bar 2:21-23            'of a bridegroom' νυμφίος G3566, 'a bride' νύμφη G3565, 'a voice' φωνή G5456, 'i heard' ἀκούω G191, 'earth' γῆ G1093, 'all' πᾶς G3956
+    both G3  H7   2/2   Exodus 25:36-39              Exod 25:36-38          'of lamp' λύχνος G3088, 'shining' φαίνω G5316
+    HEB  G-  H3   2/2   Numbers 8:1-3                Num 8:1-3              'of lamp' G3088>H5216, 'shining' G5316>H215
+    LXX  G4  H-   2/3   (no King James verse)        1Macc 9:37-39          'of a bridegroom' νυμφίος G3566, 'a bride' νύμφη G3565, 'great ones' μεγιστᾶνες G3175
+
+Rev 18:24  And in her was found the blood of prophets, and of saints, and of all that were slain upon the earth.
+    both G1  H1   2/4   Leviticus 6:30-7:3           Lev 7:1-3              'slain' σφάζω G4969, 'blood' αἷμα G129, 'holy' ἅγιος G40, 'all' πᾶς G3956
+    both G7  H2   1/3   Leviticus 9:12-14            Lev 9:12-14            'slain' G4969>H7819, 'blood' G129>H1818, 'was found' G2147>H4672
+    LXX  G2  H12  3/3   Ezekiel 23:37-39             Ezek 23:37-39          'slain' σφάζω G4969, 'blood' αἷμα G129, 'holy' ἅγιος G40
+    both G6  H5   2/3   Genesis 37:30-32             Gen 37:30-32           'slain' G4969>H7819, 'blood' G129>H1818, 'was found' G2147>H4672
+    both G5  H9   3/4   1 Samuel 14:30-32            1Sam 14:30-32          'slain' σφάζω G4969, 'blood' αἷμα G129, 'was found' εὑρίσκω G2147, 'earth' γῆ G1093
+    HEB  G-  H7   2/4   2 Chronicles 29:24-26        2Ch 29:24-26           'slain' G4969>H7819, 'prophets' G4396>H5030, 'blood' G129>H1818, 'all' G3956>H3605
+
+==============================================================================
+Checked against the list: 17 allusions listed for this chapter
+For each: the best place the listed passage reached by the Greek route and by the Hebrew route, looking down 30
+
+  Greek 10  Hebrew 23  Rev 18:2       Isa 21:9; 13:21-22; 34:11-15; Jer 50:39; 51:37
+                       at verse 2: Isaiah 34:14-16
+  Greek 26  Hebrew 2   Rev 18:3       Jer 51:7; 25:15-16, 27
+                       at verse 3: Jeremiah 25:15-17
+  not found            Rev 18:4       Jer 51:6, 9, 45; 50:8; Isa 48:20; 52:11
+  not found            Rev 18:5       Jer 51:9
+  Greek -   Hebrew 9   Rev 18:6       Jer 50:15, 29; 16:18; Ps 137:8
+                       at verse 6: Jeremiah 16:18-20
+  Greek 1   Hebrew 1   Rev 18:7       Isa 47:7-8
+                       at verse 7: Isaiah 47:6-9
+  not found            Rev 18:8       Isa 47:9; Jer 50:31, 34
+  Greek 1   Hebrew 1   Rev 18:9-19    Ezek 26:16-18; 27:1-36
+                       at verse 19: Ezekiel 27:29-32
+  Greek 5   Hebrew -   Rev 18:12-13   Ezek 27:12-24
+                       at verse 13: Ezekiel 27:16-18
+  not found            Rev 18:18      Ezek 27:32
+  Greek 1   Hebrew 1   Rev 18:19      Ezek 27:30
+                       at verse 19: Ezekiel 27:29-32
+  not found            Rev 18:20      Jer 51:48; Deut 32:43
+  Greek 23  Hebrew 10  Rev 18:21      Jer 51:63-64
+                       at verse 21: Jeremiah 47:1; 51:61-64
+  Greek 2   Hebrew -   Rev 18:22      Ezek 26:13; Isa 24:8
+                       at verse 22: Ezekiel 26:13-15
+  Greek 1   Hebrew 1   Rev 18:22-23   Jer 25:10; 7:34; 16:9
+                       at verse 23: Jeremiah 25:10-12
+  Greek -   Hebrew 25  Rev 18:23      Isa 23:8; 47:9; Nah 3:4
+                       at verse 23: Isaiah 23:8-10
+  not found            Rev 18:24      Jer 51:49
+
+Of 17 listed: 4 came first by one route or the other, 7 in the first five, 11 in the first 30, 6 not found.
+Within 10 places: 7 by the Greek route, 7 by the Hebrew route; 3 by the Greek route alone, 3 by the Hebrew route alone.
