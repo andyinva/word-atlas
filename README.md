@@ -183,6 +183,23 @@ Atlas's adaptation under CC BY.
 The Hebrew verse numbering is mapped to the King James's with
 STEPBible's TVTMS data (CC BY 4.0).
 
+## Testing a link between two verses
+
+Added 26 December 2026. `word_map/link_check.py` takes two verses of the
+Hebrew Old Testament and says which words they share, how rare those
+words are, whether they stand in the same order, how strong the link
+looks, and which other verses match as well or better.
+
+    cd ~/projects/word_atlas/word_map
+    ../venv/bin/python link_check.py Hag 1:14 Ezr 1:5
+    ../venv/bin/python link_check.py Hag 1:14 Zec 4:6 --words H5782 H7307
+    ../venv/bin/python link_check.py --file links.txt --report
+
+`--words` names the Strong's numbers the link is claimed to rest on.
+`--file` takes one link to a line (`Hag 1:14 | Zec 4:6 | H5782 H7307`).
+The verdict judges wording only; the meaning is for the reader to judge.
+It needs `words.db` (written by `runs_scan.py`) and changes nothing.
+
 ## Checking it
 
     python3 test_atlas.py
