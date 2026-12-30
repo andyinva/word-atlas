@@ -3389,6 +3389,9 @@ the foot of the page list, one page for each of the 39 books, shown at
 a chosen level from 5 (key parts only) to 1 (everything); on the
 command line it is `python atlas_map.py Ruth --level 3`; in a Hebrew
 book's dossier it is a page of its own after the pages about the book.
+The canon run stores that page, at level 3, in results.db as a page of
+the kind Map, so a packed dataset carries the 39 map pages and the
+Reader lists them under Map, each row opening its verses.
 
 Because the map counts in its own way, the same word can carry two
 numbers. Redeem (ga'al, H1350) in Ruth is 21 on the book page and 23 on

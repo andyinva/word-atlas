@@ -1712,6 +1712,98 @@ stick or the Reader finds it heavy, keep only the views the Reader
 draws, or store the windows once per book and view with the scores
 beside them.
 
+## The Reader catches up with 0.10.119 (plan, 2026-12-30)
+
+Where it stands. The Reader is at 0.3.26 (last commit 27 Oct 2026,
+matching GitHub). Its newest dataset is 0.10.117 (canon run 7, 27 Oct);
+none of December's work has reached it. Since then: the constellations
+in results.db were rewritten under run 7 with the overlap correction
+(35,831 sets, was 56,371), so run 7's pages and its sets now come from
+two different versions; the word map is in Word Atlas but not in
+results.db (the dossier keeps its map page out: to_results=False); and
+the Reader's copies of atlas_report.py, atlas_pages.py and atlas_usb.py
+are older than Word Atlas's (atlas_pack.py and atlas_results.py are the
+same). Its help still says keyness is "at least 10.8". An untracked
+exports/ folder (hebrew_echoes.py and .tsv) sits in its folder.
+
+Three stages, each ending in something Andrew can open.
+
+*A. A 0.10.119 dataset, with the map pages in it (Word Atlas only).*
+1. The map page's kind. The results writer takes a page's kind from the
+   first word of its title, and the map page's title is "Word map
+   [Ruth], level 3 and up", so it would be filed as a Word page. Give
+   the writer the kind "Map" for a page named map_... (or a kind on the
+   Report), and let the dossier write it (to_results=True). Level 3,
+   as in the dossier: Isaiah's page has 1,054 rows in 4 sections and
+   takes 1.4 s, so the 39 pages add a few MB and under a minute.
+2. The canon run, under 0.10.119 (run 8): atlas_query.py dossier all
+   --results. It writes the constellations too. Time it; then
+   atlas_results.py prune (keeps the newest two runs).
+3. What moved: atlas_results.py diff 7 8. Expected: the sets and the
+   new Map pages, no book page changed. Anything else is looked at
+   before packing.
+4. The pack: atlas_pack.py, which makes word_atlas_0.10.119_<date>.wadb.
+   Open it in the Reader as it is: the Map pages should appear in the
+   page list after the known kinds (it lists any kind it does not
+   know), and the Constellations tab shows the new sets.
+
+*Stage A done (30 Dec 2026).* A Report may name its own kind
+(atlas_report.Report.kind; the writer falls back on the title's first
+word), and atlas_map.book_page names "Map"; the dossier now writes the
+map page to results.db. Ruth's map page, tried in a scratch file, has
+4 sections and 562 verse links. Canon run 8 under 0.10.119: 33 minutes
+11 seconds, 66 dossiers, 35,831 sets. diff 7 8: 0 cells changed; the
+only new sections are the 156 tables of the 39 map pages; 5 rows in
+one run only are echo rows whose words are listed in another order
+(bowls, covers, dishes, spoons against covers, bowls ...; glean,
+vineyard, stranger), the same figures: a tie in the order of a
+"cited" row's words, not a change. Pack:
+reports/word_atlas_0.10.119_2026-12-30.wadb, 152.2 MB (2,230 pages, run
+8 only). Opened with the Reader's own reader_data: 39 Map pages, and
+Revelation's beginning, John and end first among its sets against the
+book. results.db holds runs 6, 7 and 8 (1,231 MB); prune is Andrew's
+call. Not yet looked at in the Reader's window.
+
+*B. Reader 0.3.27 (the Reader's repository).*
+5. Decide exports/: commit it as a Reader tool, or move it to Word
+   Atlas (Eval_data/), where the other results questions live.
+6. The shared modules from Word Atlas 0.10.119: atlas_report.py with
+   atlas_report_head.py (it now imports it), so a page saved from the
+   Reader carries the standard head; atlas_pages.py (the head prints
+   the version it reads there, now 0.10.74); atlas_usb.py (the drive
+   carries documentation/). Check what each brings in before copying.
+7. "Map" in the Reader's list of kinds, after Testament; the
+   Constellations help: keyness worked on the windows' overlap, at
+   least 10.8 over a testament and 3.84 in a book.
+8. test_reader.py on the new dataset; README's datasets list; version
+   0.3.27. Andrew commits, and puts the dataset on a GitHub release so
+   the Reader's start-up notice offers it.
+
+*Stage B done (30 Dec 2026), Reader 0.3.27, not committed.* Andrew
+opened the 0.10.119 pack in the Reader 0.3.26 window: the Map pages and
+the constellations show as they should. Then: atlas_report.py with
+atlas_report_head.py, atlas_pages.py and atlas_usb.py copied from Word
+Atlas 0.10.119 (atlas_results, atlas_pack, atlas_listed and the other
+USB files were already the same); Map in KINDS after Testament; the
+Constellations help gives keyness on the overlap, 10.8 over a
+testament and 3.84 in a book; a testament's count line says "against
+itself", as its norm box does; a newer dataset is named on a label of
+its own at the right of the status bar (it stays until one at least as
+new is opened), where before the next status message covered it.
+README: 0.10.119 in the examples, Map in the page kinds, the
+keyness floors, atlas_report_head.py in the files, dataset-0.10.119 in
+the list published, and a 0.3.27 entry. test_reader.py 35 of 35 (a new
+test for Map's place and the label). The 0.10.119 pack opened in the
+window, offscreen: groups Book, Chapter, Section, Word, Testament, Map
+(39), Compare. exports/ (hebrew_echoes.py and .tsv, 14 Dec) moved to the trash at
+Andrew's word. Left: the commit and the GitHub release.
+
+*C. Later: the map as the Reader's own.* A map page at another level,
+for a verse, a word or a pair, and the pictures (book bands, the 39 by
+39 grid) need the map's own tables in the pack (word_map.db is 51 MB;
+runs, intersections, meetings, echoes, echo links and levels), and a
+Word map tab in the Reader. Not before A and B are in use.
+
 ## 1.0
 
 **A test script (done 0.10.63).** test_atlas.py: smoke test of every

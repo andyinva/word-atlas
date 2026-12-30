@@ -148,6 +148,10 @@ class Report:
         self.sections = []
         self.started = time.perf_counter()
         self.timings = []       # (section title, start time), for --time
+        # The kind the results database files the page under; None takes the
+        # first word of the title (Book, Chapter ...).  A word map page says
+        # "Map" outright, since its title begins "Word map" (0.10.119)
+        self.kind = None
 
     def section(self, title, columns, note="", kind="table"):
         """Create, attach and return a new Section."""
@@ -476,7 +480,7 @@ CREATE TABLE IF NOT EXISTS pages (
     run_id      INTEGER NOT NULL REFERENCES runs(run_id),
     name        TEXT NOT NULL,           -- the report's file-safe name
     title       TEXT NOT NULL,
-    kind        TEXT NOT NULL,           -- Book, Chapter, Section, Passage, Word, Kin, Testament, Compare, Theme
+    kind        TEXT NOT NULL,           -- Book, Chapter, Section, Passage, Word, Kin, Testament, Compare, Theme, Map
     notes       TEXT NOT NULL DEFAULT ''
 );
 CREATE TABLE IF NOT EXISTS sections (
@@ -779,7 +783,7 @@ SCHEMA_NOTES = [
     ("pages", "run_id", "The run that wrote it (runs.run_id).", "integer"),
     ("pages", "name", "The page's file-safe name, as reports/<name>.txt would have it.", "text"),
     ("pages", "title", "The page's title as printed at its head.", "text"),
-    ("pages", "kind", "Book, Chapter, Section, Passage, Word, Kin, Testament, Compare or Theme.", "text"),
+    ("pages", "kind", "Book, Chapter, Section, Passage, Word, Kin, Testament, Compare, Theme or Map (a book's word map, 0.10.119).", "text"),
     ("pages", "notes", "The lines printed under the title, one per line.", "text"),
     ("sections", "", "One row per table on a page.", ""),
     ("sections", "section_id", "The table's number.", "integer"),
@@ -1431,7 +1435,7 @@ class ResultsWriter:
                                    (run_id, report.title)).fetchone()
         if existing:
             return existing[0]
-        kind = report.title.split(" ")[0]
+        kind = getattr(report, "kind", None) or report.title.split(" ")[0]
         cur = self.db.execute("INSERT INTO pages (run_id, name, title, kind, notes) VALUES (?, ?, ?, ?, ?)",
                               (run_id, report.name, report.title, kind, "\n".join(report.notes)))
         page_id = cur.lastrowid

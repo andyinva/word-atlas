@@ -135,6 +135,7 @@ class WordMap:
         level = max(1, min(5, int(level)))
         report = Report(f"map_{book.lower().replace(' ', '_')}_level{level}",
                         f"Word map [{book}], level {level} and up")
+        report.kind = "Map"          # filed as a Map page in results.db, not a Word page
         report.notes.append(
             f"The word map of {book}: what the book repeats, what stands together in it, and where it meets "
             f"the rest of the Old Testament.  Shown: parts rated {level} ({LEVEL_WORDS[level]}) or higher; "

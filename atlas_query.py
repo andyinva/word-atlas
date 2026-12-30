@@ -250,10 +250,10 @@ def dossier(atlas, book_name, brief=False, writer=None, run_id=None):
     # the home map, and the words whose home (or second home) it is
     add(testament_slice(atlas, book))
     # The word map of the book, after the pages about the book as a whole.
-    # It goes into the dossier's text only, not into results.db: the Reader
-    # does not know this kind of page yet, and its dataset is left as it was.
+    # Since 0.10.119 it goes into results.db too, filed under the kind Map,
+    # so the pack carries it and the Reader lists it after its known kinds.
     if with_map:
-        add(atlas_map.book_page(book, DOSSIER_MAP_LEVEL), to_results=False)
+        add(atlas_map.book_page(book, DOSSIER_MAP_LEVEL))
     # The book against each of its two chief partners, chapter against
     # chapter: the companion to 4b and the synopsis
     for partner in partners:
