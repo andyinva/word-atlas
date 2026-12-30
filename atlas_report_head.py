@@ -311,6 +311,11 @@ def check(path):
             top = [next(f, "") for _ in range(400)]
     except (OSError, UnicodeDecodeError) as problem:
         return problems + [f"could not be read: {problem}"]
+    if name.lower().endswith(".csv"):
+        # a comma-separated report carries its head as lines begun with "# ", so a
+        # spreadsheet can start its import below it; the head is read without them
+        top = [line[2:] if line.startswith("# ") else line[1:] if line.startswith("#") else line
+               for line in top]
     text = "".join(top)
     if "Written by: " not in text:
         problems.append("the head does not say which program file wrote it (Written by)")

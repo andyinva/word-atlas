@@ -1,6 +1,6 @@
 # Schema of results.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The Reader's dataset opened out of its pack: the results as the Reader reads them.
 - **File:** `word_atlas_reader/datasets/results.db` (inside the program folders)

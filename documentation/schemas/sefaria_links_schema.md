@@ -1,6 +1,6 @@
 # Schema of sefaria_links.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** Pairs of passages that Sefaria's library cites together.
 - **File:** `word_atlas/sefaria_links.db` (inside the program folders)

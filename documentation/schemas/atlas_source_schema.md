@@ -1,6 +1,6 @@
 # Schema of atlas_source.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** Word Atlas's own Bible text: the King James with its Strong's tags and the translations free of copyright, taken once out of Bible Search Lite's bibles.db.
 - **File:** `word_atlas/atlas_source.db` (inside the program folders)

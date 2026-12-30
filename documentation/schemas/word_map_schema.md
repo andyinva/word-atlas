@@ -1,10 +1,10 @@
 # Schema of word_map.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The word map: runs, intersections, meetings, echoes, their levels, and the words and verses that have a place in it.
 - **File:** `word_atlas/word_map/word_map.db` (inside the program folders)
-- **Size:** 50.7 MB, last changed 2026-12-15 10:32
+- **Size:** 50.7 MB, last changed 2026-12-25 17:41
 - **Written by:** word_map/map_build.py
 - **Needed by:** the word map
 - **In git:** no, built
@@ -16,14 +16,14 @@ Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afr
 | Table | Rows | Columns | What it holds |
 |---|---:|---:|---|
 | `about` | 13 | 2 | When the map was built and how big each part is. |
-| `echo_links` | 24,844 | 17 | One row for each pair of verses of different books joined by an echo. |
-| `echo_places` | 34,217 | 7 | Every verse where each echo stands. |
-| `echoes` | 12,519 | 14 | One row for each echo: a rare phrase or word shared between books. |
-| `intersections` | 13,416 | 31 | One row for each book and pair of families that meet in it again and again. |
-| `map_words` | 180,267 | 14 | The Hebrew words that have a place in the map, with which part they belong to. |
-| `meetings` | 230,153 | 8 | Every place in the Old Testament where a stored pair of families stands close. |
+| `echo_links` | 24,840 | 17 | One row for each pair of verses of different books joined by an echo. |
+| `echo_places` | 34,227 | 7 | Every verse where each echo stands. |
+| `echoes` | 12,526 | 14 | One row for each echo: a rare phrase or word shared between books. |
+| `intersections` | 13,383 | 31 | One row for each book and pair of families that meet in it again and again. |
+| `map_words` | 180,251 | 14 | The Hebrew words that have a place in the map, with which part they belong to. |
+| `meetings` | 229,978 | 8 | Every place in the Old Testament where a stored pair of families stands close. |
 | `members` | 8,530 | 7 | Every Strong's number and the family it belongs to. |
-| `runs` | 9,760 | 29 | One row for each book and word family the book uses at least 3 times and above the Old Testament rate.  strong = 1 marks a run. |
+| `runs` | 9,753 | 29 | One row for each book and word family the book uses at least 3 times and above the Old Testament rate.  strong = 1 marks a run. |
 | `verse_map` | 22,926 | 13 | One row for each verse with a place in the map: what crosses it, and its crossroads score. |
 
 ## Table `about`
@@ -45,7 +45,7 @@ CREATE TABLE about (item text, value text)
 
 One row for each pair of verses of different books joined by an echo.
 
-24,844 rows.
+24,840 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -79,7 +79,7 @@ CREATE TABLE echo_links (book_a text, book_no_a integer, chapter_a integer, vers
 
 Every verse where each echo stands.
 
-34,217 rows.
+34,227 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -102,7 +102,7 @@ CREATE TABLE echo_places (echo_id integer, book text, book_no integer, chapter i
 
 One row for each echo: a rare phrase or word shared between books.
 
-12,519 rows.
+12,526 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -130,7 +130,7 @@ CREATE TABLE echoes (echo_id integer, kind text, n integer, families text, words
 
 One row for each book and pair of families that meet in it again and again.
 
-13,416 rows.
+13,383 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -176,7 +176,7 @@ CREATE TABLE intersections (pair_id integer, book text, book_no integer, family_
 
 The Hebrew words that have a place in the map, with which part they belong to.
 
-180,267 rows.
+180,251 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -207,7 +207,7 @@ CREATE TABLE map_words (word_no integer, book text, book_no integer, chapter int
 
 Every place in the Old Testament where a stored pair of families stands close.
 
-230,153 rows.
+229,978 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -255,7 +255,7 @@ CREATE TABLE members (root text, family text, word text, hebrew text, english te
 
 One row for each book and word family the book uses at least 3 times and above the Old Testament rate.  strong = 1 marks a run.
 
-9,760 rows.
+9,753 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|

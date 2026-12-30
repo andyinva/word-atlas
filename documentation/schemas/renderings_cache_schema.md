@@ -1,6 +1,6 @@
 # Schema of renderings_cache.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The learned pairings of each translation's words with the King James.
 - **File:** `word_atlas/renderings_cache.db` (inside the program folders)

@@ -1,6 +1,6 @@
 # Schema of strongs.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** A kept build of the atlas under a label: the same tables as atlas.db, kept so that two builds can be compared.
 - **File:** `word_atlas/builds/strongs.db` (inside the program folders)

@@ -1,10 +1,10 @@
 # Schema of results.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The Reader's dataset opened out of its pack: the results as the Reader reads them.
 - **File:** `word_atlas_reader/datasets/word_atlas_0.10.115_2026-10-26.wadb > results.db` (inside the program folders, in the newest .wadb pack)
-- **Size:** 149.3 MB, last changed 2026-12-15 16:42
+- **Size:** 149.3 MB, last changed 2026-12-30 14:07
 - **Written by:** the Reader, from a .wadb pack
 - **Needed by:** the Reader
 - **In git:** no

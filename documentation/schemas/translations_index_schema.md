@@ -1,6 +1,6 @@
 # Schema of translations_index.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** An index of the English translations, for the translations layer.
 - **File:** `word_atlas/translations_index.db` (inside the program folders)

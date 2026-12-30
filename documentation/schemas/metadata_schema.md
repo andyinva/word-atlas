@@ -1,6 +1,6 @@
 # Schema of metadata.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** What is known about the books: their kind, dates, sections, named passages, sources.  Kept by hand through the program.
 - **File:** `word_atlas/metadata.db` (inside the program folders)

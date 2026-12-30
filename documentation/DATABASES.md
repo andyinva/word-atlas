@@ -1,12 +1,12 @@
 # The databases of Word Atlas and the Word Atlas Reader
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 Every database file found under the two program folders, with its schema in `documentation/schemas/`.
 
 | Database | Program | Size | Tables | What it holds | Written by | Schema |
 |---|---|---:|---:|---|---|---|
-| `word_atlas/atlas.db` | Word Atlas | 189.6 MB | 18 | The atlas itself: every count the pages are made from (words, books, chapters, neighbors, echoes, shadows, themes). | build_atlas.py | [atlas_schema.md](schemas/atlas_schema.md) |
+| `word_atlas/atlas.db` | Word Atlas | 189.8 MB | 18 | The atlas itself: every count the pages are made from (words, books, chapters, neighbors, echoes, shadows, themes). | build_atlas.py | [atlas_schema.md](schemas/atlas_schema.md) |
 | `word_atlas/atlas_source.db` | Word Atlas | 188.5 MB | 6 | Word Atlas's own Bible text: the King James with its Strong's tags and the translations free of copyright, taken once out of Bible Search Lite's bibles.db. | atlas_source.py make | [atlas_source_schema.md](schemas/atlas_source_schema.md) |
 | `word_atlas/cross_references.db` | Word Atlas | 12.8 MB | 2 | The OpenBible cross references between verses. | openbible_import.py | [cross_references_schema.md](schemas/cross_references_schema.md) |
 | `word_atlas/lxx.db` | Word Atlas | 184.7 MB | 6 | The original-language layer: the Septuagint, STEPBible's Greek New Testament (TAGNT) and Hebrew Old Testament (TAHOT), word by word, with the older word families. | build_lxx.py, build_gnt.py, build_tahot.py | [lxx_schema.md](schemas/lxx_schema.md) |

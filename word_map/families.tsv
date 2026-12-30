@@ -395,7 +395,7 @@ H398	H398	0	H398					810	אָכַל	[idiom] at all, burn up, consume, devour(-er
 H399	H398	1	H399 > H398	corresponding to	aramaic	0.54		7	אֲכַל	[phrase] accuse, devour, eat.
 H400	H398	1	H400 > H398	from	yes	0.27		43	אֹכֶל	eating, food, meal(-time), meat, prey, victuals.
 H401	H401	0	H401	from	yes		override, hedged	1	אֻכָל	Ucal.
-H402	H402	0	H402	feminine of	yes		override	18	אׇכְלָה	consume, devour, eat, food, meat.
+H402	H398	1	H402 > H398	feminine of	yes	1.00	override	18	אׇכְלָה	consume, devour, eat, food, meat.
 H403	H403	0	H403	from	yes			18	אָכֵן	but, certainly, nevertheless, surely, truly, verily.
 H404	H404	0	H404					1	אָכַף	crave.
 H405	H404	1	H405 > H404	from	yes	0.00		1	אֶכֶף	hand.
@@ -2484,7 +2484,7 @@ H2512	H2505B	1	H2512 > H2505B	from	yes	1.00	override	1	חַלֻּק	smooth.
 H2513	H2505	2	H2513 > H2506 > H2505	feminine of	yes	0.27		23	חֶלְקָה	field, flattering(-ry), ground, parcel, part, piece of land 
 H2513B	H2505B	1	H2513B > H2505B			0.31	override	6	חֶלְקָה	flatteries
 H2514	H2505B	1	H2514 > H2505B	feminine from	yes	0.00	override	1	חֲלַקָּה	flattery.
-H2515	H2515	0	H2515	feminine of	yes		override	1	חֲלֻקָּה	division.
+H2515	H2505	1	H2515 > H2505	feminine of	yes	0.44	override	1	חֲלֻקָּה	division.
 H2516	H2516	0	H2516	patronymically from	yes		name	1	חֶלְקִי	Helkites.
 H2517	H2517	0	H2517	from	yes		name	1	חֶלְקַי	Helkai.
 H2518	H2518	0	H2518				name	34	חִלְקִיָּה	Hillkiah.
@@ -3931,8 +3931,8 @@ H3972	H3972	0	H3972	form of	yes		override, hedged	32	מְאוּמָה	fault, [ph
 H3973	H3988	1	H3973 > H3988	from	yes	1.00		1	מָאוֹס	refuse.
 H3974	H215	1	H3974 > H215	from	yes	0.23		19	מָאוֹר	bright, light.
 H3975	H3975	0	H3975	participle of	yes			1	מְאוּרָה	den.
-H3976	H3976	0	H3976	from	yes		override	15	מֹאזֵן	balances.
-H3977	H3976	1	H3977 > H3976	corresponding to	aramaic	1.00		1	מֹאזֵן	balances.
+H3976	H239	1	H3976 > H239	from	yes	0.00		15	מֹאזֵן	balances.
+H3977	H239	2	H3977 > H3976 > H239	corresponding to	aramaic	0.00		1	מֹאזֵן	balances.
 H3978	H398	1	H3978 > H398	from	yes	0.20		30	מַאֲכָל	food, fruit, (bake-)meat(-s), victual.
 H3979	H398	1	H3979 > H398	from	yes	0.35		4	מַאֲכֶלֶת	knife.
 H3980	H398	1	H3980 > H398	from	yes	0.00	override	2	מַאֲכֹלֶת	fuel.
@@ -5234,7 +5234,7 @@ H5286	H5286	0	H5286					1	נָעַר	yell.
 H5287	H5287	0	H5287	identical with	yes		override, hedged	11	נָעַר	shake (off, out, self), overthrow, toss up and down.
 H5288	H5288	0	H5288	from	yes		override	239	נַעַר	babe, boy, child, damsel (from the margin), lad, servant, yo
 H5289	H5289	0	H5289	from	yes		override	1	נַעַר	young one.
-H5290	H5290	0	H5290	from	yes		override	4	נֹעַר	child, youth.
+H5290	H5288	1	H5290 > H5288	from	yes	0.22	override	4	נֹעַר	child, youth.
 H5291	H5288	1	H5291 > H5288	feminine of	yes	0.74		63	נַעֲרָה	damsel, maid(-en), young (woman).
 H5292	H5292	0	H5292	the same as	yes		name	4	נַעֲרָה	Naarah, Naarath.
 H5293	H5293	0	H5293	from	yes		name	1	נַעֲרַי	Naarai.
@@ -5857,7 +5857,7 @@ H5899	H5892	1	H5899 > H5892	from	yes	0.23		8	עִיר הַתְּמָרִים	the
 H5900	H5900	0	H5900	from	yes		name	1	עִירוּ	Iru.
 H5901	H5901	0	H5901	from	yes		name	1	עִירִי	Iri.
 H5902	H5902	0	H5902	from	yes		name	2	עִירָם	Iram.
-H5903	H5903	0	H5903	from	yes		override	10	עֵירֹם	naked(-ness).
+H5903	H6174	1	H5903 > H6174	from	yes	0.33	override	10	עֵירֹם	naked(-ness).
 H5905	H5905	0	H5905				name	2	עִיר שֶׁמֶשׁ	Irshemesh.
 H5906	H5906	0	H5906	from	yes		name	2	עַיִשׁ	Arcturus.
 H5907	H5907	0	H5907				name	7	עַכְבּוֹר	Achbor.
@@ -7749,7 +7749,7 @@ H7774	H7774	0	H7774	from	yes		name	1	שׁוּעָא	Shua.
 H7775	H7768	2	H7775 > H7773 > H7768	feminine of	yes	0.49		11	שַׁוְעָה	crying.
 H7776	H7776	0	H7776	the same as	yes		override	7	שׁוּעָל	fox.
 H7777	H7777	0	H7777	the same as	yes		name	2	שׁוּעָל	Shual.
-H7778	H7778	0	H7778	participle of	yes		override	37	שׁוֹעֵר	doorkeeper, porter.
+H7778	H8179	1	H7778 > H8179	participle of	yes	0.00	override	37	שׁוֹעֵר	doorkeeper, porter.
 H7779	H7779	0	H7779					4	שׁוּף	break, bruise, cover.
 H7780	H7780	0	H7780	from	yes		name	2	שׁוֹפָךְ	Shophach.
 H7781	H7781	0	H7781	patronymic from	yes		name	1	שׁוּפָמִי	Shuphamite.
@@ -8047,7 +8047,7 @@ H8078	H8074	1	H8078 > H8074	from	yes	1.00		2	שִׁמָּמוֹן	astonishment.
 H8079	H8079	0	H8079	from	yes		hedged	1	שְׂמָמִית	spider.
 H8080	H8080	0	H8080					5	שָׁמַן	become (make, wax) fat.
 H8081	H8080	1	H8081 > H8080	from	yes	0.12		193	שֶׁמֶן	anointing, [idiom] fat (things), [idiom] fruitful, oil(-ed),
-H8082	H8082	0	H8082	from	yes		override	10	שָׁמֵן	fat, lusty, plenteous.
+H8082	H8080	1	H8082 > H8080	from	yes	0.31		10	שָׁמֵן	fat, lusty, plenteous.
 H8083	H8083	0	H8083	from	yes		override, hedged	109	שְׁמֹנֶה	eight(-een, -eenth), eighth.
 H8084	H8083	1	H8084 > H8083	from	yes	0.28		38	שְׁמֹנִים	eighty(-ieth), fourscore.
 H8085	H8085	0	H8085					1160	שָׁמַע	[idiom] attentively, call (gather) together, [idiom] careful
@@ -8342,7 +8342,7 @@ H8371	H8371	0	H8371					2	שָׁתַת	be laid, set. t
 H8372	H8372	0	H8372					13	תָּא	(little) chamber.
 H8373	H8373	0	H8373					2	תָּאַב	long.
 H8374	H8374	0	H8374	identical with	yes		override, hedged	1	תָּאַב	abhor.
-H8375	H8375	0	H8375	from	yes		override	1	תַּאֲבָה	longing.
+H8375	H8373	1	H8375 > H8373	from	yes	0.51	override	1	תַּאֲבָה	longing.
 H8376	H8376	0	H8376					2	תָּאָה	point out.
 H8377	H8377	0	H8377	from	yes			2	תְּאוֹ	wild bull (ox).
 H8378	H183	1	H8378 > H183	from	yes	0.29		20	תַּאֲוָה	dainty, desire, [idiom] exceedingly, [idiom] greedily, lust(

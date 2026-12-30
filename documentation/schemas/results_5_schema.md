@@ -1,6 +1,6 @@
 # Schema of results.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** An earlier results.db, kept so that runs can be compared with the newest.
 - **File:** `word_atlas/reports/history15/results.db` (inside the program folders)

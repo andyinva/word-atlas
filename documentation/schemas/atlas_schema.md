@@ -1,10 +1,10 @@
 # Schema of atlas.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The atlas itself: every count the pages are made from (words, books, chapters, neighbors, echoes, shadows, themes).
 - **File:** `word_atlas/atlas.db` (inside the program folders)
-- **Size:** 189.6 MB, last changed 2026-10-26 14:01
+- **Size:** 189.8 MB, last changed 2026-12-25 19:58
 - **Written by:** build_atlas.py
 - **Needed by:** Word Atlas
 - **In git:** no, built
@@ -23,11 +23,11 @@ Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afr
 | `ngrams` | 106,402 | 5 |  |
 | `pairs` | 704,352 | 5 |  |
 | `settings` | 19 | 2 |  |
-| `theme` | 1 | 16 |  |
+| `theme` | 2 | 16 |  |
 | `theme_problem` | 0 | 3 |  |
-| `theme_strip` | 1,189 | 16 |  |
+| `theme_strip` | 2,378 | 16 |  |
 | `theme_term` | 0 | 4 |  |
-| `theme_verse` | 225 | 13 |  |
+| `theme_verse` | 277 | 13 |  |
 | `tokens` | 789,814 | 7 |  |
 | `verses` | 31,102 | 9 |  |
 | `word_book` | 58,464 | 9 |  |
@@ -174,7 +174,7 @@ CREATE TABLE settings      (key TEXT PRIMARY KEY, value TEXT)
 
 ## Table `theme`
 
-1 rows.
+2 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -236,7 +236,7 @@ CREATE TABLE theme_problem (
 
 ## Table `theme_strip`
 
-1,189 rows.
+2,378 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -302,7 +302,7 @@ CREATE TABLE theme_term (
 
 ## Table `theme_verse`
 
-225 rows.
+277 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|

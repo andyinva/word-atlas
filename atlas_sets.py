@@ -25,7 +25,11 @@ Srikant 1994) with the atlas's own measures of chance.
     lift        support / expected
     keyness     Dunning's G2 of the support against the expected count
                 (the binomial form, as everywhere else in the atlas), the
-                sort order and a second floor
+                sort order and a second floor.  At the window scale it is
+                worked on the counts divided by the windows' overlap (how
+                many windows hold an average verse, about WINDOW_SIZE),
+                since a passage in ten overlapping windows is one trial,
+                not ten
 
 A set is kept when its support, places, lift and keyness clear the
 floors below, and a set of size n is tried only when every one of its
@@ -178,8 +182,13 @@ MIN_LIFT = {2: 3.0, 3: 10.0, 4: 30.0, 5: 30.0}
 # book's units is at least this many times its rate over the testament
 MIN_CONCENTRATION = 3.0
 
-# Dunning's G2 at the 0.1% level: the second floor, and the sort order
-MIN_KEYNESS = 10.8
+# Dunning's G2: the second floor, and the sort order.  0.1% (10.8) over a
+# testament; 5% (3.84) in a book (0.10.119).  Once the windows' overlap is
+# taken out (keyness() below) a book has only about a tenth as many separate
+# trials as windows, and at 0.1% most books kept almost nothing (Revelation
+# lost its beginning and end inclusio); the places floor still asks for a
+# book's set in at least three separate places
+MIN_KEYNESS = {"testament": 10.8, "book": 3.84}
 
 # The largest set searched
 MAX_SIZE = 5
@@ -220,6 +229,12 @@ def root_key(root):
     """Canonical order of roots: Hebrew before Greek, then by number (H7 before H1285)."""
     m = re.match(r"^([HG])(\d+)", root)
     return (m.group(1) == "G", int(m.group(2)), root) if m else (True, 10 ** 9, root)
+
+
+def keyness(observed, expected, units):
+    """Dunning's G2 for a scope's units, worked on counts divided by the units' overlap."""
+    f = getattr(units, "overlap", 1.0) or 1.0
+    return g2(observed / f, expected / f, units.n / f)
 
 
 def g2(observed, expected, units):
@@ -382,6 +397,13 @@ class Units:
                 self.spans.append((book, first[1], first[2], last[1], last[2]))
                 self.unit_verses.append(g)
         self.n = len(self.spans)
+        # How many units hold an average verse.  Windows that move a verse at
+        # a time overlap: one passage stands in up to `window` of them, so
+        # its counts are not that many separate trials.  Keyness is worked on
+        # the counts divided by this (0.10.119; before, the overlapping counts
+        # made nearly every set clear the floor).  1 for the verse and chapter.
+        held = len({i for g in self.unit_verses for i in g})
+        self.overlap = (sum(len(g) for g in self.unit_verses) / held) if held and scale == "window" else 1.0
         # Each root's mask: built from the verses' roots
         self.masks = {}
         for u, g in enumerate(self.unit_verses):
@@ -474,8 +496,10 @@ class TestamentNormSearch:
     Gives the same kept, tried and mark_kinds as SetSearch.
     """
 
-    def __init__(self, units, testament_search, min_support, min_places, log=None):
+    def __init__(self, units, testament_search, min_support, min_places, log=None,
+                 min_keyness=MIN_KEYNESS["book"]):
         self.units = units
+        self.min_keyness = min_keyness
         self.testament = testament_search
         self.min_support = min_support
         self.min_places = min_places
@@ -506,8 +530,8 @@ class TestamentNormSearch:
                 lift = support / expected if expected else 0.0
                 if lift < MIN_CONCENTRATION:
                     continue
-                key = g2(support, expected, self.units.n)
-                if key < MIN_KEYNESS:
+                key = keyness(support, expected, self.units)
+                if key < self.min_keyness:
                     continue
                 places = self.places(mask)
                 if places < self.min_places:
@@ -530,8 +554,10 @@ class SetSearch:
         search.run()          # search.kept[size] = [WordSet, ...] sorted by keyness
     """
 
-    def __init__(self, units, min_support, min_places=1, shares=None, max_size=MAX_SIZE, log=None):
+    def __init__(self, units, min_support, min_places=1, shares=None, max_size=MAX_SIZE, log=None,
+                 min_keyness=MIN_KEYNESS["testament"]):
         self.units = units
+        self.min_keyness = min_keyness
         self.min_support = min_support
         self.min_places = min_places
         self.max_size = max_size
@@ -563,8 +589,8 @@ class SetSearch:
         lift = support / expected
         if lift < MIN_LIFT.get(len(roots), MIN_LIFT[max(MIN_LIFT)]):
             return None
-        key = g2(support, expected, self.units.n)
-        if key < MIN_KEYNESS:
+        key = keyness(support, expected, self.units)
+        if key < self.min_keyness:
             return None
         places = self.places(mask)
         if places < self.min_places:
@@ -779,6 +805,7 @@ class ScopeResult:
         self.units = Units(text, self.books, self.vocab, scale, window)
         self.min_support = MIN_SUPPORT[self.kind]
         self.min_places = MIN_PLACES[self.kind] if min_places is None else min_places
+        self.min_keyness = MIN_KEYNESS[self.kind]
         log(f"{self.scope}: {self.units.n:,} units ({self.unit_name()}), {len(self.vocab)} roots of the "
             f"{self.testament} Testament ({len(self.by_nomination)} by nomination)")
         if norms is None:
@@ -788,9 +815,11 @@ class ScopeResult:
             log(f" norm {norm}:")
             if norm == "testament" and self.kind == "book":
                 parent = self.testament_search(text, self.testament, scale, window, self.vocab, log)
-                search = TestamentNormSearch(self.units, parent, self.min_support, self.min_places, log=log)
+                search = TestamentNormSearch(self.units, parent, self.min_support, self.min_places, log=log,
+                                             min_keyness=self.min_keyness)
             else:
-                search = SetSearch(self.units, self.min_support, self.min_places, log=log)
+                search = SetSearch(self.units, self.min_support, self.min_places, log=log,
+                                   min_keyness=self.min_keyness)
             search.run()
             if self.kind == "testament":
                 # Kept for the books of this testament, measured against it
@@ -843,7 +872,9 @@ class ScopeResult:
             "least " + ", ".join(f"{v:g} for {k}" for k, v in sorted(MIN_LIFT.items())) + " roots",
             f"  against the testament (a book's second norm): the testament's sets, expected = the book's units x "
             f"the set's rate over the testament, lift (the concentration) at least {MIN_CONCENTRATION:g}",
-            f"  keyness: Dunning's G2 of support against expected, at least {MIN_KEYNESS}; the sort order",
+            f"  keyness: Dunning's G2 of support against expected, at least {MIN_KEYNESS['testament']} over a testament and "
+            f"{MIN_KEYNESS['book']} in a book; the sort order; "
+            f"at the window scale worked on the counts divided by the windows' overlap",
             f"  a set of n roots is tried only when all its sets of n - 1 were kept; at most {MAX_SIZE} roots",
             f"  phrase: the roots inside one formula run (formulas of 2 to 5 adjacent units, joined where they "
             f"overlap) in more than {PHRASE_SHARE:.0%} of the units",

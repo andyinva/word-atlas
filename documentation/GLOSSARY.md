@@ -1,6 +1,6 @@
 # Glossary of Word Atlas
 
-Written by `document_databases.py` for Word Atlas 0.10.118 on 2026-12-15. Do not edit: it is written afresh each time. The terms are kept in `atlas_report_head.py` (TERMS) and the column headings in `atlas_help.py` (COLUMN_HELP).
+Written by `document_databases.py` for Word Atlas 0.10.119 on 2026-12-30. Do not edit: it is written afresh each time. The terms are kept in `atlas_report_head.py` (TERMS) and the column headings in `atlas_help.py` (COLUMN_HELP).
 
 A report's head gives each term in one short line. This file gives every term in full.
 

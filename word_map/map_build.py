@@ -253,7 +253,7 @@ def main():
 
     # ---- and the reports against the report standard ---------------------------------
     folder = os.path.join(head.REPORTS_DIR, "word_map")      # where every word map report is written
-    reports = sorted(n for n in os.listdir(folder) if n.endswith(".txt")) if os.path.isdir(folder) else []
+    reports = sorted(n for n in os.listdir(folder) if n.endswith((".txt", ".csv"))) if os.path.isdir(folder) else []
     lacking = {n: head.check(os.path.join(folder, n)) for n in reports}
     lacking = {n: p for n, p in lacking.items() if p}
     print(f"--- report standard: {len(reports) - len(lacking)} of {len(reports)} report files conform")

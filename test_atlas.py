@@ -1324,7 +1324,9 @@ def test_themes(atlas, only):
 def test_sets(only):
     """
     The constellations (atlas_sets.py, 0.10.110 and 0.10.111): a small
-    book keeps a set known to be there; the regnal formula of Kings is a
+    book keeps a set known to be there (Esther's Jews with the kingdom,
+    against its testament: since 0.10.119 the 127 provinces, three places
+    in 158 overlapping windows, is too thin to keep against the book); the regnal formula of Kings is a
     phrase and "the rest of the acts ... written" a frame; Deuteronomy
     against its testament holds statutes, commandments and keep, which it
     cannot show against itself; Revelation's opening and close come out as
@@ -1335,11 +1337,11 @@ def test_sets(only):
     import tempfile
     import atlas_report
     import atlas_sets
-    names = ("sets: Esther keeps the 127 provinces (hundred, twenty) as a set, marked a phrase",
+    names = ("sets: Esther against its testament keeps the Jews with the kingdom (Jews, kingdom)",
              "sets: the regnal formula is a phrase and 'the rest of the acts' (rest, written, book) a frame",
              "sets: a pair that keeps its order (rest, written) stays a constellation",
              "sets: Deuteronomy against its testament holds statutes, commandments and keep",
-             "sets: Revelation's beginning, John, word and end are flagged an inclusio",
+             "sets: Revelation's beginning, John and end are flagged an inclusio",
              "sets: a set with a larger one of the same support is folded under it",
              "sets: the tables are written, and a second write of the scope replaces the first")
     if only and not any(only in n for n in names):
@@ -1356,8 +1358,8 @@ def test_sets(only):
     esther = atlas_sets.ScopeResult(text, "Esther", "window", log=lambda *_: None)
     name = names[0]
     if not only or only in name:
-        found = find(esther, {"H3967", "H6242"}, "book")
-        ok = bool(found) and found[0].kind == "phrase" and found[0].places >= 3
+        found = find(esther, {"H3064", "H4438"}, "testament")
+        ok = bool(found) and found[0].kind == "constellation" and found[0].places >= 3
         report(name, ok, f"support {found[0].support}, {found[0].places} places, lift {found[0].lift:.1f}"
                if found else "not found")
     name = names[1]
@@ -1390,7 +1392,8 @@ def test_sets(only):
     name = names[4]
     rev = atlas_sets.ScopeResult(text, "Revelation", "window", log=lambda *_: None)
     if not only or only in name:
-        frame = find(rev, {"G746", "G2491", "G3056", "G5056"}, "book")
+        # beginning, John and end (0.10.119: "word" joined them while the overlap inflated the keyness)
+        frame = find(rev, {"G746", "G2491", "G5056"}, "book")
         ok = bool(frame) and frame[0].inclusio and frame[0].closed
         report(name, ok, ("; ".join(atlas_sets.span_text(st) for st in frame[0].stretches)
                           + f", span {frame[0].span} chapters") if frame else "not found")
@@ -2362,6 +2365,27 @@ def test_housekeeping(only):
                 except py_compile.PyCompileError as e:
                     bad.append(f"{fn}: {str(e).splitlines()[-1]}")
         report(name, not bad, "; ".join(bad))
+
+    # A comma-separated report carries the standard head as lines begun with "# "
+    # (cuts_both_ways.py, 25 Dec 2026); the check reads it there, and still finds a lack
+    name = "housekeeping: a comma-separated report's head is checked"
+    if not only or only in name:
+        import tempfile
+        import atlas_report_head as rhead
+        problems = []
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "trial_report.csv")
+            top = rhead.ReportHead(title="A trial", script=__file__, holds="One row.", terms=["family"],
+                                   examples=[("test_atlas.py", "run the tests")])
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("\n".join("# " + line for line in top.lines(path)) + "\nentry,word\n1,H1\n")
+            if rhead.check(path):
+                problems.append("the head is not found: " + "; ".join(rhead.check(path)))
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("entry,word\n1,H1\n")
+            if not rhead.check(path):
+                problems.append("a file with no head passes")
+        report(name, not problems, "; ".join(problems))
 
 
 # --- main -----------------------------------------------------------------------------------

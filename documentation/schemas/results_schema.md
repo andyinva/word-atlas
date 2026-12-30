@@ -1,10 +1,10 @@
 # Schema of results.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The results: every page of every run as rows, the heat tables, the constellations, and notes on its own schema.  The Reader's dataset is packed from it.
 - **File:** `word_atlas/reports/results.db` (inside the program folders)
-- **Size:** 870.2 MB, last changed 2026-12-15 16:14
+- **Size:** 870.2 MB, last changed 2026-12-30 14:02
 - **Written by:** atlas_query.py dossier all --results, atlas_heat.py, atlas_sets.py
 - **Needed by:** Word Atlas; the Reader, as a .wadb pack
 - **In git:** no, built
@@ -36,9 +36,9 @@ Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afr
 | `theme_strip` | 1,189 | 16 | Every theme's strip: one row per chapter of the canon in order, with the counts, the lift per chapter and the colour to draw, all worked out by the main program. |
 | `theme_term` | 0 | 4 | A theme's companion terms, by Strong's number and root; not searched yet. |
 | `theme_verse` | 225 | 13 | Every verse of every theme with its role, in canonical order. |
-| `word_set_members` | 339,252 | 4 | Each root of each set, so every set holding one root can be found. |
-| `word_set_windows` | 603,722 | 6 | The stretches of text behind each set: its units, joined where they follow one another, each a verse range to open. |
-| `word_sets` | 112,742 | 23 | The constellations (atlas_sets.py): sets of two to five roots that occur together in one stretch of text far more often than their separate rates predict, found by the frequent itemset search; a set whose roots stand inside one formula in most of its units is kept as a phrase instead. |
+| `word_set_members` | 283,796 | 4 | Each root of each set, so every set holding one root can be found. |
+| `word_set_windows` | 521,733 | 6 | The stretches of text behind each set: its units, joined where they follow one another, each a verse range to open. |
+| `word_sets` | 92,202 | 23 | The constellations (atlas_sets.py): sets of two to five roots that occur together in one stretch of text far more often than their separate rates predict, found by the frequent itemset search; a set whose roots stand inside one formula in most of its units is kept as a phrase instead. |
 
 ## Table `cells`
 
@@ -722,7 +722,7 @@ CREATE TABLE theme_verse(
 
 Each root of each set, so every set holding one root can be found.
 
-339,252 rows.
+283,796 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -746,7 +746,7 @@ CREATE TABLE word_set_members (
 
 The stretches of text behind each set: its units, joined where they follow one another, each a verse range to open.
 
-603,722 rows.
+521,733 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|
@@ -774,7 +774,7 @@ CREATE TABLE word_set_windows (
 
 The constellations (atlas_sets.py): sets of two to five roots that occur together in one stretch of text far more often than their separate rates predict, found by the frequent itemset search; a set whose roots stand inside one formula in most of its units is kept as a phrase instead.
 
-112,742 rows.
+92,202 rows.
 
 | Column | Type | Key | Meaning |
 |---|---|---|---|

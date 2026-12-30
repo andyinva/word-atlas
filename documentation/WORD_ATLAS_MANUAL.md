@@ -1,6 +1,6 @@
 # Word Atlas: The Manual
 
-For version 0.10.118. Andrew Hopkins, with Claude.
+For version 0.10.119. Andrew Hopkins, with Claude.
 
 This is the one document for Word Atlas. It replaces the cheat sheet,
 the long README and the paper called "Tuning the Rules", and it gathers
@@ -3017,7 +3017,20 @@ the others). A set occurs in a window when every one of its roots has a
 token there. Its **support** is the number of windows it occurs in; its
 **expected** count is the windows times the product of each root's share
 of the windows; its **lift** is support over expected, and its keyness
-is Dunning's G2 of the two, the sort order. The roots that may take part
+is Dunning's G2 of the two, the sort order. Because the windows overlap,
+one passage stands in up to ten of them, and its ten windows are one
+trial, not ten. So the G2 is worked on the counts divided by the
+overlap: the number of windows that hold an average verse, a little
+under ten in most books. Before this was done, the overlapping counts
+made the G2 about ten times too large, and nearly every set that met
+the other floors cleared the G2 floor as well. Lift is not changed by
+it, since both its counts are divided alike. A book has only about a
+tenth as many separate windows as overlapping ones, so a book's floor is
+set at 5% rather than 0.1%: at 0.1% most books kept almost nothing, and
+the places floor still asks for a book's set in three separate places.
+The correction (0.10.119) cut the sets kept from 56,371 to 35,831: a
+testament keeps 11,273 of its 14,402, a book against its testament
+12,222 of 16,292, and a book against itself 12,336 of 25,677. The roots that may take part
 are the 600 commonest content Strong's numbers of the testament with at
 least 40 verses, without the particles listed at the head of the module,
 and every root **nominated** by a stored word list (ransom, rest,
@@ -3025,7 +3038,8 @@ character, mercy and truth, fruit, flesh) or a theme's companion terms,
 whatever its frequency; the report names the nominated roots.
 A set is kept when it reaches the floors (support 20 windows over a
 testament and 8 in a book; lift 3 for pairs, 10 for triples, 30 for four
-and five; G2 10.8) and gathers in at least 6 separate **places** over a
+and five; G2 10.8 over a testament, the 0.1% level, and 3.84 in a book,
+the 5% level) and gathers in at least 6 separate **places** over a
 testament, 3 in a book (its windows joined where they touch). A set of n
 roots is tried only when all its sets of n - 1 were kept, so the counts
 fall from size to size and the search stops where it stops paying.
@@ -3052,7 +3066,7 @@ report prints the closed sets, each with the smaller sets folded under
 it. A set's **span** is the chapters from its first stretch to its last,
 and a set whose every stretch lies in the first or last 15% of a book,
 with one at each end, is flagged an **inclusio**: Revelation's
-beginning, John, word and end, in chapters 1, 20 to 21 and 22.
+beginning, John and end, in chapters 1, 20 to 21 and 22.
 
 ```
 python atlas_sets.py Old
@@ -5865,6 +5879,19 @@ the Bible as rows, from a packed dataset, and `EvidenceBrief` and
 `atlas_brief.py --evidence` read the briefs back from it alone. The brief
 gains one key, the length of each echo's phrase (`words`), and its sets are
 ordered by keyness and then by set number. No page changes.
+
+**0.10.119.** The word map (section 28j) joins the program: the Hebrew
+text counted by the corrected word families, its runs, intersections
+and echoes, a Word map page for each book of the Old Testament in the
+window and in a Hebrew book's dossier, and the known cases checked on
+every rebuild. Every report carries the standard head and is written to
+its kind's folder under reports/; a comma-separated report carries the
+head as lines begun with "# ". The manuals and the database schemas
+move to documentation/, and a USB drive carries them. The
+constellations' keyness (section 28e) is worked on the counts divided
+by the windows' overlap, with a floor of 3.84 in a book and 10.8 over a
+testament: 35,831 sets are kept where 56,371 were. Book pages do not
+change; the Reader shows the new sets with the next pack.
 
 **0.10.117.** The form the text has (section 28g): `lexicon_forms` gains
 `translit_text`, `script_text` and `attested_share`; beside a number the

@@ -1,10 +1,10 @@
 # Schema of words.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The word map's word table: one row for every Hebrew word of the Old Testament with its family.
 - **File:** `word_atlas/word_map/words.db` (inside the program folders)
-- **Size:** 32.0 MB, last changed 2026-12-15 10:32
+- **Size:** 32.0 MB, last changed 2026-12-25 17:41
 - **Written by:** word_map/runs_scan.py
 - **Needed by:** the word map
 - **In git:** no, built

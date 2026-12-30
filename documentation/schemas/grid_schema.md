@@ -1,6 +1,6 @@
 # Schema of grid.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** A database of the grid experiment (grid_eval_test), kept apart from the program.
 - **File:** `word_atlas/grid_eval_test/grid.db` (inside the program folders)

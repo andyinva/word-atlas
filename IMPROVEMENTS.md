@@ -7,7 +7,7 @@ with the version that carried them. Add to it whenever a review or a
 conversation raises something; the manual's version history records
 what shipped, this records what has not.
 
-Last updated 2026-10-27, at version 0.10.118.
+Last updated 2026-12-30, at version 0.10.119.
 
 ## Standing work
 
@@ -3349,6 +3349,33 @@ against chance would be stored, when there is a proximity.db.
    cuts that Andrew undid (14, 67, 91). Andrew has marked 14 of the 107
    cuts (11 kept, 3 undone); the list is in
    Review_of_the_first_107_cuts.odt.
+   *The 107 tried both ways (25 Dec 2026).* word_map/cuts_both_ways.py
+   builds the families once as they stand and once for each of the 107
+   with that one line turned round (about 30 seconds, eight builds at a
+   time), and writes reports/word_map/cuts_both_ways_report.csv: the
+   word's family both ways, the words and uses that change company (not
+   merely the head), the other side, the meetings within 10 words, the
+   top books, what Andrew decided and Claude's view from the review. The
+   head is carried as "# " lines; atlas_report_head.check reads a .csv
+   that way and map_build.py checks .csv reports too. First figures: 97
+   cuts move words when turned round, 10 change nothing (the review's
+   "no effect" entries and six whose words another line or rule keeps
+   apart); 85 of the not-yet-read cuts move words; only 14 have the two
+   sides standing within 10 words at all, most at midbar (28) and
+   dever (6) with davar, both kept, and shever (6), undone. Entry 35
+   (kharaf "reproach"), called "no effect now" in the review, moves 2
+   words when undone.
+   *Andrew's decisions of 25 Dec 2026.* Two more cuts undone by switch
+   (39 moznayim "scales", 97 shamen "fat"), and six moved to a better
+   family: 9 okhlah to akhal "eat", 29 chaluqqah to chalaq "divide", 58
+   no'ar to na'ar "boy", 64 erom to arom "naked", 94 sho'er to sha'ar
+   "gate", 106 ta'avah to ta'av "long for". Of the 107: 11 kept, 5
+   undone, 6 changed, 85 not yet read. The map rebuilt: 13,383
+   intersections (was 13,414), 229,978 meetings; 31 of 31 checks hold.
+   Sho'er now meets sha'ar 9 times within 10 words and okhlah meets
+   akhal 4 times, as one family's runs. The join Claude suggested at 69
+   (atsav "idol" to atsav "fashion", H6087B) was declined: Andrew keeps
+   atsav "idol" as cut, in a family of its own.
    *Still to do here.* Andrew to skim the first 107 cuts and put a #
    before any he disagrees with. Ish, isha and enosh are one family for
    now (anash "be sick" is cut away): keep or split? Families whose
@@ -3610,6 +3637,25 @@ against chance would be stored, when there is a proximity.db.
    page yet. New Testament dossiers are unchanged. On a copy: Ruth's
    brief dossier gains a page of 134 lines (5 runs, 26 intersections,
    29 crossroads verses, 34 echo links); the Jude dossier test passes.
+   *The first 107 cuts settled (25 Dec 2026).* With cuts_both_ways.py's
+   report in hand Claude went through all 107 again: 83 right as they
+   stand, 11 with no effect either way (6, 33, 35, 43, 65, 66, 67, 80,
+   85, 87, 96), 13 for a decision. Andrew accepted all eight changes,
+   made in place in family_overrides.tsv with a dated note. Moved: 9
+   okhlah "food" to akhal "eat" (H402 to H398); 29 chaluqqah
+   "division" to chalaq "divide" (H2515 to H2505); 58 no'ar "youth" to
+   na'ar "boy" (H5290 to H5288); 94 sho'er "gatekeeper" to sha'ar
+   "gate" (H7778 to H8179); 106 ta'avah "longing" to ta'av "long for"
+   (H8375 to H8373, new since the first look). Joined: 64 erom to arom,
+   both "naked" (H5903 to H6174). Undone, as switches set off: 39
+   moznayim "scales" back with azan "weigh" (cut-39-moznayim-scales),
+   97 shamen "fat" back with shaman "grow fat" (cut-97-shamen-fat).
+   On a copy: exactly 9 words change family (the eight and H3977, a
+   second form of "scales"), 97 uses in all; total uses unchanged at
+   299,592; no two-headed family; corrections 652, switches 16 on and
+   6 off; the map's checks 31 of 31. Left as they are: 69 atsav "idol"
+   and 77 par'ah "leaders; locks" (Andrew's call, none made). To look
+   at: 53, why nechoshet "bronze" is not with nachush "bronze".
 2. **Families for the whole atlas (waiting on 1).**  Whether families.tsv,
    once reviewed, should replace root_families in lxx.db (atlas_morph.py),
    since every page that counts by family would change.
@@ -3650,8 +3696,28 @@ against chance would be stored, when there is a proximity.db.
    constellation pairs only 184 can be asked about here (1,027 have no
    strong run, 19 pair a run with a name, 5 fall in one family), and 64
    of those are found. Open: whether the map should keep 10 words, add a
-   second window, or add the verse as a second test; whether the
-   constellations' keyness should be corrected for the overlap.
+   second window, or add the verse as a second test (to be settled by
+   a blind reading sheet of pairs found only at 10 words, only by a
+   unit, and by both, in Ruth, Hosea and Isaiah).
+   *The constellations' keyness corrected (30 Dec 2026).* atlas_sets.py
+   works G2 at the window scale on the counts divided by the windows'
+   overlap (Units.overlap, how many windows hold an average verse: 9.46
+   in Esther, about 10 in a long book). At the old floor of 10.8
+   everywhere this left books almost bare (a book against itself 1,680
+   of 25,677; Revelation and Hosea none; the Apriori rule drops every
+   larger set whose pair fails), so Andrew chose MIN_KEYNESS by scope:
+   10.8 (0.1%) over a testament, 3.84 (5%) in a book. Rerun into
+   results.db under run 7: 35,831 sets (was 56,371): testament 11,273
+   of 14,402, book against its testament 12,222 of 16,292, book
+   against itself 12,336 of 25,677; of each scope's top 20 before, 67%
+   are kept on average. Kept: Revelation's beginning, John and end (an
+   inclusio; "word" no longer joins them), Deuteronomy's oxen, clean and
+   unclean. Lost: Esther's 127 provinces (hundred, twenty; 17 windows in
+   3 places, G2 2.4 against the book). The two tests that named them
+   now ask for the triple at Revelation and for Esther's Jews with the
+   kingdom against its testament. The Reader sees the new sets only
+   with the next pack. The old results.db was backed up before the
+   rerun (scratchpad, not kept).
 6. **Common words.**  Section B leaves out words under a lift of 3 (amar
    "said" stood near everything).  Check whether a stop list or a
    weighting does better.
@@ -3727,9 +3793,56 @@ against chance would be stored, when there is a proximity.db.
     idea, and Scripture Motifs: see what each can take from or give to
     this phase before building anything twice.
 
+## Link check: testing a claimed link (added 2026-12-26)
+
+These improvements have been added. They came out of checking the echo
+tables of the Echo-Forward translation: some links rested on one common
+word, and some lists left out verses that had both of the words claimed.
+`echoes_scan.py` finds echoes; nothing tested one brought to it.
+
+**Added:** `word_map/link_check.py` (needs `words.db`; changes nothing).
+
+- Two verses in, a verdict out: NO SHARED WORDS, CLAIM NOT MET, COMMON
+  WORDS ONLY, ONE WORD ONLY, RARE WORD, STRONG, FAIR or COMMON PHRASE.
+- The shared word families, each with its Strong's number, Hebrew,
+  transliteration and the number of verses it stands in.
+- Whether the shared words stand together in the same order.
+- Other verses that match as well or better, or that have all the
+  claimed words.
+- `--words` for the claimed words, `--file` for many links, `--report`
+  for a report to the report standard (reports/word_map/).
+
+**Limits:** Hebrew only; no Greek or New Testament links. The limits for
+the verdicts (COMMON 1000, RARE 6, FAIR 30) are set at the top of the
+script and are a first guess, to be tuned on more links.
+
+**Open:** no test in test_atlas.py yet; not yet in the Word Atlas window.
+
+## Future: link check in the word map and Word Atlas (noted 2026-12-26)
+
+Not started. `map_build.py` does not run `link_check.py`; today it is run
+by hand. Stages, in order:
+
+1. **Use it by hand** on real links, and note each verdict you disagree
+   with. `word_map/link_tests.txt` holds a first set.
+2. **Tune the verdict rules** until they agree with your judgment on
+   about 30 to 50 links. Known weakness: very common words (in over 1000
+   verses) are ignored, even when several are shared and stand in order.
+   Ruth 2:11 with Genesis 12:1 (father, land, kindred, go, say) rates
+   only ONE WORD ONLY; Jonah 3:9 with Joel 2:14 (FAIR) may be rated low.
+3. **Add it to `map_build.py`** after `echoes_scan.py`, so every echo
+   link in word_map.db carries a verdict that can be filtered on. Not
+   before stage 2: a weak rule would label every link in the map.
+4. **Show the verdict in the Word Atlas window.**
+
+**Separate, later:** stage 3 grades only links the map already has. The
+map keeps rare words and phrases, so links made of common words are not
+in it. Finding those needs a new scan, to be started once the rules are
+trusted. Also open: a test for link_check.py in test_atlas.py.
+
 ## DONE
 
-2026-10-03 the repository public with 0.10.37 pushed. 0.10.108 the USB window's fresh pack made by atlas_pack.py itself, and offered only for a newer run (Reader 0.3.19). 0.10.107 the USB drive carries Bible Search Lite and its bibles.db when ticked, and its installer installs it (Reader 0.3.18). 0.10.106 no button narrower than its label (the style's fixed minimum removed, fit_buttons), Rebuild atlas beside the Build box; the Reader's least width brought to about 770 pixels (Reader 0.3.17). 0.10.105 the Atlas tab's notes, section notes and footers wrap to the visible width of the page pane. 0.10.104 one run per pack (--latest-only the default, --all-runs to keep every run); atlas_results.py prune (keep the newest two runs, vacuum), suggested by the canon-wide rerun from the third run; ATTRIBUTION.md says the pack as a whole is non-commercial. 0.10.103 the sources table (results.db, the pack, schema_notes) from ATTRIBUTION.md, the adaptation wording in the OpenBible and Sefaria footers, the Septuagint's license confirmed; the Reader's About box shows the table (Reader 0.3.14). 0.10.102 the USB installer's install report (install_report.txt, installed_files.json, --check), a built Reader finding its source folder for the drive and its datasets kept off it; the Reader's updates from GitHub (Reader 0.3.13). 0.10.101 the heat strips in the results file: atlas_heat.py writes heat_strips, heat_windows and heat_spots on every run, run_heat.py --all draws every word list and a fifth report of every context and voice so it fills them for every book and strip, and Eval_data/ransom_rest_report.py reads its strip tables from them (the same windows as the run of 2026-10-18); schema_notes; atlas_pack.py carries the named passages and the King James text with its tags, packs no other file, and refuses a results file without schema_notes; book pages gain 7v and 7p from the grammar layer (atlas_morph.py, now run by the two builders; atlas_grammar.py); section 5's "deepest at" prints '.' for a word with no deepest chapter; two guards; the canon-wide rerun of the dossiers. 0.10.100 run_heat.py --all (every book). 0.10.99 run_heat.py --one (the four text reports in one file) and --no-svg. 0.10.98 run_heat.py's fourth report (heat_<book>_names); number labels by whole words and the Hebrew teens counted once; "divine" renamed "mercy and truth". 0.10.97 the word-list strips counted from lxx.db with the gloss rules (they agree with the trial spot for spot); spots sharing half a window joined. 0.10.96 atlas_heat.py --names (nations, persons, home, numbers; date and feast marks), --norm group and group:NAME, the four word-list strips with --families (atlas_feelings.py lists, metadata.db word_lists); the counting rules in atlas_pos.py, filled by the two builders; three guards. 0.10.95 test_atlas.py: a guard that pos_experiment.py's numbers and dates add up to the number words of every book (skipped when lxx.db has no filled pos column); no page changes. 0.10.94 build_tahot.py: the Aramaic function words that stand alone are stop words (825 tokens in Daniel 2 to 7, Ezra 4 to 7 and Jeremiah 10:11 had been stored as content words); no page reads the Hebrew text's stop flag yet, so no table changes (five book pages compared line for line); it takes `python3 build_tahot.py`, then `python3 atlas_pos.py`; the trial tools atlas_pos.py, pos_experiment.py and word_code_experiment.py came in beside it (see the parts of speech section). 0.10.93 the USB window's lines kept within the pane (the Choose button was pushed out of sight); bibles.db no longer offered for the drive. 0.10.92 atlas_source.py: Word Atlas's own Bible text taken out of bibles.db (the King James, its tags, the translations free of copyright), read first by every build and carried by the USB drive. 0.10.91 openbible_import.py, the cross references refreshed from the source (written in another session as 0.10.88 and joined to this line of work here). 0.10.90 a Reader bundle takes every program file in the Reader's folder, not a fixed list. 0.10.89 the drive's installer puts the Reader's dataset in the Reader's own datasets folder; the drive guard offline and without the disk flush. 0.10.88 the Workbench a tab of the window, the Reader's tools on its own Tools tab, and a USB drive that installs either program with its data on Windows or Linux (atlas_usb.py). 0.10.87 the idiom question sets the Greek-held rows apart and counts distinct echoes. 0.10.86 the divine name and shall folded in the translations matcher, the best pair named, the Greek-confirmed pairs out of the idiom tally, content words beside 'whole in Greek'. 0.10.85 atlas_dist.py and the Install menu: bundles for a new install of the Reader or of Word Atlas. 0.10.84 the Workbench, every command under one menu. 0.10.83 the translations numbered another way remapped by trial against TVTMS's Hebrew, Latin and Greek maps; the index built on 33 translations. 0.10.82 the reviewer's read of 0.10.81 (articles counted when shared, common-stock runs, 'cited, N roots' rows); the copyrighted translations excluded. 0.10.81 the rabbinic library's pairs as a second web (sefaria_links.py; the cited column and footers on 4 and 6; `atlas_results.py cited`). 0.10.80 the other English translations as witnesses to the English echoes (atlas_translations.py; translations and families columns on 4 and 4f; `atlas_results.py idiom`). 0.10.79 4f's 'whole in Greek', articles stepped over, root counts. 0.10.78 4f's three-way Greek test. 0.10.77 4f's listed four-word echoes; `atlas_results.py unlisted`, a results query that samples the unlisted echo rows for grading by hand. 0.10.76 listings counted once, 4 and 4e reconciled, three-word Greek runs on listed pairs. 0.10.75 the cross references as a check on the echo tables (listed column, footers, results question). 0.10.74 the packed file named after its run. 0.10.73 atlas_pack.py and the Word Atlas Reader (its own repository). 0.10.72 figure-like text columns right-aligned. 0.10.71 the window's double-click crash. 0.10.70 the results questions refined, the seams acted on, 7d's no-rest decline. 0.10.69 atlas_results.py. 0.10.68 the reporting module and the results database. 0.10.67 page lengths in the list, section list on cross-book pages. 0.10.66 contents by line in dossiers, section lists on book pages. 0.10.65 the cross-book control, the Rest-row Delta, five word counts mended. 0.10.64 cross-book sections. 0.10.63 test_atlas.py. 0.10.62 content-word grade, seams footer, lemma keys read in the tokens' form. 0.10.61 one-word gaps bridged in 4e. 0.10.60 4f. 0.10.59 build_gnt files words by King James verse; the unconfirmed footer from the echoes table. 0.10.58 the layer's first review (grade, unmapped Rahlfs verses, unconfirmed-by-Greek footer). 0.10.57 the Septuagint layer: 1e, 1f, 4e; the Compare page's refrains tie broken by the phrase. 0.10.56 the names test mended (first-word tail, en dash). 0.10.55 the TAHOT imported; 1c and 7d for the Old Testament. 0.10.54 the names test counted once; --time. 0.10.53 1d's run ceiling. 0.10.52 the canon-wide read's four fixes. 0.10.51 the Greek New Testament imported (build_gnt.py); tags
+2026-10-03 the repository public with 0.10.37 pushed. 0.10.119 (2026-12-30) the word map joined to Word Atlas (word_map/: the corrected families, runs, intersections and echoes of the Hebrew, map pages in the window and in Hebrew dossiers, 31 known cases checked on every build), the report standard (atlas_report_head.py, reports/ by kind, .csv reports with their head as "# " lines), the manuals and database schemas in documentation/ and carried by the USB drive, cuts_both_ways.py (the first 107 family cuts tried kept and undone), and the constellations' keyness worked on the windows' overlap (5% floor in a book, 0.1% in a testament; 35,831 sets, was 56,371). 0.10.108 the USB window's fresh pack made by atlas_pack.py itself, and offered only for a newer run (Reader 0.3.19). 0.10.107 the USB drive carries Bible Search Lite and its bibles.db when ticked, and its installer installs it (Reader 0.3.18). 0.10.106 no button narrower than its label (the style's fixed minimum removed, fit_buttons), Rebuild atlas beside the Build box; the Reader's least width brought to about 770 pixels (Reader 0.3.17). 0.10.105 the Atlas tab's notes, section notes and footers wrap to the visible width of the page pane. 0.10.104 one run per pack (--latest-only the default, --all-runs to keep every run); atlas_results.py prune (keep the newest two runs, vacuum), suggested by the canon-wide rerun from the third run; ATTRIBUTION.md says the pack as a whole is non-commercial. 0.10.103 the sources table (results.db, the pack, schema_notes) from ATTRIBUTION.md, the adaptation wording in the OpenBible and Sefaria footers, the Septuagint's license confirmed; the Reader's About box shows the table (Reader 0.3.14). 0.10.102 the USB installer's install report (install_report.txt, installed_files.json, --check), a built Reader finding its source folder for the drive and its datasets kept off it; the Reader's updates from GitHub (Reader 0.3.13). 0.10.101 the heat strips in the results file: atlas_heat.py writes heat_strips, heat_windows and heat_spots on every run, run_heat.py --all draws every word list and a fifth report of every context and voice so it fills them for every book and strip, and Eval_data/ransom_rest_report.py reads its strip tables from them (the same windows as the run of 2026-10-18); schema_notes; atlas_pack.py carries the named passages and the King James text with its tags, packs no other file, and refuses a results file without schema_notes; book pages gain 7v and 7p from the grammar layer (atlas_morph.py, now run by the two builders; atlas_grammar.py); section 5's "deepest at" prints '.' for a word with no deepest chapter; two guards; the canon-wide rerun of the dossiers. 0.10.100 run_heat.py --all (every book). 0.10.99 run_heat.py --one (the four text reports in one file) and --no-svg. 0.10.98 run_heat.py's fourth report (heat_<book>_names); number labels by whole words and the Hebrew teens counted once; "divine" renamed "mercy and truth". 0.10.97 the word-list strips counted from lxx.db with the gloss rules (they agree with the trial spot for spot); spots sharing half a window joined. 0.10.96 atlas_heat.py --names (nations, persons, home, numbers; date and feast marks), --norm group and group:NAME, the four word-list strips with --families (atlas_feelings.py lists, metadata.db word_lists); the counting rules in atlas_pos.py, filled by the two builders; three guards. 0.10.95 test_atlas.py: a guard that pos_experiment.py's numbers and dates add up to the number words of every book (skipped when lxx.db has no filled pos column); no page changes. 0.10.94 build_tahot.py: the Aramaic function words that stand alone are stop words (825 tokens in Daniel 2 to 7, Ezra 4 to 7 and Jeremiah 10:11 had been stored as content words); no page reads the Hebrew text's stop flag yet, so no table changes (five book pages compared line for line); it takes `python3 build_tahot.py`, then `python3 atlas_pos.py`; the trial tools atlas_pos.py, pos_experiment.py and word_code_experiment.py came in beside it (see the parts of speech section). 0.10.93 the USB window's lines kept within the pane (the Choose button was pushed out of sight); bibles.db no longer offered for the drive. 0.10.92 atlas_source.py: Word Atlas's own Bible text taken out of bibles.db (the King James, its tags, the translations free of copyright), read first by every build and carried by the USB drive. 0.10.91 openbible_import.py, the cross references refreshed from the source (written in another session as 0.10.88 and joined to this line of work here). 0.10.90 a Reader bundle takes every program file in the Reader's folder, not a fixed list. 0.10.89 the drive's installer puts the Reader's dataset in the Reader's own datasets folder; the drive guard offline and without the disk flush. 0.10.88 the Workbench a tab of the window, the Reader's tools on its own Tools tab, and a USB drive that installs either program with its data on Windows or Linux (atlas_usb.py). 0.10.87 the idiom question sets the Greek-held rows apart and counts distinct echoes. 0.10.86 the divine name and shall folded in the translations matcher, the best pair named, the Greek-confirmed pairs out of the idiom tally, content words beside 'whole in Greek'. 0.10.85 atlas_dist.py and the Install menu: bundles for a new install of the Reader or of Word Atlas. 0.10.84 the Workbench, every command under one menu. 0.10.83 the translations numbered another way remapped by trial against TVTMS's Hebrew, Latin and Greek maps; the index built on 33 translations. 0.10.82 the reviewer's read of 0.10.81 (articles counted when shared, common-stock runs, 'cited, N roots' rows); the copyrighted translations excluded. 0.10.81 the rabbinic library's pairs as a second web (sefaria_links.py; the cited column and footers on 4 and 6; `atlas_results.py cited`). 0.10.80 the other English translations as witnesses to the English echoes (atlas_translations.py; translations and families columns on 4 and 4f; `atlas_results.py idiom`). 0.10.79 4f's 'whole in Greek', articles stepped over, root counts. 0.10.78 4f's three-way Greek test. 0.10.77 4f's listed four-word echoes; `atlas_results.py unlisted`, a results query that samples the unlisted echo rows for grading by hand. 0.10.76 listings counted once, 4 and 4e reconciled, three-word Greek runs on listed pairs. 0.10.75 the cross references as a check on the echo tables (listed column, footers, results question). 0.10.74 the packed file named after its run. 0.10.73 atlas_pack.py and the Word Atlas Reader (its own repository). 0.10.72 figure-like text columns right-aligned. 0.10.71 the window's double-click crash. 0.10.70 the results questions refined, the seams acted on, 7d's no-rest decline. 0.10.69 atlas_results.py. 0.10.68 the reporting module and the results database. 0.10.67 page lengths in the list, section list on cross-book pages. 0.10.66 contents by line in dossiers, section lists on book pages. 0.10.65 the cross-book control, the Rest-row Delta, five word counts mended. 0.10.64 cross-book sections. 0.10.63 test_atlas.py. 0.10.62 content-word grade, seams footer, lemma keys read in the tokens' form. 0.10.61 one-word gaps bridged in 4e. 0.10.60 4f. 0.10.59 build_gnt files words by King James verse; the unconfirmed footer from the echoes table. 0.10.58 the layer's first review (grade, unmapped Rahlfs verses, unconfirmed-by-Greek footer). 0.10.57 the Septuagint layer: 1e, 1f, 4e; the Compare page's refrains tie broken by the phrase. 0.10.56 the names test mended (first-word tail, en dash). 0.10.55 the TAHOT imported; 1c and 7d for the Old Testament. 0.10.54 the names test counted once; --time. 0.10.53 1d's run ceiling. 0.10.52 the canon-wide read's four fixes. 0.10.51 the Greek New Testament imported (build_gnt.py); tags
 splits. 0.10.50 1d a language at a time for Daniel and Ezra. 0.10.49 a run figure for the once-here share. 0.10.48 1c and 1d refusals and the sibling caution. 0.10.47 nearest beyond the kind under 1c and 1d. 0.10.46 1d's run figures cached. 0.10.45 1d's run columns. 0.10.44 vocabulary richness (1d); Hebrews in parts. 0.10.43 the kind's own size yardsticks. 0.10.42 nine-in-ten yardsticks and a no-pronoun Delta. 0.10.41 cautions and a size yardstick on 1c and 7d; three more
 letters in parts. 0.10.40 the function-word layer, 1c and 7d (New Testament). 0.10.39 section 7's leading words floored and ended early. 0.10.38 2 Corinthians, Galatians and Ephesians in parts. 0.10.37 Romans and 1 Corinthians in parts. 0.10.36 --quiet keeps a rowless section's note. 0.10.35 1b's occurrence floor scales with the book (one per 1,500
 words, 3 to 5). 0.10.34 1b stops at a keyness floor (6.63); three occurrences for a

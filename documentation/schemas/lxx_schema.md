@@ -1,6 +1,6 @@
 # Schema of lxx.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The original-language layer: the Septuagint, STEPBible's Greek New Testament (TAGNT) and Hebrew Old Testament (TAHOT), word by word, with the older word families.
 - **File:** `word_atlas/lxx.db` (inside the program folders)

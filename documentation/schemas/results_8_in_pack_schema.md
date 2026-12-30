@@ -1,10 +1,10 @@
 # Schema of results.db
 
-Written by `document_databases.py` on 2026-12-15. Do not edit: it is written afresh each time.
+Written by `document_databases.py` on 2026-12-30. Do not edit: it is written afresh each time.
 
 - **What it holds:** The results: every page of every run as rows, the heat tables, the constellations, and notes on its own schema.  The Reader's dataset is packed from it.
 - **File:** `word_atlas/reports/word_atlas_0.10.117_2026-10-27.wadb > results.db` (inside the program folders, in the newest .wadb pack)
-- **Size:** 149.4 MB, last changed 2026-12-15 16:42
+- **Size:** 149.4 MB, last changed 2026-12-30 14:07
 - **Written by:** atlas_query.py dossier all --results, atlas_heat.py, atlas_sets.py
 - **Needed by:** Word Atlas; the Reader, as a .wadb pack
 - **In git:** no, built
